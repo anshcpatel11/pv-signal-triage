@@ -24,3 +24,6 @@ chroma/
 
 # OS
 .DS_Store
+
+# Local virtualenv
+.venv/

@@ -5,3 +5,13 @@
 See `PROJECT_PLAN.md` for the full design.
 
 **Disclaimer:** research/portfolio tool. FAERS reports reflect associations, not causation. Not medical advice and not a validated pharmacovigilance system.
+
+## Quick start (Day 1: disproportionality engine)
+
+```bash
+pip install -r requirements.txt
+python -m src.signal "METFORMIN HYDROCHLORIDE" "Lactic acidosis" --as-of 2016-01-01
+pytest -m "not integration"   # offline unit tests
+pytest                         # includes live openFDA integration tests
+```
+An openFDA key in `.env` is optional. Without one the API allows 1,000 requests/day.
