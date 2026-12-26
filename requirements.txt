@@ -5,3 +5,9 @@ numpy==2.5.5
 scipy==1.18.1
 pandas==3.1.2
 pytest==9.2.0
+# Day 2: label retrieval + LLM judge
+anthropic==2.25.0
+chromadb==1.5.9
+# chromadb's built-in ONNX embedding model breaks with tokenizers 1.x (missing enable_truncation)
+tokenizers==0.23.3
+rank-bm25==0.2.2

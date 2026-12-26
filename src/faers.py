@@ -5,7 +5,8 @@ Design decisions (see also docs/OPENFDA_NOTES.md, findings log):
 * **Drug matching** uses the harmonized field ``patient.drug.openfda.generic_name.exact``.
   Harmonized names are UPPERCASE and the match is case-sensitive, so names are upper-cased here.
 * **Event matching** uses ``patient.reaction.reactionmeddrapt.exact`` (MedDRA Preferred Term).
-  Verified case-insensitive, but we pass the PT as given.
+  Verified case-insensitive. FAERS stores apostrophes as ``^`` ("FOURNIER^S GANGRENE") and openFDA
+  rejects ``^`` in queries, so apostrophe terms use an analyzed phrase match (see event_clause).
 * **Background population (N):** only reports in which at least one drug carries openFDA name
   harmonization (``_exists_:patient.drug.openfda.generic_name``). Drug matching only ever sees
   harmonized reports, so restricting ``event_total`` and ``N`` to the same population keeps all
@@ -73,6 +74,27 @@ def _phrase(field: str, value: str) -> str:
     if '"' in value:
         raise ValueError(f"double quotes are not allowed in openFDA phrase values: {value!r}")
     return f'{field}:"{value}"'
+
+
+EVENT_FIELD_ANALYZED = "patient.reaction.reactionmeddrapt"
+_APOSTROPHES = ("'", "\u2019", "^")
+
+
+def event_clause(event: str) -> str:
+    """Search clause for a MedDRA PT.
+
+    FAERS stores apostrophes as '^' ("FOURNIER^S GANGRENE") and openFDA rejects any query
+    containing '^' (HTTP 400), so an exact match is impossible for these terms. For them we
+    fall back to a phrase match on the analyzed field with the apostrophe replaced by a space
+    ("fournier s gangrene"), which matched exactly the same 2,491 reports as the exact term when
+    verified. Caveat: an analyzed phrase can also match a longer PT that contains the phrase.
+    """
+    e = event.strip()
+    if any(a in e for a in _APOSTROPHES):
+        for a in _APOSTROPHES:
+            e = e.replace(a, " ")
+        return _phrase(EVENT_FIELD_ANALYZED, " ".join(e.split()).lower())
+    return _phrase(EVENT_FIELD, e)
 
 
 def _date_range(as_of: date | None) -> str | None:
@@ -178,12 +200,12 @@ class FAERSClient:
     def queries_2x2(self, drug: str, event: str, as_of: str | date | None = None) -> dict[str, str]:
         """The four search expressions, sharing the same harmonization and date filters."""
         drug_clause = _phrase(DRUG_FIELD, drug.strip().upper())
-        event_clause = _phrase(EVENT_FIELD, event.strip())
+        ev_clause = event_clause(event)
         common = [HARMONIZED_FILTER, _date_range(parse_as_of(as_of))]
         return {
-            "a": build_search(drug_clause, event_clause, *common),
+            "a": build_search(drug_clause, ev_clause, *common),
             "drug_total": build_search(drug_clause, *common),
-            "event_total": build_search(event_clause, *common),
+            "event_total": build_search(ev_clause, *common),
             "n": build_search(*common),
         }
 

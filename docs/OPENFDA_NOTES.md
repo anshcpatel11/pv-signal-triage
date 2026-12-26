@@ -45,3 +45,18 @@ Verified empirically on Day 1 (data `last_updated` 2026-10-28):
 - **Brackets in shell:** curl needs `-g` for `[...]` range queries (curl globbing). This is irrelevant to the Python client.
 - **Lookahead caveat to carry into the README:** openFDA documents `receivedate` as the date the *first* version of a report was received, but the record content (reactions, drugs) reflects the *latest* version. A follow-up after the cutoff could add a reaction to a report whose `receivedate` is before the cutoff. This is a small residual leak that count queries can't remove. The 6-month-earlier cutoff in the backtest reduces it.
 - **Surprise:** metformin + lactic acidosis has 4,696 reports in total but only 774 received before 2016, so most reports are recent (likely litigation- or stimulated-reporting-driven). This is a good illustration of why point-in-time cutoffs matter.
+
+Verified on Day 2:
+
+- **Apostrophes in MedDRA terms:** FAERS stores them as `^` (`FOURNIER^S GANGRENE`), and openFDA rejects any search containing `^` (HTTP 400, even escaped or URL-encoded). An exact `.exact` match is therefore impossible for these terms. Before the fix, `"Fournier's gangrene"` silently returned 0 reports. The client now uses a phrase match on the analyzed field for them, `patient.reaction.reactionmeddrapt:"fournier s gangrene"`, which returns exactly the 2,491 reports of the exact term. (Caveat: an analyzed phrase can also match a longer PT containing the phrase.)
+- **Count endpoint with `limit` > 100 requires an API key** (`API_KEY_MISSING`). Relevant for Day 3 control-set building.
+- **British vs American spelling:** FAERS PTs use MedDRA's British spelling (`DIARRHOEA`, `DYSPNOEA`), while US labels say "diarrhea" and "dyspnea". A naive exact-string "is it on the label?" baseline misses these, which is useful context for the Day 4 baseline comparison.
+
+### Labels (`/drug/label.json`)
+- `openfda.generic_name.exact` is case-sensitive, like the event endpoint: `"CANAGLIFLOZIN"` matches, `"canagliflozin"` → 404.
+- `sort=effective_time:desc` works. `openfda.application_number:NDA*` (wildcard) works for filtering to innovator labels.
+- **Many labels per generic name:** metformin HCl has 265 labels (generics and repackagers); only 2 are NDA labels. Repackager labels (e.g. Cardinal Health for INVOKANA) carry the NDA number and can be the most recent by `effective_time`.
+- **Section coverage** (100 metformin labels): `boxed_warning` 97, `adverse_reactions` 97, `contraindications` 97, `warnings_and_cautions` 92 (newer PLR format), `warnings` 8, and `precautions` 5 (older format). We read all six.
+- Section fields are lists of text blocks containing the section number and title inline (e.g. `"5 WARNINGS AND PRECAUTIONS ... 5.1 Lactic Acidosis ..."`) and sometimes stray highlight fragments (`"( 5.3 )"`).
+- **Selection rule (implemented in `src/labels.py`):** prefer NDA/BLA labels; take the most recent `effective_time`, then highest `version`, then `set_id`; fall back to all labels if there's no NDA/BLA. Examples: metformin → Glumetza (NDA021748, 2026-09-02); atorvastatin → Lipitor (NDA020702, 2024-04-15); canagliflozin → INVOKANA (NDA204042, repackager label 2026-11-30); warfarin → an ANDA label (no NDA label on openFDA); adalimumab → a biosimilar BLA (most recent). Known weakness: the "most recent" label may be a repackager or biosimilar copy rather than the reference product's own label.
+- **Contraindication trap:** metformin labels mention "diabetic ketoacidosis" only as a contraindication ("contraindicated in patients with ... diabetic ketoacidosis"). That's not a labeled adverse reaction. Retrieval ranks that passage first, so the judge prompt explicitly excludes contraindication-only mentions.

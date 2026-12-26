@@ -105,3 +105,14 @@ def test_key_sent_only_when_present(make_client):
 def test_encoding():
     enc = encode_search('patient.reaction.reactionmeddrapt.exact:"Lactic acidosis" AND receivedate:[19000101 TO 20151231]')
     assert enc == "patient.reaction.reactionmeddrapt.exact:%22Lactic+acidosis%22+AND+receivedate:[19000101+TO+20151231]"
+
+
+def test_apostrophe_terms_use_analyzed_phrase(make_client):
+    q = make_client([]).queries_2x2("CANAGLIFLOZIN", "Fournier's gangrene")
+    assert 'patient.reaction.reactionmeddrapt:"fournier s gangrene"' in q["a"]
+    assert "'" not in q["event_total"] and "^" not in q["event_total"]
+
+
+def test_normal_terms_use_exact_field(make_client):
+    q = make_client([]).queries_2x2("X", "Lactic acidosis")
+    assert 'patient.reaction.reactionmeddrapt.exact:"Lactic acidosis"' in q["a"]
