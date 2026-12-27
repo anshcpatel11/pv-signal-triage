@@ -153,8 +153,27 @@ class FAERSClient:
         self.cache.set(cache_key, total)
         return total
 
+    def top_terms(self, search: str, field: str = EVENT_FIELD, limit: int = 100) -> list[tuple[str, int]]:
+        """Most frequent values of ``field`` among reports matching ``search``. Cached.
+
+        openFDA's count endpoint returns at most 1000 terms; limits above 100 need an API key.
+        """
+        cache_key = f"event:top:{field}:{limit}:{search}"
+        cached = self.cache.get(cache_key)
+        if cached is not None:
+            self.n_cache_hits += 1
+            return [(t, int(c)) for t, c in cached]
+        body = self._get(f"search={encode_search(search)}&count={field}&limit={limit}", search)
+        terms = [(r["term"], int(r["count"])) for r in body.get("results", [])] if body else []
+        self.cache.set(cache_key, terms)
+        return terms
+
     def _fetch_total(self, search: str) -> int:
-        query = f"search={encode_search(search)}&limit=1"
+        body = self._get(f"search={encode_search(search)}&limit=1", search)
+        return int(body["meta"]["results"]["total"]) if body else 0
+
+    def _get(self, query: str, search: str) -> dict | None:
+        """GET with retries. Returns the JSON body, or None for openFDA's 404 NOT_FOUND (no matches)."""
         if self.api_key:
             query += f"&api_key={self.api_key}"
         for attempt in range(self.max_retries + 1):
@@ -170,11 +189,11 @@ class FAERSClient:
                 continue
             self.n_api_calls += 1
             if resp.status_code == 200:
-                return int(resp.json()["meta"]["results"]["total"])
+                return resp.json()
             if resp.status_code == 404:
                 body = _safe_json(resp)
                 if body.get("error", {}).get("code") == "NOT_FOUND":
-                    return 0
+                    return None
                 raise OpenFDAError(f"HTTP 404 for search {search!r}: {body.get('error')}")
             if resp.status_code == 429 or resp.status_code >= 500:
                 if attempt == self.max_retries:

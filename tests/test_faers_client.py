@@ -116,3 +116,14 @@ def test_apostrophe_terms_use_analyzed_phrase(make_client):
 def test_normal_terms_use_exact_field(make_client):
     q = make_client([]).queries_2x2("X", "Lactic acidosis")
     assert 'patient.reaction.reactionmeddrapt.exact:"Lactic acidosis"' in q["a"]
+
+
+def test_top_terms_parses_caches_and_handles_not_found(make_client):
+    body = {"results": [{"term": "NAUSEA", "count": 12}, {"term": "HEADACHE", "count": 5}]}
+    c = make_client([FakeResp(200, body), NOT_FOUND])
+    assert c.top_terms("x:1", limit=2) == [("NAUSEA", 12), ("HEADACHE", 5)]
+    assert c.top_terms("x:1", limit=2) == [("NAUSEA", 12), ("HEADACHE", 5)]  # cached
+    assert "count=patient.reaction.reactionmeddrapt.exact" in c.session.calls[0]
+    assert "limit=2" in c.session.calls[0]
+    assert c.top_terms("y:1", limit=2) == []
+    assert len(c.session.calls) == 2

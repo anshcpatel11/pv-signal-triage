@@ -1,0 +1,61 @@
+rank,active_ingredient,drug_name,application,latest_supplement,faers_reports_before_2017,srlc_link
+1,ETANERCEPT,ENBREL,BLA103795,2026-01-30,358522,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=540
+2,ADALIMUMAB,HUMIRA,BLA125057,2025-07-16,315308,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=368
+3,ASPIRIN,VAZALORE,NDA203697,2021-11-16,250319,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=2560
+4,OMEPRAZOLE MAGNESIUM,PRILOSEC OTC,NDA21229,2022-10-04,171813,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=1517
+5,FUROSEMIDE,FUROSEMIDE,NDA18667,2022-08-31,167250,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=439
+6,METHOTREXATE SODIUM,METHOTREXATE SODIUM,NDA8085,2026-05-27,161724,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=1479
+7,METHOTREXATE,OTREXUP,NDA204824,2019-12-26,153733,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=1476
+8,INTERFERON BETA-1A,AVONEX,BLA103628,2023-07-28,148252,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=1991
+9,LEVOTHYROXINE SODIUM,THYRO-TABS,NDA21116,2023-11-16,147844,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=1323
+10,SIMVASTATIN,ZOCOR,NDA19766,2023-08-09,141809,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=1462
+11,LISINOPRIL,PRINIVIL,NDA19558,2021-11-09,141624,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=1275
+12,ATORVASTATIN CALCIUM,LIPITOR,NDA20702,2024-04-02,138295,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=1117
+13,PREDNISONE,RAYOS,NDA202020,2024-06-05,136652,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=2160
+14,NATALIZUMAB,TYSABRI,BLA125104,2025-03-18,132792,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=237
+15,GABAPENTIN,NEURONTIN,NDA20235,2026-11-19,125449,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=922
+16,OMEPRAZOLE,OMEPRAZOLE,NDA22032,2022-09-30,123309,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=1324
+17,PREGABALIN,LYRICA,NDA21446,2026-11-27,117287,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=637
+18,ESOMEPRAZOLE MAGNESIUM,NEXIUM,NDA21153,2023-07-18,113686,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=521
+19,LEVONORGESTREL,PLAN B,NDA21045,2018-04-24,111791,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=1289
+20,LENALIDOMIDE,REVLIMID,NDA21880,2022-05-24,110504,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=856
+21,ACETAMINOPHEN,OFIRMEV,NDA22450,2018-04-06,108093,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=812
+22,METOPROLOL TARTRATE,LOPRESSOR,NDA17963,2023-12-22,106446,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=2812
+23,IBUPROFEN,ADVIL,NDA18989,2021-12-14,100521,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=1243
+24,ALPRAZOLAM,XANAX,NDA18276,2023-01-13,96554,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=609
+25,INSULIN GLARGINE,BASAGLAR,BLA205692,2021-07-20,88676,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=1670
+26,INFLIXIMAB,REMICADE,BLA103772,2025-02-28,88066,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=1315
+27,TERIPARATIDE,BONSITY,NDA211939,2026-08-03,87308,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=2880
+28,ALBUTEROL SULFATE,VENTOLIN HFA,NDA20983,2019-12-16,85107,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=2147
+29,TIOTROPIUM BROMIDE,SPIRIVA,NDA21395,2018-02-01,84655,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=1437
+30,ATENOLOL,TENORMIN,NDA18240,2023-12-22,81584,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=2907
+31,RIVAROXABAN,XARELTO,NDA22406,2026-03-24,78643,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=287
+32,LORAZEPAM,ATIVAN,NDA17794,2023-01-13,74116,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=608
+33,DEXAMETHASONE,DECADRON,NDA11664,2019-05-08,73673,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=318
+34,CLONAZEPAM,KLONOPIN,NDA17533,2023-01-13,70991,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=93
+35,ZOLPIDEM TARTRATE,AMBIEN,NDA19908,2022-02-23,68756,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=264
+36,AMLODIPINE BESYLATE,NORVASC,NDA19787,2017-03-30,68009,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=941
+37,CELECOXIB,CELEBREX,NDA20998,2024-11-21,67103,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=154
+38,VARENICLINE TARTRATE,CHANTIX,NDA21928,2019-02-22,66229,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=388
+39,RISPERIDONE,RISPERDAL,NDA20272,2025-01-22,66100,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=76
+40,AMBRISENTAN,LETAIRIS,NDA22081,2025-04-04,66087,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=1765
+41,SERTRALINE HYDROCHLORIDE,ZOLOFT,NDA19839,2023-08-18,63509,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=640
+42,HYDROCHLOROTHIAZIDE,MICROZIDE,NDA20504,2020-08-20,62461,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=2310
+43,LANSOPRAZOLE,PREVACID,NDA20406,2022-03-04,61376,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=527
+44,SILDENAFIL CITRATE,VIAGRA,NDA20895,2017-12-13,61333,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=1227
+45,DIMETHYL FUMARATE,TECFIDERA,NDA204063,2024-03-12,59309,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=46
+46,DENOSUMAB,PROLIA,BLA125320,2026-06-23,59234,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=281
+47,INSULIN LISPRO,ADMELOG,BLA209196,2023-08-31,58909,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=1743
+48,LAMOTRIGINE,LAMICTAL,NDA20241,2025-10-10,58771,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=1624
+49,VENLAFAXINE HYDROCHLORIDE,EFFEXOR XR,NDA20699,2023-08-18,57303,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=65
+50,FLUOXETINE HYDROCHLORIDE,PROZAC,NDA18936,2023-08-18,56830,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=705
+51,NAPROXEN SODIUM,ANAPROX,NDA18164,2024-11-21,56575,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=148
+52,CARVEDILOL,COREG,NDA20297,2023-07-26,55262,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=1268
+53,VALSARTAN,DIOVAN,NDA20665,2017-02-03,54461,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=824
+54,RIBAVIRIN,REBETOL,NDA20903,2022-03-16,54434,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=1937
+55,PAROXETINE HYDROCHLORIDE,PAXIL,NDA20031,2026-09-23,54247,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=709
+56,ALENDRONATE SODIUM,FOSAMAX,NDA20560,2026-02-03,53658,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=2022
+57,ALLOPURINOL,ZYLOPRIM,NDA16084,2023-09-21,53658,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=1767
+58,DIAZEPAM,VALIUM,NDA13263,2026-09-24,51971,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=607
+59,PEGINTERFERON ALFA-2A,PEGASYS,BLA103964,2023-12-11,50914,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=1303
+60,BUPROPION HYDROCHLORIDE,WELLBUTRIN,NDA18644,2025-11-05,50317,https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=172
