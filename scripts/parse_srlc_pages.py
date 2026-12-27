@@ -40,7 +40,7 @@ OUT = PROJECT_ROOT / "data" / "processed" / "srlc_changes.csv"
 DEFAULT_PAGES = PROJECT_ROOT / "data" / "raw" / "srlc_pages"
 
 FIELDS = ["change_id", "drug", "drug_name", "application", "approval_date", "supplements",
-          "section", "section_raw", "subsection", "newly_added", "added_rule", "added_text"]
+          "section", "section_raw", "subsection", "newly_added", "added_rule", "added_text", "full_text"]
 
 
 def load_sample(path: Path = SAMPLE) -> dict[str, dict]:
@@ -85,6 +85,7 @@ def changes_from_page(html: str, sample: dict[str, dict], counts: Counter) -> li
                 "newly_added": int(e.newly_added),
                 "added_rule": e.added_rule,
                 "added_text": e.added_text,
+                "full_text": e.full_text,
             }
     return list(rows.values())
 
