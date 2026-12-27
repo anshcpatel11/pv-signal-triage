@@ -28,7 +28,15 @@ labeling changes approved 2017–2023 (positives), plus frequently reported even
 - Drug sample (`select_srlc_drugs.py`): 3,292 index rows; 3,112 with an ingredient; 2,618
   single-ingredient; 2,559 with a supplement in 2017 or later; 1,499 unique ingredients; 1,015
   with FAERS reports before 2017; 60 selected.
-- Pages, changes, mappings, pairs, controls: *pending (filled in from script output)*.
+- Changes (`parse_srlc_pages.py`): 60 pages saved, all 60 matched to the sample. Entries
+  excluded: 237 outside 2017–2023, 406 in non-safety sections (patient labeling, use in specific
+  populations, drug interactions, contraindications and so on), 1 with no identifiable added
+  text. 8 same-day duplicate supplements merged. **325 changes kept from 56 drugs.**
+  - By section: 191 Warnings and Precautions, 121 Adverse Reactions, 13 Boxed Warning.
+  - Added text from: underlines 246; "newly added" marker 32; whole entry where FDA described
+    the addition in words, not underlines (e.g. "new subsection added") 47.
+  - 4 drugs had no in-window safety changes: albuterol, tiotropium, amlodipine, alendronate.
+- Mappings, pairs, controls: *pending (filled in from script output)*.
 
 ## Known biases and limitations
 - **Heavily reported drugs.** The sample favors well-known drugs with long FAERS histories.

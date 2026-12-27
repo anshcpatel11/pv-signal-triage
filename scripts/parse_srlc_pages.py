@@ -31,7 +31,7 @@ from datetime import date
 from pathlib import Path
 
 from src.config import PROJECT_ROOT
-from src.srlc import parse_page, safety_section
+from src.srlc import app_key, parse_page, safety_section
 
 WINDOW_START = date(2017, 1, 1)
 WINDOW_END = date(2023, 12, 31)
@@ -45,12 +45,12 @@ FIELDS = ["change_id", "drug", "drug_name", "application", "approval_date", "sup
 
 def load_sample(path: Path = SAMPLE) -> dict[str, dict]:
     with open(path, newline="") as f:
-        return {row["application"]: row for row in csv.DictReader(f)}
+        return {app_key(row["application"]): row for row in csv.DictReader(f)}
 
 
 def changes_from_page(html: str, sample: dict[str, dict], counts: Counter) -> list[dict]:
     page = parse_page(html)
-    info = sample.get(page.application)
+    info = sample.get(app_key(page.application))
     if info is None:
         counts["pages_not_in_sample"] += 1
         return []
@@ -123,7 +123,7 @@ def main(argv: list[str] | None = None) -> int:
         w.writeheader()
         w.writerows(out)
 
-    missing = sorted(set(sample) - seen_apps)
+    missing = sorted(set(sample) - {app_key(a) for a in seen_apps})
     print(f"files {len(files)}; " + "; ".join(f"{k} {v}" for k, v in sorted(counts.items())))
     print(f"changes kept {len(out)} from {len({r['drug'] for r in out})} drugs; "
           f"by section {dict(Counter(r['section'] for r in out))}; "
