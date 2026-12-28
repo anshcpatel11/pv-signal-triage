@@ -36,7 +36,27 @@ labeling changes approved 2017–2023 (positives), plus frequently reported even
   - Added text from: underlines 246; "newly added" marker 32; whole entry where FDA described
     the addition in words, not underlines (e.g. "new subsection added") 47.
   - 4 drugs had no in-window safety changes: albuterol, tiotropium, amlodipine, alendronate.
-- Mappings, pairs, controls: *pending (filled in from script output)*.
+- Mappings (`map_changes_to_pt.py`, run on the owner's Mac): 325 changes. 220 had at least
+  one new event; 105 had none (e.g. REMS renaming, device instructions, dosing; reasons in
+  `srlc_no_event_changes.csv`). 730 mappings, all passing the snippet and FAERS checks; 16
+  needed one retry. LLM cost $2.93.
+- **Positive pairs: 603 (drug, PT) pairs from 52 drugs.** By confidence: 434 high, 127 medium,
+  42 low. By change year: 2017 192, 2018 82, 2019 61, 2020 30, 2021 121, 2022 50, 2023 67.
+  Concentrated in a few drugs: lenalidomide 66, denosumab 47, levothyroxine 33.
+- **Controls (`build_controls.py`): 119 from 48 drugs** (29 drugs with 3, 19 with 1–2; 4 with
+  none: clonazepam, diazepam, fluoxetine, zolpidem). Of 5,200 candidates: 586 administrative,
+  163 already in a mapping, 1,380 matched on the label word for word, 153 judged labeled,
+  2,799 not needed. LLM cost $5.06.
+- Owner's mapping review (40 rows): *pending*.
+
+## Analysis rules fixed before the backtest (Day 4)
+Written before any backtest statistic was computed:
+- **Primary positive set excludes administrative PTs,** using the same filter as the controls
+  (`is_administrative`). That drops 25 pairs (e.g. Death, Overdose, Intentional product misuse,
+  Foetal exposure during pregnancy), leaving 578.
+- **Sensitivity analyses:** high-confidence pairs only, and all 603 pairs.
+- **Confidence intervals use a bootstrap that resamples drugs, not pairs,** because a few
+  drugs contribute many pairs.
 
 ## Known biases and limitations
 - **Heavily reported drugs.** The sample favors well-known drugs with long FAERS histories.
@@ -52,6 +72,8 @@ labeling changes approved 2017–2023 (positives), plus frequently reported even
 - **Controls are approximate negatives.** "Not on the label" doesn't mean "not caused by the
   drug". Some controls are the disease being treated (confounding by indication), which
   disproportionality is known to flag.
+- **Controls lean toward drugs with shorter labels.** Drugs with long, detailed labels (e.g.
+  benzodiazepines) had few unlabeled frequent events, so they have few or no controls.
 - **Controls use the current label,** chosen by the Day 2 rule (newest innovator label). For
   ingredients with several products (e.g. oral vs. long-acting injectable), it may not be the
   same product as the SrLC page.
