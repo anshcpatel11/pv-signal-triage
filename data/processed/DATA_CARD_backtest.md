@@ -60,6 +60,21 @@ Written before any backtest statistic was computed:
 - **Confidence intervals use a bootstrap that resamples drugs, not pairs,** because a few
   drugs contribute many pairs.
 
+## Novelty check (Day 4): was the event already on the label before the change?
+Prompted by the owner's review, where 22 of 40 sampled events were judged not new.
+- `scripts/check_novelty.py` (lexical, here): the prior label is the latest DailyMed version
+  published before the change date, from the innovator SPL, or else from same-ingredient
+  generic SPLs. The event counts as present if the PT or the mapping snippet appears in the
+  prior safety sections. Result: 285 not new, 261 new, 57 unknown (no prior version).
+- **Validation against the owner's 40 rows:** all 12 rows the check called not new, where the
+  owner had decided, agree. But it called 8 of the owner's 20 decided not-new rows new. All 8
+  are rewordings (e.g. acute interstitial vs tubulointerstitial nephritis) or generic-label
+  fallbacks of a different product.
+- Fix, fixed before any backtest statistic (`scripts/check_novelty_judge.py`, owner's Mac): a
+  generic label without the event now gives "unknown". Innovator "new" pairs are re-checked by
+  the Day 2 label judge on the prior label version; labeled or related term means not new.
+  Output: `pair_novelty_final.csv`. *Pending.*
+
 ## Known biases and limitations
 - **Heavily reported drugs.** The sample favors well-known drugs with long FAERS histories.
   Results may not carry over to new or rarely used drugs.
