@@ -5,9 +5,12 @@ data/processed/DATA_CARD_backtest.md):
 
 Pairs
   - PRIMARY: positive pairs that are clinical terms (not `is_administrative`) AND judged "new"
-    by the DailyMed prior-label check (data/processed/pair_novelty.csv).
-  - SENSITIVITY sets: (a) primary restricted to high-confidence mappings; (b) all
-    non-administrative pairs regardless of novelty (578); (c) all 603 pairs.
+    by the DailyMed prior-label check, final version (data/processed/pair_novelty_final.csv:
+    lexical check, then the label judge on the prior label; related terms count as not new).
+  - SENSITIVITY sets: (a) primary restricted to high-confidence mappings; (b) "new" under the
+    strict novelty rule (only an exact "labeled" verdict counts as not new); (c) all
+    non-administrative pairs regardless of novelty; (d) all 603 pairs; (e) clinical pairs judged
+    NOT new (expected to be flagged more often, as a check).
   - CONTROLS: data/processed/backtest_controls.csv. Each control's cutoff is the median change
     date of ALL of its drug's 603 positive pairs, so controls are evaluated at the same point in
     the drug's history as its positives (chosen before novelty results were known).
@@ -71,7 +74,7 @@ def evaluate(sf: SeriesFAERS, drug: str, pt: str, change: date, lead: bool) -> d
         for m in METHODS:
             row[f"{m}_{label}"] = int(bool(st) and signal_fires(st, m))
         if st and label == "change":
-            row["prr_change"] = round(st.prr.estimate, 3) if st.prr else ""
+            row["prr_change"] = round(st.prr.value, 3) if st.prr and st.prr.value is not None else ""
             row["ic025_change"] = round(st.ic.ic025, 3)
     if lead:
         grid = quarterly_grid(change)
@@ -128,7 +131,7 @@ def main() -> int:
     t0 = time.time()
     sf = SeriesFAERS()
     pairs = read("backtest_pairs.csv")
-    novelty = {r["pair_id"]: r for r in read("pair_novelty.csv")}
+    novelty = {r["pair_id"]: r for r in read("pair_novelty_final.csv")}
     controls = read("backtest_controls.csv")
 
     pair_rows = []
@@ -136,6 +139,7 @@ def main() -> int:
         r = {k: p[k] for k in ("pair_id", "drug", "pt", "change_date", "confidence", "sections")}
         r["administrative"] = int(is_administrative(p["pt"]))
         r["novelty"] = novelty[p["pair_id"]]["novelty"]
+        r["novelty_strict"] = novelty[p["pair_id"]]["novelty_strict"]
         r.update(evaluate(sf, p["drug"], p["pt"], date.fromisoformat(p["change_date"]), lead=True))
         pair_rows.append(r)
         if i % 50 == 0:
@@ -164,6 +168,7 @@ def main() -> int:
     sets = {
         "primary_new": [r for r in clinical if r["novelty"] == "new"],
         "primary_new_high_conf": [r for r in clinical if r["novelty"] == "new" and r["confidence"] == "high"],
+        "new_strict_rule": [r for r in clinical if r["novelty_strict"] == "new"],
         "all_clinical": clinical,
         "all_pairs": pair_rows,
         "not_new_clinical": [r for r in clinical if r["novelty"] == "not_new"],

@@ -1,0 +1,604 @@
+pair_id,drug,pt,change_date,novelty,matched_on,prior_source,prior_setid,prior_version,prior_published,prior_safety_chars,novelty_lexical,judge_verdict,final_rule,novelty_strict
+P0001,ACETAMINOPHEN,Agitation,2017-01-27,not_new,pt,generic,f2137f1a-b49a-40bd-97ac-cd6b36e295f4,27,2017-01-06,48825,not_new,,lexical,not_new
+P0002,ACETAMINOPHEN,Atelectasis,2017-01-27,unknown,,generic,f2137f1a-b49a-40bd-97ac-cd6b36e295f4,27,2017-01-06,48825,new,,generic_absence_is_unknown,unknown
+P0003,ADALIMUMAB,Lichenoid keratosis,2018-12-06,new,,innovator,608d4f0d-b19f-46d3-749a-7159aa5f933d,2070,2018-11-29,69524,new,not_labeled,judge_on_prior_label,new
+P0004,ALLOPURINOL,Congenital anomaly,2018-12-03,unknown,,none,,,,,unknown,,lexical,unknown
+P0005,ALLOPURINOL,Drug reaction with eosinophilia and systemic symptoms,2018-12-03,unknown,,none,,,,,unknown,,lexical,unknown
+P0006,ALLOPURINOL,Foetal exposure during pregnancy,2018-12-03,unknown,,none,,,,,unknown,,lexical,unknown
+P0007,ALPRAZOLAM,Death,2021-02-05,not_new,pt,innovator,388e249d-b9b6-44c3-9f8f-880eced0239f,19,2020-02-18,32480,not_new,,lexical,not_new
+P0008,ALPRAZOLAM,Drug abuse,2021-02-05,not_new,pt,innovator,388e249d-b9b6-44c3-9f8f-880eced0239f,19,2020-02-18,32480,not_new,,lexical,not_new
+P0009,ALPRAZOLAM,Drug dependence,2021-02-05,not_new,,innovator,388e249d-b9b6-44c3-9f8f-880eced0239f,19,2020-02-18,32480,new,labeled,judge_on_prior_label,not_new
+P0010,ALPRAZOLAM,Drug withdrawal syndrome,2021-02-05,not_new,,innovator,388e249d-b9b6-44c3-9f8f-880eced0239f,19,2020-02-18,32480,new,labeled,judge_on_prior_label,not_new
+P0011,ALPRAZOLAM,Intentional product misuse,2021-02-05,new,,innovator,388e249d-b9b6-44c3-9f8f-880eced0239f,19,2020-02-18,32480,new,not_labeled,judge_on_prior_label,new
+P0012,ALPRAZOLAM,Overdose,2021-02-05,new,,innovator,388e249d-b9b6-44c3-9f8f-880eced0239f,19,2020-02-18,32480,new,not_labeled,judge_on_prior_label,new
+P0013,ALPRAZOLAM,Angioedema,2021-03-01,not_new,pt,innovator,388e249d-b9b6-44c3-9f8f-880eced0239f,20,2021-02-23,34432,not_new,,lexical,not_new
+P0014,ALPRAZOLAM,Crying,2021-03-01,new,,innovator,388e249d-b9b6-44c3-9f8f-880eced0239f,20,2021-02-23,34432,new,not_labeled,judge_on_prior_label,new
+P0015,ALPRAZOLAM,Drug withdrawal convulsions,2021-03-01,not_new,snippet,innovator,388e249d-b9b6-44c3-9f8f-880eced0239f,20,2021-02-23,34432,not_new,,lexical,not_new
+P0016,ALPRAZOLAM,Drug withdrawal syndrome neonatal,2021-03-01,not_new,,innovator,388e249d-b9b6-44c3-9f8f-880eced0239f,20,2021-02-23,34432,new,labeled,judge_on_prior_label,not_new
+P0017,ALPRAZOLAM,Feeding disorder neonatal,2021-03-01,new,,innovator,388e249d-b9b6-44c3-9f8f-880eced0239f,20,2021-02-23,34432,new,not_labeled,judge_on_prior_label,new
+P0018,ALPRAZOLAM,Galactorrhoea,2021-03-01,not_new,pt,innovator,388e249d-b9b6-44c3-9f8f-880eced0239f,20,2021-02-23,34432,not_new,,lexical,not_new
+P0019,ALPRAZOLAM,Gynaecomastia,2021-03-01,not_new,pt,innovator,388e249d-b9b6-44c3-9f8f-880eced0239f,20,2021-02-23,34432,not_new,,lexical,not_new
+P0020,ALPRAZOLAM,Hepatic enzyme increased,2021-03-01,not_new,snippet,innovator,388e249d-b9b6-44c3-9f8f-880eced0239f,20,2021-02-23,34432,not_new,,lexical,not_new
+P0021,ALPRAZOLAM,Hyperprolactinaemia,2021-03-01,not_new,pt,innovator,388e249d-b9b6-44c3-9f8f-880eced0239f,20,2021-02-23,34432,not_new,,lexical,not_new
+P0022,ALPRAZOLAM,Hyperreflexia,2021-03-01,new,,innovator,388e249d-b9b6-44c3-9f8f-880eced0239f,20,2021-02-23,34432,new,not_labeled,judge_on_prior_label,new
+P0023,ALPRAZOLAM,Hypomania,2021-03-01,not_new,pt,innovator,388e249d-b9b6-44c3-9f8f-880eced0239f,20,2021-02-23,34432,not_new,,lexical,not_new
+P0024,ALPRAZOLAM,Hypotonia neonatal,2021-03-01,not_new,,innovator,388e249d-b9b6-44c3-9f8f-880eced0239f,20,2021-02-23,34432,new,labeled,judge_on_prior_label,not_new
+P0025,ALPRAZOLAM,Irritability,2021-03-01,not_new,pt,innovator,388e249d-b9b6-44c3-9f8f-880eced0239f,20,2021-02-23,34432,not_new,,lexical,not_new
+P0026,ALPRAZOLAM,Lethargy,2021-03-01,not_new,,innovator,388e249d-b9b6-44c3-9f8f-880eced0239f,20,2021-02-23,34432,new,related_term_labeled,judge_on_prior_label,new
+P0027,ALPRAZOLAM,Mania,2021-03-01,not_new,pt,innovator,388e249d-b9b6-44c3-9f8f-880eced0239f,20,2021-02-23,34432,not_new,,lexical,not_new
+P0028,ALPRAZOLAM,Neonatal respiratory depression,2021-03-01,not_new,snippet,innovator,388e249d-b9b6-44c3-9f8f-880eced0239f,20,2021-02-23,34432,not_new,,lexical,not_new
+P0029,ALPRAZOLAM,Oedema peripheral,2021-03-01,not_new,,innovator,388e249d-b9b6-44c3-9f8f-880eced0239f,20,2021-02-23,34432,new,labeled,judge_on_prior_label,not_new
+P0030,ALPRAZOLAM,Photosensitivity reaction,2021-03-01,new,,innovator,388e249d-b9b6-44c3-9f8f-880eced0239f,20,2021-02-23,34432,new,not_labeled,judge_on_prior_label,new
+P0031,ALPRAZOLAM,Restlessness,2021-03-01,not_new,,innovator,388e249d-b9b6-44c3-9f8f-880eced0239f,20,2021-02-23,34432,new,related_term_labeled,judge_on_prior_label,new
+P0032,ALPRAZOLAM,Sedation complication,2021-03-01,not_new,snippet,innovator,388e249d-b9b6-44c3-9f8f-880eced0239f,20,2021-02-23,34432,not_new,,lexical,not_new
+P0033,ALPRAZOLAM,Stevens-Johnson syndrome,2021-03-01,not_new,pt,innovator,388e249d-b9b6-44c3-9f8f-880eced0239f,20,2021-02-23,34432,not_new,,lexical,not_new
+P0034,ALPRAZOLAM,Tremor neonatal,2021-03-01,not_new,,innovator,388e249d-b9b6-44c3-9f8f-880eced0239f,20,2021-02-23,34432,new,related_term_labeled,judge_on_prior_label,new
+P0035,ALPRAZOLAM,Foetal exposure during pregnancy,2023-01-13,not_new,,innovator,388e249d-b9b6-44c3-9f8f-880eced0239f,23,2021-10-01,19101,new,related_term_labeled,judge_on_prior_label,new
+P0036,ALPRAZOLAM,Sedation,2023-01-13,not_new,pt,innovator,388e249d-b9b6-44c3-9f8f-880eced0239f,23,2021-10-01,19101,not_new,,lexical,not_new
+P0037,ATENOLOL,Hypoglycaemia,2023-12-22,not_new,pt,generic,1d6ea66b-30ef-4829-b757-5ea9d412a666,101,2023-12-05,13974,not_new,,lexical,not_new
+P0038,ATENOLOL,Hypoglycaemia unawareness,2023-12-22,unknown,,generic,1d6ea66b-30ef-4829-b757-5ea9d412a666,101,2023-12-05,13974,new,,generic_absence_is_unknown,unknown
+P0039,ATORVASTATIN CALCIUM,Interstitial lung disease,2017-06-23,unknown,,none,,,,,unknown,,lexical,unknown
+P0040,ATORVASTATIN CALCIUM,Immune-mediated necrotising myopathy,2020-09-25,unknown,,none,,,,,unknown,,lexical,unknown
+P0041,ATORVASTATIN CALCIUM,Myopathy,2020-11-16,not_new,pt,generic,f7af3b3a-b73e-41ee-80e3-2be036672bb7,101,2020-10-22,20039,not_new,,lexical,not_new
+P0042,ATORVASTATIN CALCIUM,Rhabdomyolysis,2020-11-16,not_new,pt,generic,f7af3b3a-b73e-41ee-80e3-2be036672bb7,101,2020-10-22,20039,not_new,,lexical,not_new
+P0043,ATORVASTATIN CALCIUM,Blood glucose increased,2022-12-07,not_new,snippet,generic,271409d0-5500-4ed0-8730-5a93226a2191,101,2022-04-22,20056,not_new,,lexical,not_new
+P0044,ATORVASTATIN CALCIUM,Glycosylated haemoglobin increased,2022-12-07,not_new,snippet,generic,271409d0-5500-4ed0-8730-5a93226a2191,101,2022-04-22,20056,not_new,,lexical,not_new
+P0045,ATORVASTATIN CALCIUM,Hepatic function abnormal,2022-12-07,unknown,,generic,271409d0-5500-4ed0-8730-5a93226a2191,101,2022-04-22,20056,new,,generic_absence_is_unknown,unknown
+P0046,ATORVASTATIN CALCIUM,Hyperbilirubinaemia,2022-12-07,not_new,pt,generic,271409d0-5500-4ed0-8730-5a93226a2191,101,2022-04-22,20056,not_new,,lexical,not_new
+P0047,ATORVASTATIN CALCIUM,Immune-mediated myositis,2022-12-07,unknown,,generic,271409d0-5500-4ed0-8730-5a93226a2191,101,2022-04-22,20056,new,,generic_absence_is_unknown,unknown
+P0048,ATORVASTATIN CALCIUM,Jaundice,2022-12-07,not_new,pt,generic,271409d0-5500-4ed0-8730-5a93226a2191,101,2022-04-22,20056,not_new,,lexical,not_new
+P0049,ATORVASTATIN CALCIUM,Liver injury,2022-12-07,not_new,pt,generic,271409d0-5500-4ed0-8730-5a93226a2191,101,2022-04-22,20056,not_new,,lexical,not_new
+P0050,ATORVASTATIN CALCIUM,Transaminases increased,2022-12-07,unknown,,generic,271409d0-5500-4ed0-8730-5a93226a2191,101,2022-04-22,20056,new,,generic_absence_is_unknown,unknown
+P0051,BUPROPION HYDROCHLORIDE,Abnormal behaviour,2017-05-04,unknown,,none,,,,,unknown,,lexical,unknown
+P0052,BUPROPION HYDROCHLORIDE,Aggression,2017-05-04,unknown,,none,,,,,unknown,,lexical,unknown
+P0053,BUPROPION HYDROCHLORIDE,Agitation,2017-05-04,unknown,,none,,,,,unknown,,lexical,unknown
+P0054,BUPROPION HYDROCHLORIDE,Completed suicide,2017-05-04,unknown,,none,,,,,unknown,,lexical,unknown
+P0055,BUPROPION HYDROCHLORIDE,Depressed mood,2017-05-04,unknown,,none,,,,,unknown,,lexical,unknown
+P0056,BUPROPION HYDROCHLORIDE,Hostility,2017-05-04,unknown,,none,,,,,unknown,,lexical,unknown
+P0057,BUPROPION HYDROCHLORIDE,Mental disorder,2017-05-04,unknown,,none,,,,,unknown,,lexical,unknown
+P0058,BUPROPION HYDROCHLORIDE,Panic reaction,2017-05-04,unknown,,none,,,,,unknown,,lexical,unknown
+P0059,BUPROPION HYDROCHLORIDE,Suicidal behaviour,2017-05-04,unknown,,none,,,,,unknown,,lexical,unknown
+P0060,BUPROPION HYDROCHLORIDE,Suicidal ideation,2017-05-04,unknown,,none,,,,,unknown,,lexical,unknown
+P0061,BUPROPION HYDROCHLORIDE,Suicide attempt,2017-05-04,unknown,,none,,,,,unknown,,lexical,unknown
+P0062,BUPROPION HYDROCHLORIDE,Thinking abnormal,2017-05-04,unknown,,none,,,,,unknown,,lexical,unknown
+P0063,BUPROPION HYDROCHLORIDE,Hyponatraemia,2017-08-11,unknown,,none,,,,,unknown,,lexical,unknown
+P0064,BUPROPION HYDROCHLORIDE,Acute generalised exanthematous pustulosis,2022-12-06,unknown,,generic,21be6b3b-add3-43e7-af93-30350aefc89e,101,2022-12-02,26288,new,,generic_absence_is_unknown,unknown
+P0065,CARVEDILOL,Hypoglycaemia,2023-07-26,not_new,pt,generic,21191d89-16f6-49a8-9394-f31d0950deea,102,2023-04-03,22691,not_new,,lexical,not_new
+P0066,CARVEDILOL,Hypoglycaemia unawareness,2023-07-26,unknown,,generic,21191d89-16f6-49a8-9394-f31d0950deea,102,2023-04-03,22691,new,,generic_absence_is_unknown,unknown
+P0067,CELECOXIB,Drug reaction with eosinophilia and systemic symptoms,2021-04-28,not_new,,innovator,2aea0f50-b823-42ba-ab13-b40168bd55a2,3247,2017-03-20,28441,new,related_term_labeled,judge_on_prior_label,new
+P0068,CELECOXIB,Ductus arteriosus premature closure,2021-04-28,not_new,,innovator,2aea0f50-b823-42ba-ab13-b40168bd55a2,3247,2017-03-20,28441,new,labeled,judge_on_prior_label,not_new
+P0069,CELECOXIB,Foetal renal impairment,2021-04-28,not_new,,innovator,2aea0f50-b823-42ba-ab13-b40168bd55a2,3247,2017-03-20,28441,new,related_term_labeled,judge_on_prior_label,new
+P0070,CELECOXIB,Immature respiratory system,2021-04-28,new,,innovator,2aea0f50-b823-42ba-ab13-b40168bd55a2,3247,2017-03-20,28441,new,not_labeled,judge_on_prior_label,new
+P0071,CELECOXIB,Joint contracture,2021-04-28,new,,innovator,2aea0f50-b823-42ba-ab13-b40168bd55a2,3247,2017-03-20,28441,new,not_labeled,judge_on_prior_label,new
+P0072,CELECOXIB,Oligohydramnios,2021-04-28,new,,innovator,2aea0f50-b823-42ba-ab13-b40168bd55a2,3247,2017-03-20,28441,new,not_labeled,judge_on_prior_label,new
+P0073,CELECOXIB,Renal impairment neonatal,2021-04-28,not_new,,innovator,2aea0f50-b823-42ba-ab13-b40168bd55a2,3247,2017-03-20,28441,new,related_term_labeled,judge_on_prior_label,new
+P0074,CLONAZEPAM,Aggression,2017-10-25,unknown,,none,,,,,unknown,,lexical,unknown
+P0075,CLONAZEPAM,Agitation,2017-10-25,unknown,,none,,,,,unknown,,lexical,unknown
+P0076,CLONAZEPAM,Anger,2017-10-25,unknown,,none,,,,,unknown,,lexical,unknown
+P0077,CLONAZEPAM,Anxiety,2017-10-25,unknown,,none,,,,,unknown,,lexical,unknown
+P0078,CLONAZEPAM,Disturbance in attention,2017-10-25,unknown,,none,,,,,unknown,,lexical,unknown
+P0079,CLONAZEPAM,Drug tolerance,2017-10-25,unknown,,none,,,,,unknown,,lexical,unknown
+P0080,CLONAZEPAM,Hallucination,2017-10-25,unknown,,none,,,,,unknown,,lexical,unknown
+P0081,CLONAZEPAM,Irritability,2017-10-25,unknown,,none,,,,,unknown,,lexical,unknown
+P0082,CLONAZEPAM,Nightmare,2017-10-25,unknown,,none,,,,,unknown,,lexical,unknown
+P0083,CLONAZEPAM,Paradoxical drug reaction,2017-10-25,unknown,,none,,,,,unknown,,lexical,unknown
+P0084,CLONAZEPAM,Psychotic disorder,2017-10-25,unknown,,none,,,,,unknown,,lexical,unknown
+P0085,CLONAZEPAM,Respiratory depression,2017-10-25,unknown,,none,,,,,unknown,,lexical,unknown
+P0086,CLONAZEPAM,Death,2021-02-05,unknown,,generic,96518266-8f75-4301-b8fd-d2995a7f486d,100,2021-01-15,42986,new,,generic_absence_is_unknown,unknown
+P0087,CLONAZEPAM,Drug abuse,2021-02-05,not_new,pt,generic,96518266-8f75-4301-b8fd-d2995a7f486d,100,2021-01-15,42986,not_new,,lexical,not_new
+P0088,CLONAZEPAM,Drug dependence,2021-02-05,not_new,snippet,generic,96518266-8f75-4301-b8fd-d2995a7f486d,100,2021-01-15,42986,not_new,,lexical,not_new
+P0089,CLONAZEPAM,Drug withdrawal syndrome,2021-02-05,unknown,,generic,96518266-8f75-4301-b8fd-d2995a7f486d,100,2021-01-15,42986,new,,generic_absence_is_unknown,unknown
+P0090,CLONAZEPAM,Intentional product misuse,2021-02-05,unknown,,generic,96518266-8f75-4301-b8fd-d2995a7f486d,100,2021-01-15,42986,new,,generic_absence_is_unknown,unknown
+P0091,CLONAZEPAM,Overdose,2021-02-05,unknown,,generic,96518266-8f75-4301-b8fd-d2995a7f486d,100,2021-01-15,42986,new,,generic_absence_is_unknown,unknown
+P0092,CLONAZEPAM,Crying,2023-01-13,not_new,,innovator,cfa0d79a-843c-4b88-95a1-e9511d649ca1,2,2022-12-08,33859,new,related_term_labeled,judge_on_prior_label,new
+P0093,CLONAZEPAM,Drug withdrawal syndrome neonatal,2023-01-13,not_new,,innovator,cfa0d79a-843c-4b88-95a1-e9511d649ca1,2,2022-12-08,33859,new,labeled,judge_on_prior_label,not_new
+P0094,CLONAZEPAM,Feeding disorder neonatal,2023-01-13,not_new,,innovator,cfa0d79a-843c-4b88-95a1-e9511d649ca1,2,2022-12-08,33859,new,labeled,judge_on_prior_label,not_new
+P0095,CLONAZEPAM,Hyperreflexia,2023-01-13,new,,innovator,cfa0d79a-843c-4b88-95a1-e9511d649ca1,2,2022-12-08,33859,new,not_labeled,judge_on_prior_label,new
+P0096,CLONAZEPAM,Hypotonia neonatal,2023-01-13,not_new,snippet,innovator,cfa0d79a-843c-4b88-95a1-e9511d649ca1,2,2022-12-08,33859,not_new,,lexical,not_new
+P0097,CLONAZEPAM,Lethargy,2023-01-13,not_new,,innovator,cfa0d79a-843c-4b88-95a1-e9511d649ca1,2,2022-12-08,33859,new,related_term_labeled,judge_on_prior_label,new
+P0098,CLONAZEPAM,Neonatal respiratory depression,2023-01-13,not_new,snippet,innovator,cfa0d79a-843c-4b88-95a1-e9511d649ca1,2,2022-12-08,33859,not_new,,lexical,not_new
+P0099,CLONAZEPAM,Restlessness,2023-01-13,not_new,,innovator,cfa0d79a-843c-4b88-95a1-e9511d649ca1,2,2022-12-08,33859,new,related_term_labeled,judge_on_prior_label,new
+P0100,CLONAZEPAM,Sedation complication,2023-01-13,not_new,,innovator,cfa0d79a-843c-4b88-95a1-e9511d649ca1,2,2022-12-08,33859,new,related_term_labeled,judge_on_prior_label,new
+P0101,CLONAZEPAM,Tremor neonatal,2023-01-13,not_new,,innovator,cfa0d79a-843c-4b88-95a1-e9511d649ca1,2,2022-12-08,33859,new,related_term_labeled,judge_on_prior_label,new
+P0102,DENOSUMAB,Abdominal infection,2018-05-18,not_new,snippet,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,not_new,,lexical,not_new
+P0103,DENOSUMAB,Anaphylactic reaction,2018-05-18,not_new,snippet,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,not_new,,lexical,not_new
+P0104,DENOSUMAB,Arthralgia,2018-05-18,not_new,pt,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,not_new,,lexical,not_new
+P0105,DENOSUMAB,Atypical femur fracture,2018-05-18,not_new,pt,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,not_new,,lexical,not_new
+P0106,DENOSUMAB,Atypical fracture,2018-05-18,not_new,pt,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,not_new,,lexical,not_new
+P0107,DENOSUMAB,Back pain,2018-05-18,not_new,pt,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,not_new,,lexical,not_new
+P0108,DENOSUMAB,Blood parathyroid hormone increased,2018-05-18,not_new,snippet,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,not_new,,lexical,not_new
+P0109,DENOSUMAB,Bone density decreased,2018-05-18,not_new,snippet,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,not_new,,lexical,not_new
+P0110,DENOSUMAB,Bone pain,2018-05-18,not_new,pt,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,not_new,,lexical,not_new
+P0111,DENOSUMAB,Bone resorption test abnormal,2018-05-18,not_new,snippet,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,not_new,,lexical,not_new
+P0112,DENOSUMAB,Bronchitis,2018-05-18,not_new,,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,new,related_term_labeled,judge_on_prior_label,new
+P0113,DENOSUMAB,Cellulitis,2018-05-18,not_new,pt,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,not_new,,lexical,not_new
+P0114,DENOSUMAB,Constipation,2018-05-18,not_new,pt,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,not_new,,lexical,not_new
+P0115,DENOSUMAB,Cystitis,2018-05-18,not_new,pt,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,not_new,,lexical,not_new
+P0116,DENOSUMAB,Dermatitis,2018-05-18,not_new,pt,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,not_new,,lexical,not_new
+P0117,DENOSUMAB,Ear infection,2018-05-18,not_new,snippet,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,not_new,,lexical,not_new
+P0118,DENOSUMAB,Eczema,2018-05-18,not_new,pt,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,not_new,,lexical,not_new
+P0119,DENOSUMAB,Endocarditis,2018-05-18,not_new,pt,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,not_new,,lexical,not_new
+P0120,DENOSUMAB,Erythema,2018-05-18,not_new,pt,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,not_new,,lexical,not_new
+P0121,DENOSUMAB,Fracture delayed union,2018-05-18,not_new,snippet,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,not_new,,lexical,not_new
+P0122,DENOSUMAB,Headache,2018-05-18,new,,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,new,not_labeled,judge_on_prior_label,new
+P0123,DENOSUMAB,Hypercholesterolaemia,2018-05-18,not_new,pt,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,not_new,,lexical,not_new
+P0124,DENOSUMAB,Hypertension,2018-05-18,new,,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,new,not_labeled,judge_on_prior_label,new
+P0125,DENOSUMAB,Hypocalcaemia,2018-05-18,not_new,pt,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,not_new,,lexical,not_new
+P0126,DENOSUMAB,Infection,2018-05-18,not_new,pt,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,not_new,,lexical,not_new
+P0127,DENOSUMAB,Low turnover osteopathy,2018-05-18,not_new,snippet,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,not_new,,lexical,not_new
+P0128,DENOSUMAB,Musculoskeletal pain,2018-05-18,not_new,pt,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,not_new,,lexical,not_new
+P0129,DENOSUMAB,Myalgia,2018-05-18,not_new,pt,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,not_new,,lexical,not_new
+P0130,DENOSUMAB,Nasopharyngitis,2018-05-18,not_new,pt,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,not_new,,lexical,not_new
+P0131,DENOSUMAB,Osteonecrosis of jaw,2018-05-18,not_new,snippet,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,not_new,,lexical,not_new
+P0132,DENOSUMAB,Pain in extremity,2018-05-18,not_new,pt,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,not_new,,lexical,not_new
+P0133,DENOSUMAB,Rash,2018-05-18,not_new,pt,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,not_new,,lexical,not_new
+P0134,DENOSUMAB,Skin infection,2018-05-18,not_new,snippet,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,not_new,,lexical,not_new
+P0135,DENOSUMAB,Spinal fracture,2018-05-18,not_new,snippet,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,not_new,,lexical,not_new
+P0136,DENOSUMAB,Swelling face,2018-05-18,not_new,snippet,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,not_new,,lexical,not_new
+P0137,DENOSUMAB,Throat tightness,2018-05-18,not_new,pt,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,not_new,,lexical,not_new
+P0138,DENOSUMAB,Urinary tract infection,2018-05-18,not_new,snippet,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,not_new,,lexical,not_new
+P0139,DENOSUMAB,Urticaria,2018-05-18,not_new,pt,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,155,2017-06-22,26031,not_new,,lexical,not_new
+P0140,DENOSUMAB,Lichen planus,2019-05-24,not_new,,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,165,2019-05-14,29269,new,related_term_labeled,judge_on_prior_label,new
+P0141,DENOSUMAB,Lichenoid keratosis,2019-05-24,new,,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,165,2019-05-14,29269,new,not_labeled,judge_on_prior_label,new
+P0142,DENOSUMAB,Oral lichenoid reaction,2019-05-24,new,,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,165,2019-05-14,29269,new,not_labeled,judge_on_prior_label,new
+P0143,DENOSUMAB,Alopecia,2019-07-26,new,,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,166,2019-06-11,29352,new,not_labeled,judge_on_prior_label,new
+P0144,DENOSUMAB,Anti-neutrophil cytoplasmic antibody positive vasculitis,2021-05-12,new,,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,171,2020-03-27,29495,new,not_labeled,judge_on_prior_label,new
+P0145,DENOSUMAB,Cutaneous vasculitis,2021-05-12,new,,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,171,2020-03-27,29495,new,not_labeled,judge_on_prior_label,new
+P0146,DENOSUMAB,Drug reaction with eosinophilia and systemic symptoms,2021-05-12,not_new,,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,171,2020-03-27,29495,new,related_term_labeled,judge_on_prior_label,new
+P0147,DENOSUMAB,Vasculitis,2021-05-12,new,,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,171,2020-03-27,29495,new,not_labeled,judge_on_prior_label,new
+P0148,DENOSUMAB,Hypercalcaemia,2022-05-19,new,,innovator,49e5afe9-a0c7-40c4-af9f-f287a80c5c88,172,2021-05-27,29614,new,not_labeled,judge_on_prior_label,new
+P0149,DEXAMETHASONE,Vision blurred,2018-04-23,unknown,,generic,a9fd2013-0797-4ec4-82c5-07d282522625,1006,2017-07-12,22133,new,,generic_absence_is_unknown,unknown
+P0150,DIAZEPAM,Death,2021-02-05,not_new,pt,innovator,554baee5-b171-4452-a50a-41a0946f956c,14,2020-11-05,13814,not_new,,lexical,not_new
+P0151,DIAZEPAM,Drug abuse,2021-02-05,not_new,pt,innovator,554baee5-b171-4452-a50a-41a0946f956c,14,2020-11-05,13814,not_new,,lexical,not_new
+P0152,DIAZEPAM,Drug dependence,2021-02-05,not_new,snippet,innovator,554baee5-b171-4452-a50a-41a0946f956c,14,2020-11-05,13814,not_new,,lexical,not_new
+P0153,DIAZEPAM,Drug withdrawal syndrome,2021-02-05,not_new,,innovator,554baee5-b171-4452-a50a-41a0946f956c,14,2020-11-05,13814,new,labeled,judge_on_prior_label,not_new
+P0154,DIAZEPAM,Intentional product misuse,2021-02-05,not_new,,innovator,554baee5-b171-4452-a50a-41a0946f956c,14,2020-11-05,13814,new,related_term_labeled,judge_on_prior_label,new
+P0155,DIAZEPAM,Overdose,2021-02-05,new,,innovator,554baee5-b171-4452-a50a-41a0946f956c,14,2020-11-05,13814,new,not_labeled,judge_on_prior_label,new
+P0156,DIMETHYL FUMARATE,Blood bilirubin increased,2017-01-19,new,,innovator,665d7e74-036c-5f68-5b67-ab84b9b49151,34,2016-12-22,9151,new,not_labeled,judge_on_prior_label,new
+P0157,DIMETHYL FUMARATE,Liver function test abnormal,2017-01-19,not_new,,innovator,665d7e74-036c-5f68-5b67-ab84b9b49151,34,2016-12-22,9151,new,related_term_labeled,judge_on_prior_label,new
+P0158,DIMETHYL FUMARATE,Liver injury,2017-01-19,not_new,,innovator,665d7e74-036c-5f68-5b67-ab84b9b49151,34,2016-12-22,9151,new,related_term_labeled,judge_on_prior_label,new
+P0159,DIMETHYL FUMARATE,Transaminases increased,2017-01-19,not_new,,innovator,665d7e74-036c-5f68-5b67-ab84b9b49151,34,2016-12-22,9151,new,labeled,judge_on_prior_label,not_new
+P0160,DIMETHYL FUMARATE,Aspergillus infection,2019-12-11,new,,innovator,665d7e74-036c-5f68-5b67-ab84b9b49151,41,2019-07-17,12354,new,not_labeled,judge_on_prior_label,new
+P0161,DIMETHYL FUMARATE,Candida infection,2019-12-11,new,,innovator,665d7e74-036c-5f68-5b67-ab84b9b49151,41,2019-07-17,12354,new,not_labeled,judge_on_prior_label,new
+P0162,DIMETHYL FUMARATE,Cytomegalovirus infection,2019-12-11,new,,innovator,665d7e74-036c-5f68-5b67-ab84b9b49151,41,2019-07-17,12354,new,not_labeled,judge_on_prior_label,new
+P0163,DIMETHYL FUMARATE,Herpes simplex,2019-12-11,new,,innovator,665d7e74-036c-5f68-5b67-ab84b9b49151,41,2019-07-17,12354,new,not_labeled,judge_on_prior_label,new
+P0164,DIMETHYL FUMARATE,Herpes zoster,2019-12-11,new,,innovator,665d7e74-036c-5f68-5b67-ab84b9b49151,41,2019-07-17,12354,new,not_labeled,judge_on_prior_label,new
+P0165,DIMETHYL FUMARATE,Herpes zoster disseminated,2019-12-11,new,,innovator,665d7e74-036c-5f68-5b67-ab84b9b49151,41,2019-07-17,12354,new,not_labeled,judge_on_prior_label,new
+P0166,DIMETHYL FUMARATE,Herpes zoster meningoencephalitis,2019-12-11,new,,innovator,665d7e74-036c-5f68-5b67-ab84b9b49151,41,2019-07-17,12354,new,not_labeled,judge_on_prior_label,new
+P0167,DIMETHYL FUMARATE,Herpes zoster meningomyelitis,2019-12-11,new,,innovator,665d7e74-036c-5f68-5b67-ab84b9b49151,41,2019-07-17,12354,new,not_labeled,judge_on_prior_label,new
+P0168,DIMETHYL FUMARATE,Listeriosis,2019-12-11,new,,innovator,665d7e74-036c-5f68-5b67-ab84b9b49151,41,2019-07-17,12354,new,not_labeled,judge_on_prior_label,new
+P0169,DIMETHYL FUMARATE,Nocardiosis,2019-12-11,new,,innovator,665d7e74-036c-5f68-5b67-ab84b9b49151,41,2019-07-17,12354,new,not_labeled,judge_on_prior_label,new
+P0170,DIMETHYL FUMARATE,Ophthalmic herpes zoster,2019-12-11,new,,innovator,665d7e74-036c-5f68-5b67-ab84b9b49151,41,2019-07-17,12354,new,not_labeled,judge_on_prior_label,new
+P0171,DIMETHYL FUMARATE,Opportunistic infection,2019-12-11,not_new,,innovator,665d7e74-036c-5f68-5b67-ab84b9b49151,41,2019-07-17,12354,new,related_term_labeled,judge_on_prior_label,new
+P0172,DIMETHYL FUMARATE,Progressive multifocal leukoencephalopathy,2019-12-11,not_new,pt,innovator,665d7e74-036c-5f68-5b67-ab84b9b49151,41,2019-07-17,12354,not_new,,lexical,not_new
+P0173,DIMETHYL FUMARATE,Tuberculosis,2019-12-11,new,,innovator,665d7e74-036c-5f68-5b67-ab84b9b49151,41,2019-07-17,12354,new,not_labeled,judge_on_prior_label,new
+P0174,DIMETHYL FUMARATE,West Nile viral infection,2019-12-11,new,,innovator,665d7e74-036c-5f68-5b67-ab84b9b49151,41,2019-07-17,12354,new,not_labeled,judge_on_prior_label,new
+P0175,DIMETHYL FUMARATE,Rhinorrhoea,2021-01-29,new,,innovator,665d7e74-036c-5f68-5b67-ab84b9b49151,45,2020-07-06,14132,new,not_labeled,judge_on_prior_label,new
+P0176,DIMETHYL FUMARATE,Alopecia,2022-02-10,new,,innovator,665d7e74-036c-5f68-5b67-ab84b9b49151,47,2021-06-29,14219,new,not_labeled,judge_on_prior_label,new
+P0177,DIMETHYL FUMARATE,Pancreatitis acute,2022-09-29,not_new,snippet,innovator,665d7e74-036c-5f68-5b67-ab84b9b49151,49,2022-08-23,14159,not_new,,lexical,not_new
+P0178,DIMETHYL FUMARATE,Lymphopenia,2023-02-10,not_new,pt,innovator,665d7e74-036c-5f68-5b67-ab84b9b49151,51,2022-10-31,14018,not_new,,lexical,not_new
+P0179,DIMETHYL FUMARATE,Abdominal pain,2023-12-13,not_new,pt,innovator,665d7e74-036c-5f68-5b67-ab84b9b49151,52,2023-02-24,14783,not_new,,lexical,not_new
+P0180,DIMETHYL FUMARATE,Gastrointestinal haemorrhage,2023-12-13,new,,innovator,665d7e74-036c-5f68-5b67-ab84b9b49151,52,2023-02-24,14783,new,not_labeled,judge_on_prior_label,new
+P0181,DIMETHYL FUMARATE,Gastrointestinal obstruction,2023-12-13,new,,innovator,665d7e74-036c-5f68-5b67-ab84b9b49151,52,2023-02-24,14783,new,not_labeled,judge_on_prior_label,new
+P0182,DIMETHYL FUMARATE,Gastrointestinal perforation,2023-12-13,new,,innovator,665d7e74-036c-5f68-5b67-ab84b9b49151,52,2023-02-24,14783,new,not_labeled,judge_on_prior_label,new
+P0183,DIMETHYL FUMARATE,Gastrointestinal ulcer,2023-12-13,new,,innovator,665d7e74-036c-5f68-5b67-ab84b9b49151,52,2023-02-24,14783,new,not_labeled,judge_on_prior_label,new
+P0184,DIMETHYL FUMARATE,Vomiting,2023-12-13,not_new,pt,innovator,665d7e74-036c-5f68-5b67-ab84b9b49151,52,2023-02-24,14783,not_new,,lexical,not_new
+P0185,ESOMEPRAZOLE MAGNESIUM,Gastric polyps,2018-06-07,not_new,,innovator,f4853677-1622-4037-688b-fdf533a11d96,50,2018-03-02,18290,new,related_term_labeled,judge_on_prior_label,new
+P0186,ESOMEPRAZOLE MAGNESIUM,Tubulointerstitial nephritis,2020-11-27,not_new,,innovator,f4853677-1622-4037-688b-fdf533a11d96,59,2020-06-18,18881,new,labeled,judge_on_prior_label,not_new
+P0187,ESOMEPRAZOLE MAGNESIUM,Acute generalised exanthematous pustulosis,2022-03-04,not_new,,innovator,f4853677-1622-4037-688b-fdf533a11d96,65,2021-12-01,18977,new,related_term_labeled,judge_on_prior_label,new
+P0188,ESOMEPRAZOLE MAGNESIUM,Drug reaction with eosinophilia and systemic symptoms,2022-03-04,new,,innovator,f4853677-1622-4037-688b-fdf533a11d96,65,2021-12-01,18977,new,not_labeled,judge_on_prior_label,new
+P0189,ESOMEPRAZOLE MAGNESIUM,Hypocalcaemia,2022-03-04,not_new,pt,innovator,f4853677-1622-4037-688b-fdf533a11d96,65,2021-12-01,18977,not_new,,lexical,not_new
+P0190,ESOMEPRAZOLE MAGNESIUM,Hypokalaemia,2022-03-04,not_new,pt,innovator,f4853677-1622-4037-688b-fdf533a11d96,65,2021-12-01,18977,not_new,,lexical,not_new
+P0191,ESOMEPRAZOLE MAGNESIUM,Hypomagnesaemia,2022-03-04,not_new,pt,innovator,f4853677-1622-4037-688b-fdf533a11d96,65,2021-12-01,18977,not_new,,lexical,not_new
+P0192,ESOMEPRAZOLE MAGNESIUM,Stevens-Johnson syndrome,2022-03-04,not_new,pt,innovator,f4853677-1622-4037-688b-fdf533a11d96,65,2021-12-01,18977,not_new,,lexical,not_new
+P0193,ESOMEPRAZOLE MAGNESIUM,Toxic epidermal necrolysis,2022-03-04,not_new,pt,innovator,f4853677-1622-4037-688b-fdf533a11d96,65,2021-12-01,18977,not_new,,lexical,not_new
+P0194,ESOMEPRAZOLE MAGNESIUM,Erectile dysfunction,2023-07-18,not_new,,innovator,f4853677-1622-4037-688b-fdf533a11d96,68,2023-06-21,20430,new,labeled,judge_on_prior_label,not_new
+P0195,ETANERCEPT,Headache,2021-02-26,not_new,pt,innovator,a002b40c-097d-47a5-957f-7a7b1807af7f,195,2020-12-22,35234,not_new,,lexical,not_new
+P0196,FLUOXETINE HYDROCHLORIDE,Electrocardiogram QT prolonged,2017-03-24,not_new,snippet,innovator,c88f33ed-6dfb-4c5e-bc01-d8e36dd97299,43,2016-10-28,41664,not_new,,lexical,not_new
+P0197,FLUOXETINE HYDROCHLORIDE,Ejaculation delayed,2021-10-06,not_new,,innovator,c88f33ed-6dfb-4c5e-bc01-d8e36dd97299,51,2020-05-13,41424,new,related_term_labeled,judge_on_prior_label,new
+P0198,FLUOXETINE HYDROCHLORIDE,Ejaculation failure,2021-10-06,not_new,,innovator,c88f33ed-6dfb-4c5e-bc01-d8e36dd97299,51,2020-05-13,41424,new,related_term_labeled,judge_on_prior_label,new
+P0199,FLUOXETINE HYDROCHLORIDE,Erectile dysfunction,2021-10-06,not_new,,innovator,c88f33ed-6dfb-4c5e-bc01-d8e36dd97299,51,2020-05-13,41424,new,labeled,judge_on_prior_label,not_new
+P0200,FLUOXETINE HYDROCHLORIDE,Female orgasmic disorder,2021-10-06,not_new,,innovator,c88f33ed-6dfb-4c5e-bc01-d8e36dd97299,51,2020-05-13,41424,new,labeled,judge_on_prior_label,not_new
+P0201,FLUOXETINE HYDROCHLORIDE,Libido decreased,2021-10-06,not_new,pt,innovator,c88f33ed-6dfb-4c5e-bc01-d8e36dd97299,51,2020-05-13,41424,not_new,,lexical,not_new
+P0202,FLUOXETINE HYDROCHLORIDE,Sexual dysfunction,2021-10-06,not_new,pt,innovator,c88f33ed-6dfb-4c5e-bc01-d8e36dd97299,51,2020-05-13,41424,not_new,,lexical,not_new
+P0203,FLUOXETINE HYDROCHLORIDE,Anosmia,2023-08-18,new,,innovator,c88f33ed-6dfb-4c5e-bc01-d8e36dd97299,55,2022-02-01,42451,new,not_labeled,judge_on_prior_label,new
+P0204,FLUOXETINE HYDROCHLORIDE,Drug reaction with eosinophilia and systemic symptoms,2023-08-18,not_new,,innovator,c88f33ed-6dfb-4c5e-bc01-d8e36dd97299,55,2022-02-01,42451,new,related_term_labeled,judge_on_prior_label,new
+P0205,FLUOXETINE HYDROCHLORIDE,Hyposmia,2023-08-18,new,,innovator,c88f33ed-6dfb-4c5e-bc01-d8e36dd97299,55,2022-02-01,42451,new,not_labeled,judge_on_prior_label,new
+P0206,FLUOXETINE HYDROCHLORIDE,Postpartum haemorrhage,2023-08-18,not_new,,innovator,c88f33ed-6dfb-4c5e-bc01-d8e36dd97299,55,2022-02-01,42451,new,related_term_labeled,judge_on_prior_label,new
+P0207,FLUOXETINE HYDROCHLORIDE,Serotonin syndrome,2023-08-18,not_new,pt,innovator,c88f33ed-6dfb-4c5e-bc01-d8e36dd97299,55,2022-02-01,42451,not_new,,lexical,not_new
+P0208,FUROSEMIDE,Electrolyte imbalance,2022-08-31,not_new,pt,innovator,39fd32f2-6bb7-4a65-d298-e48d26bc80c7,27,2022-07-15,17366,not_new,,lexical,not_new
+P0209,FUROSEMIDE,Fluid imbalance,2022-08-31,not_new,,innovator,39fd32f2-6bb7-4a65-d298-e48d26bc80c7,27,2022-07-15,17366,new,labeled,judge_on_prior_label,not_new
+P0210,FUROSEMIDE,Metabolic disorder,2022-08-31,not_new,,innovator,39fd32f2-6bb7-4a65-d298-e48d26bc80c7,27,2022-07-15,17366,new,related_term_labeled,judge_on_prior_label,new
+P0211,FUROSEMIDE,Ototoxicity,2022-08-31,not_new,pt,innovator,39fd32f2-6bb7-4a65-d298-e48d26bc80c7,27,2022-07-15,17366,not_new,,lexical,not_new
+P0212,FUROSEMIDE,Renal impairment,2022-08-31,not_new,pt,innovator,39fd32f2-6bb7-4a65-d298-e48d26bc80c7,27,2022-07-15,17366,not_new,,lexical,not_new
+P0213,FUROSEMIDE,Urinary retention,2022-08-31,not_new,pt,innovator,39fd32f2-6bb7-4a65-d298-e48d26bc80c7,27,2022-07-15,17366,not_new,,lexical,not_new
+P0214,GABAPENTIN,Agitation,2017-03-24,unknown,,none,,,,,unknown,,lexical,unknown
+P0215,GABAPENTIN,Pemphigoid,2020-04-02,unknown,,none,,,,,unknown,,lexical,unknown
+P0216,GABAPENTIN,Respiratory depression,2020-04-02,unknown,,none,,,,,unknown,,lexical,unknown
+P0217,GABAPENTIN,Sedation,2020-04-02,unknown,,none,,,,,unknown,,lexical,unknown
+P0218,HYDROCHLOROTHIAZIDE,Skin cancer,2020-08-20,not_new,pt,innovator,a3eb7294-f913-434b-896c-da028bfebc73,15,2020-05-04,10590,not_new,,lexical,not_new
+P0219,HYDROCHLOROTHIAZIDE,Squamous cell carcinoma of skin,2020-08-20,not_new,snippet,innovator,a3eb7294-f913-434b-896c-da028bfebc73,15,2020-05-04,10590,not_new,,lexical,not_new
+P0220,IBUPROFEN,Cardiac failure,2017-08-23,not_new,snippet,innovator,1a665e64-9f30-be37-4a83-38789f1f1e89,24,2017-07-28,2618,not_new,,lexical,not_new
+P0221,IBUPROFEN,Cerebrovascular accident,2017-08-23,not_new,snippet,innovator,1a665e64-9f30-be37-4a83-38789f1f1e89,24,2017-07-28,2618,not_new,,lexical,not_new
+P0222,IBUPROFEN,Myocardial infarction,2017-08-23,not_new,snippet,innovator,1a665e64-9f30-be37-4a83-38789f1f1e89,24,2017-07-28,2618,not_new,,lexical,not_new
+P0223,INFLIXIMAB,Agranulocytosis,2017-10-25,new,,innovator,a0a046c1-056d-45a9-bfd9-13b47c24f257,26,2017-06-26,55339,new,not_labeled,judge_on_prior_label,new
+P0224,INFLIXIMAB,Anaphylactic reaction,2017-10-25,not_new,snippet,innovator,a0a046c1-056d-45a9-bfd9-13b47c24f257,26,2017-06-26,55339,not_new,,lexical,not_new
+P0225,INFLIXIMAB,Arrhythmia,2017-10-25,not_new,,innovator,a0a046c1-056d-45a9-bfd9-13b47c24f257,26,2017-06-26,55339,new,related_term_labeled,judge_on_prior_label,new
+P0226,INFLIXIMAB,Blindness transient,2017-10-25,not_new,snippet,innovator,a0a046c1-056d-45a9-bfd9-13b47c24f257,26,2017-06-26,55339,not_new,,lexical,not_new
+P0227,INFLIXIMAB,Cerebrovascular accident,2017-10-25,new,,innovator,a0a046c1-056d-45a9-bfd9-13b47c24f257,26,2017-06-26,55339,new,not_labeled,judge_on_prior_label,new
+P0228,INFLIXIMAB,Cervix carcinoma,2017-10-25,not_new,,innovator,a0a046c1-056d-45a9-bfd9-13b47c24f257,26,2017-06-26,55339,new,related_term_labeled,judge_on_prior_label,new
+P0229,INFLIXIMAB,Hypertension,2017-10-25,not_new,pt,innovator,a0a046c1-056d-45a9-bfd9-13b47c24f257,26,2017-06-26,55339,not_new,,lexical,not_new
+P0230,INFLIXIMAB,Hypotension,2017-10-25,not_new,pt,innovator,a0a046c1-056d-45a9-bfd9-13b47c24f257,26,2017-06-26,55339,not_new,,lexical,not_new
+P0231,INFLIXIMAB,Infusion related reaction,2017-10-25,not_new,snippet,innovator,a0a046c1-056d-45a9-bfd9-13b47c24f257,26,2017-06-26,55339,not_new,,lexical,not_new
+P0232,INFLIXIMAB,Myocardial infarction,2017-10-25,not_new,,innovator,a0a046c1-056d-45a9-bfd9-13b47c24f257,26,2017-06-26,55339,new,labeled,judge_on_prior_label,not_new
+P0233,INFLIXIMAB,Myocardial ischaemia,2017-10-25,not_new,pt,innovator,a0a046c1-056d-45a9-bfd9-13b47c24f257,26,2017-06-26,55339,not_new,,lexical,not_new
+P0234,INFLIXIMAB,Anaphylactic shock,2018-06-19,not_new,,innovator,a0a046c1-056d-45a9-bfd9-13b47c24f257,27,2017-11-06,56970,new,related_term_labeled,judge_on_prior_label,new
+P0235,INFLIXIMAB,Cryptococcosis,2018-06-19,not_new,,innovator,a0a046c1-056d-45a9-bfd9-13b47c24f257,27,2017-11-06,56970,new,related_term_labeled,judge_on_prior_label,new
+P0236,INFLIXIMAB,Leukaemia,2018-06-19,not_new,pt,innovator,a0a046c1-056d-45a9-bfd9-13b47c24f257,27,2017-11-06,56970,not_new,,lexical,not_new
+P0237,INFLIXIMAB,Salmonellosis,2018-06-19,not_new,,innovator,a0a046c1-056d-45a9-bfd9-13b47c24f257,27,2017-11-06,56970,new,related_term_labeled,judge_on_prior_label,new
+P0238,INSULIN GLARGINE,Cutaneous amyloidosis,2019-11-15,new,,innovator,0ad21db3-2b1c-4ed9-a687-bdd6a74d0aae,19,2019-01-31,15456,new,not_labeled,judge_on_prior_label,new
+P0239,INSULIN GLARGINE,Hyperglycaemia,2019-11-15,not_new,pt,innovator,0ad21db3-2b1c-4ed9-a687-bdd6a74d0aae,19,2019-01-31,15456,not_new,,lexical,not_new
+P0240,INSULIN GLARGINE,Hypoglycaemia,2019-11-15,not_new,pt,innovator,0ad21db3-2b1c-4ed9-a687-bdd6a74d0aae,19,2019-01-31,15456,not_new,,lexical,not_new
+P0241,INSULIN GLARGINE,Lipodystrophy acquired,2019-11-15,not_new,snippet,innovator,0ad21db3-2b1c-4ed9-a687-bdd6a74d0aae,19,2019-01-31,15456,not_new,,lexical,not_new
+P0242,INSULIN LISPRO,Cutaneous amyloidosis,2019-11-15,new,,innovator,0691def8-4a7b-4de3-866f-a280989f47f1,7,2019-06-14,15153,new,not_labeled,judge_on_prior_label,new
+P0243,INSULIN LISPRO,Hyperglycaemia,2019-11-15,not_new,pt,innovator,0691def8-4a7b-4de3-866f-a280989f47f1,7,2019-06-14,15153,not_new,,lexical,not_new
+P0244,INSULIN LISPRO,Hypoglycaemia,2019-11-15,not_new,pt,innovator,0691def8-4a7b-4de3-866f-a280989f47f1,7,2019-06-14,15153,not_new,,lexical,not_new
+P0245,INSULIN LISPRO,Lipodystrophy acquired,2019-11-15,not_new,,innovator,0691def8-4a7b-4de3-866f-a280989f47f1,7,2019-06-14,15153,new,labeled,judge_on_prior_label,not_new
+P0246,INSULIN LISPRO,Medication error,2023-08-31,not_new,snippet,innovator,0691def8-4a7b-4de3-866f-a280989f47f1,11,2020-12-04,16046,not_new,,lexical,not_new
+P0247,INTERFERON BETA-1A,Haemolytic anaemia,2020-03-27,not_new,,innovator,d70a39cc-de15-4c12-a1ec-8063b69ea0e1,13,2019-07-26,11186,new,related_term_labeled,judge_on_prior_label,new
+P0248,INTERFERON BETA-1A,Injection site abscess,2021-11-03,not_new,pt,innovator,d70a39cc-de15-4c12-a1ec-8063b69ea0e1,17,2021-07-06,11204,not_new,,lexical,not_new
+P0249,INTERFERON BETA-1A,Injection site bruising,2021-11-03,not_new,,innovator,d70a39cc-de15-4c12-a1ec-8063b69ea0e1,17,2021-07-06,11204,new,labeled,judge_on_prior_label,not_new
+P0250,INTERFERON BETA-1A,Injection site cellulitis,2021-11-03,not_new,,innovator,d70a39cc-de15-4c12-a1ec-8063b69ea0e1,17,2021-07-06,11204,new,labeled,judge_on_prior_label,not_new
+P0251,INTERFERON BETA-1A,Injection site erythema,2021-11-03,not_new,,innovator,d70a39cc-de15-4c12-a1ec-8063b69ea0e1,17,2021-07-06,11204,new,related_term_labeled,judge_on_prior_label,new
+P0252,INTERFERON BETA-1A,Injection site inflammation,2021-11-03,not_new,pt,innovator,d70a39cc-de15-4c12-a1ec-8063b69ea0e1,17,2021-07-06,11204,not_new,,lexical,not_new
+P0253,INTERFERON BETA-1A,Injection site mass,2021-11-03,not_new,,innovator,d70a39cc-de15-4c12-a1ec-8063b69ea0e1,17,2021-07-06,11204,new,related_term_labeled,judge_on_prior_label,new
+P0254,INTERFERON BETA-1A,Injection site necrosis,2021-11-03,not_new,,innovator,d70a39cc-de15-4c12-a1ec-8063b69ea0e1,17,2021-07-06,11204,new,related_term_labeled,judge_on_prior_label,new
+P0255,INTERFERON BETA-1A,Injection site pain,2021-11-03,not_new,pt,innovator,d70a39cc-de15-4c12-a1ec-8063b69ea0e1,17,2021-07-06,11204,not_new,,lexical,not_new
+P0256,INTERFERON BETA-1A,Injection site reaction,2021-11-03,not_new,pt,innovator,d70a39cc-de15-4c12-a1ec-8063b69ea0e1,17,2021-07-06,11204,not_new,,lexical,not_new
+P0257,INTERFERON BETA-1A,Pulmonary arterial hypertension,2023-07-28,new,,innovator,d70a39cc-de15-4c12-a1ec-8063b69ea0e1,20,2022-11-29,12785,new,not_labeled,judge_on_prior_label,new
+P0258,LAMOTRIGINE,Haemophagocytic lymphohistiocytosis,2018-06-27,not_new,pt,innovator,d7e3572d-56fe-4727-2bb4-013ccca22678,29,2018-05-25,43763,not_new,,lexical,not_new
+P0259,LAMOTRIGINE,Hypertriglyceridaemia,2019-08-14,new,,innovator,d7e3572d-56fe-4727-2bb4-013ccca22678,30,2018-07-30,43653,new,not_labeled,judge_on_prior_label,new
+P0260,LAMOTRIGINE,Hypogammaglobulinaemia,2019-09-25,not_new,,innovator,d7e3572d-56fe-4727-2bb4-013ccca22678,31,2019-08-27,43675,new,related_term_labeled,judge_on_prior_label,new
+P0261,LAMOTRIGINE,Tubulointerstitial nephritis,2020-08-31,not_new,,innovator,d7e3572d-56fe-4727-2bb4-013ccca22678,33,2020-03-16,43697,new,related_term_labeled,judge_on_prior_label,new
+P0262,LAMOTRIGINE,Uveitis,2020-08-31,not_new,pt,innovator,d7e3572d-56fe-4727-2bb4-013ccca22678,33,2020-03-16,43697,not_new,,lexical,not_new
+P0263,LAMOTRIGINE,Arrhythmia,2020-10-09,not_new,,innovator,d7e3572d-56fe-4727-2bb4-013ccca22678,33,2020-03-16,43697,new,related_term_labeled,judge_on_prior_label,new
+P0264,LAMOTRIGINE,Conduction disorder,2020-10-09,new,,innovator,d7e3572d-56fe-4727-2bb4-013ccca22678,33,2020-03-16,43697,new,not_labeled,judge_on_prior_label,new
+P0265,LAMOTRIGINE,Electrocardiogram QRS complex prolonged,2020-10-09,new,,innovator,d7e3572d-56fe-4727-2bb4-013ccca22678,33,2020-03-16,43697,new,not_labeled,judge_on_prior_label,new
+P0266,LAMOTRIGINE,Sudden death,2020-10-09,not_new,,innovator,d7e3572d-56fe-4727-2bb4-013ccca22678,33,2020-03-16,43697,new,related_term_labeled,judge_on_prior_label,new
+P0267,LAMOTRIGINE,Death,2021-03-31,not_new,pt,innovator,d7e3572d-56fe-4727-2bb4-013ccca22678,34,2020-10-22,44846,not_new,,lexical,not_new
+P0268,LANSOPRAZOLE,Blood chromogranin A increased,2017-10-18,new,,innovator,71ba78cb-7e46-43eb-9425-fa130f537f84,30,2016-11-07,17068,new,not_labeled,judge_on_prior_label,new
+P0269,LANSOPRAZOLE,False positive investigation result,2017-10-18,new,,innovator,71ba78cb-7e46-43eb-9425-fa130f537f84,30,2016-11-07,17068,new,not_labeled,judge_on_prior_label,new
+P0270,LANSOPRAZOLE,Gastric polyps,2018-06-07,not_new,snippet,innovator,71ba78cb-7e46-43eb-9425-fa130f537f84,32,2018-04-26,19064,not_new,,lexical,not_new
+P0271,LANSOPRAZOLE,Cardiac valve thickening,2020-09-11,new,,innovator,71ba78cb-7e46-43eb-9425-fa130f537f84,36,2020-07-02,19628,new,not_labeled,judge_on_prior_label,new
+P0272,LANSOPRAZOLE,Tubulointerstitial nephritis,2020-11-27,not_new,,innovator,71ba78cb-7e46-43eb-9425-fa130f537f84,37,2020-09-28,20087,new,labeled,judge_on_prior_label,not_new
+P0273,LANSOPRAZOLE,Acute generalised exanthematous pustulosis,2022-03-04,not_new,,innovator,71ba78cb-7e46-43eb-9425-fa130f537f84,40,2021-05-28,20290,new,related_term_labeled,judge_on_prior_label,new
+P0274,LANSOPRAZOLE,Arrhythmia,2022-03-04,not_new,pt,innovator,71ba78cb-7e46-43eb-9425-fa130f537f84,40,2021-05-28,20290,not_new,,lexical,not_new
+P0275,LANSOPRAZOLE,Drug reaction with eosinophilia and systemic symptoms,2022-03-04,not_new,,innovator,71ba78cb-7e46-43eb-9425-fa130f537f84,40,2021-05-28,20290,new,related_term_labeled,judge_on_prior_label,new
+P0276,LANSOPRAZOLE,Hypocalcaemia,2022-03-04,not_new,,innovator,71ba78cb-7e46-43eb-9425-fa130f537f84,40,2021-05-28,20290,new,related_term_labeled,judge_on_prior_label,new
+P0277,LANSOPRAZOLE,Hypokalaemia,2022-03-04,not_new,,innovator,71ba78cb-7e46-43eb-9425-fa130f537f84,40,2021-05-28,20290,new,related_term_labeled,judge_on_prior_label,new
+P0278,LANSOPRAZOLE,Hypomagnesaemia,2022-03-04,not_new,pt,innovator,71ba78cb-7e46-43eb-9425-fa130f537f84,40,2021-05-28,20290,not_new,,lexical,not_new
+P0279,LANSOPRAZOLE,Hyponatraemia,2022-03-04,not_new,,innovator,71ba78cb-7e46-43eb-9425-fa130f537f84,40,2021-05-28,20290,new,related_term_labeled,judge_on_prior_label,new
+P0280,LANSOPRAZOLE,Seizure,2022-03-04,not_new,snippet,innovator,71ba78cb-7e46-43eb-9425-fa130f537f84,40,2021-05-28,20290,not_new,,lexical,not_new
+P0281,LANSOPRAZOLE,Severe cutaneous adverse reaction,2022-03-04,not_new,,innovator,71ba78cb-7e46-43eb-9425-fa130f537f84,40,2021-05-28,20290,new,labeled,judge_on_prior_label,not_new
+P0282,LANSOPRAZOLE,Stevens-Johnson syndrome,2022-03-04,not_new,pt,innovator,71ba78cb-7e46-43eb-9425-fa130f537f84,40,2021-05-28,20290,not_new,,lexical,not_new
+P0283,LANSOPRAZOLE,Tetany,2022-03-04,not_new,pt,innovator,71ba78cb-7e46-43eb-9425-fa130f537f84,40,2021-05-28,20290,not_new,,lexical,not_new
+P0284,LANSOPRAZOLE,Toxic epidermal necrolysis,2022-03-04,not_new,pt,innovator,71ba78cb-7e46-43eb-9425-fa130f537f84,40,2021-05-28,20290,not_new,,lexical,not_new
+P0285,LENALIDOMIDE,Acute graft versus host disease,2017-02-22,new,,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,new,not_labeled,judge_on_prior_label,new
+P0286,LENALIDOMIDE,Anaemia,2017-02-22,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0287,LENALIDOMIDE,Angioedema,2017-02-22,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0288,LENALIDOMIDE,Asthenia,2017-02-22,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0289,LENALIDOMIDE,Basal cell carcinoma,2017-02-22,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0290,LENALIDOMIDE,Bronchitis,2017-02-22,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0291,LENALIDOMIDE,Cerebrovascular accident,2017-02-22,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0292,LENALIDOMIDE,Cough,2017-02-22,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0293,LENALIDOMIDE,Deep vein thrombosis,2017-02-22,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0294,LENALIDOMIDE,Diarrhoea,2017-02-22,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0295,LENALIDOMIDE,Embolism arterial,2017-02-22,not_new,,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,new,labeled,judge_on_prior_label,not_new
+P0296,LENALIDOMIDE,Embolism venous,2017-02-22,not_new,,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,new,labeled,judge_on_prior_label,not_new
+P0297,LENALIDOMIDE,Fatigue,2017-02-22,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0298,LENALIDOMIDE,Gastroenteritis,2017-02-22,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0299,LENALIDOMIDE,Haematotoxicity,2017-02-22,not_new,snippet,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0300,LENALIDOMIDE,Hepatic cytolysis,2017-02-22,not_new,snippet,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0301,LENALIDOMIDE,Hepatic failure,2017-02-22,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0302,LENALIDOMIDE,Hepatitis B reactivation,2017-02-22,new,,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,new,not_labeled,judge_on_prior_label,new
+P0303,LENALIDOMIDE,Hepatitis cholestatic,2017-02-22,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0304,LENALIDOMIDE,Hepatitis toxic,2017-02-22,not_new,snippet,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0305,LENALIDOMIDE,Herpes zoster reactivation,2017-02-22,not_new,,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,new,related_term_labeled,judge_on_prior_label,new
+P0306,LENALIDOMIDE,Hyperthyroidism,2017-02-22,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0307,LENALIDOMIDE,Hypothyroidism,2017-02-22,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0308,LENALIDOMIDE,Leukopenia,2017-02-22,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0309,LENALIDOMIDE,Liver function test abnormal,2017-02-22,not_new,snippet,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0310,LENALIDOMIDE,Mixed liver injury,2017-02-22,not_new,snippet,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0311,LENALIDOMIDE,Muscle spasms,2017-02-22,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0312,LENALIDOMIDE,Myocardial infarction,2017-02-22,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0313,LENALIDOMIDE,Nasopharyngitis,2017-02-22,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0314,LENALIDOMIDE,Neutropenia,2017-02-22,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0315,LENALIDOMIDE,Pneumonia,2017-02-22,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0316,LENALIDOMIDE,Pneumonitis,2017-02-22,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0317,LENALIDOMIDE,Pulmonary embolism,2017-02-22,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0318,LENALIDOMIDE,Pyrexia,2017-02-22,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0319,LENALIDOMIDE,Rash,2017-02-22,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0320,LENALIDOMIDE,Second primary malignancy,2017-02-22,not_new,,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,new,labeled,judge_on_prior_label,not_new
+P0321,LENALIDOMIDE,Squamous cell carcinoma of skin,2017-02-22,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0322,LENALIDOMIDE,Stevens-Johnson syndrome,2017-02-22,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0323,LENALIDOMIDE,Thrombocytopenia,2017-02-22,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0324,LENALIDOMIDE,Thyroid disorder,2017-02-22,not_new,,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,new,related_term_labeled,judge_on_prior_label,new
+P0325,LENALIDOMIDE,Toxic epidermal necrolysis,2017-02-22,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0326,LENALIDOMIDE,Tumour flare,2017-02-22,not_new,snippet,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0327,LENALIDOMIDE,Tumour lysis syndrome,2017-02-22,not_new,snippet,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0328,LENALIDOMIDE,Upper respiratory tract infection,2017-02-22,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,22,2016-02-04,54737,not_new,,lexical,not_new
+P0329,LENALIDOMIDE,Acute myocardial infarction,2017-09-15,not_new,,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,24,2017-03-10,66355,new,labeled,judge_on_prior_label,not_new
+P0330,LENALIDOMIDE,Cardiac failure,2017-09-15,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,24,2017-03-10,66355,not_new,,lexical,not_new
+P0331,LENALIDOMIDE,Chronic obstructive pulmonary disease,2017-09-15,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,24,2017-03-10,66355,not_new,,lexical,not_new
+P0332,LENALIDOMIDE,Drug reaction with eosinophilia and systemic symptoms,2017-09-15,not_new,,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,24,2017-03-10,66355,new,labeled,judge_on_prior_label,not_new
+P0333,LENALIDOMIDE,Dysgeusia,2017-09-15,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,24,2017-03-10,66355,not_new,,lexical,not_new
+P0334,LENALIDOMIDE,Headache,2017-09-15,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,24,2017-03-10,66355,not_new,,lexical,not_new
+P0335,LENALIDOMIDE,Insomnia,2017-09-15,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,24,2017-03-10,66355,not_new,,lexical,not_new
+P0336,LENALIDOMIDE,Lethargy,2017-09-15,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,24,2017-03-10,66355,not_new,,lexical,not_new
+P0337,LENALIDOMIDE,Neuropathy peripheral,2017-09-15,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,24,2017-03-10,66355,not_new,,lexical,not_new
+P0338,LENALIDOMIDE,Oral herpes,2017-09-15,not_new,,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,24,2017-03-10,66355,new,related_term_labeled,judge_on_prior_label,new
+P0339,LENALIDOMIDE,Supraventricular tachycardia,2017-09-15,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,24,2017-03-10,66355,not_new,,lexical,not_new
+P0340,LENALIDOMIDE,Vertigo,2017-09-15,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,24,2017-03-10,66355,not_new,,lexical,not_new
+P0341,LENALIDOMIDE,Cardiac arrest,2017-11-30,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,24,2017-03-10,66355,not_new,,lexical,not_new
+P0342,LENALIDOMIDE,Cardio-respiratory arrest,2017-11-30,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,24,2017-03-10,66355,not_new,,lexical,not_new
+P0343,LENALIDOMIDE,Completed suicide,2017-11-30,new,,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,24,2017-03-10,66355,new,not_labeled,judge_on_prior_label,new
+P0344,LENALIDOMIDE,Death,2017-11-30,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,24,2017-03-10,66355,not_new,,lexical,not_new
+P0345,LENALIDOMIDE,Intestinal ischaemia,2017-11-30,not_new,,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,24,2017-03-10,66355,new,related_term_labeled,judge_on_prior_label,new
+P0346,LENALIDOMIDE,Large intestine perforation,2017-11-30,not_new,,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,24,2017-03-10,66355,new,related_term_labeled,judge_on_prior_label,new
+P0347,LENALIDOMIDE,Myocarditis,2017-11-30,new,,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,24,2017-03-10,66355,new,not_labeled,judge_on_prior_label,new
+P0348,LENALIDOMIDE,Sudden death,2017-11-30,not_new,pt,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,24,2017-03-10,66355,not_new,,lexical,not_new
+P0349,LENALIDOMIDE,Transplant rejection,2017-11-30,new,,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,24,2017-03-10,66355,new,not_labeled,judge_on_prior_label,new
+P0350,LENALIDOMIDE,Progressive multifocal leukoencephalopathy,2019-01-22,new,,innovator,5fa97bf5-28a2-48f1-8955-f56012d296be,29,2017-12-12,68368,new,not_labeled,judge_on_prior_label,new
+P0351,LEVOTHYROXINE SODIUM,Abdominal pain,2017-08-31,not_new,pt,generic,1e11ad30-1041-4520-10b0-8f9d30d30fcc,1506,2017-03-03,12918,not_new,,lexical,not_new
+P0352,LEVOTHYROXINE SODIUM,Adrenocortical insufficiency acute,2017-08-31,not_new,snippet,generic,1e11ad30-1041-4520-10b0-8f9d30d30fcc,1506,2017-03-03,12918,not_new,,lexical,not_new
+P0353,LEVOTHYROXINE SODIUM,Affect lability,2017-08-31,not_new,snippet,generic,1e11ad30-1041-4520-10b0-8f9d30d30fcc,1506,2017-03-03,12918,not_new,,lexical,not_new
+P0354,LEVOTHYROXINE SODIUM,Angioedema,2017-08-31,not_new,pt,generic,1e11ad30-1041-4520-10b0-8f9d30d30fcc,1506,2017-03-03,12918,not_new,,lexical,not_new
+P0355,LEVOTHYROXINE SODIUM,Anxiety,2017-08-31,not_new,pt,generic,1e11ad30-1041-4520-10b0-8f9d30d30fcc,1506,2017-03-03,12918,not_new,,lexical,not_new
+P0356,LEVOTHYROXINE SODIUM,Arthralgia,2017-08-31,not_new,pt,generic,1e11ad30-1041-4520-10b0-8f9d30d30fcc,1506,2017-03-03,12918,not_new,,lexical,not_new
+P0357,LEVOTHYROXINE SODIUM,Bone density decreased,2017-08-31,not_new,snippet,generic,1e11ad30-1041-4520-10b0-8f9d30d30fcc,1506,2017-03-03,12918,not_new,,lexical,not_new
+P0358,LEVOTHYROXINE SODIUM,Cardiac disorder,2017-08-31,unknown,,generic,1e11ad30-1041-4520-10b0-8f9d30d30fcc,1506,2017-03-03,12918,new,,generic_absence_is_unknown,unknown
+P0359,LEVOTHYROXINE SODIUM,Diabetes mellitus inadequate control,2017-08-31,not_new,snippet,generic,1e11ad30-1041-4520-10b0-8f9d30d30fcc,1506,2017-03-03,12918,not_new,,lexical,not_new
+P0360,LEVOTHYROXINE SODIUM,Diarrhoea,2017-08-31,not_new,pt,generic,1e11ad30-1041-4520-10b0-8f9d30d30fcc,1506,2017-03-03,12918,not_new,,lexical,not_new
+P0361,LEVOTHYROXINE SODIUM,Flushing,2017-08-31,not_new,pt,generic,1e11ad30-1041-4520-10b0-8f9d30d30fcc,1506,2017-03-03,12918,not_new,,lexical,not_new
+P0362,LEVOTHYROXINE SODIUM,Headache,2017-08-31,not_new,pt,generic,1e11ad30-1041-4520-10b0-8f9d30d30fcc,1506,2017-03-03,12918,not_new,,lexical,not_new
+P0363,LEVOTHYROXINE SODIUM,Hypersensitivity,2017-08-31,not_new,pt,generic,1e11ad30-1041-4520-10b0-8f9d30d30fcc,1506,2017-03-03,12918,not_new,,lexical,not_new
+P0364,LEVOTHYROXINE SODIUM,Hyperthyroidism,2017-08-31,not_new,pt,generic,1e11ad30-1041-4520-10b0-8f9d30d30fcc,1506,2017-03-03,12918,not_new,,lexical,not_new
+P0365,LEVOTHYROXINE SODIUM,Insomnia,2017-08-31,not_new,pt,generic,1e11ad30-1041-4520-10b0-8f9d30d30fcc,1506,2017-03-03,12918,not_new,,lexical,not_new
+P0366,LEVOTHYROXINE SODIUM,Irritability,2017-08-31,not_new,pt,generic,1e11ad30-1041-4520-10b0-8f9d30d30fcc,1506,2017-03-03,12918,not_new,,lexical,not_new
+P0367,LEVOTHYROXINE SODIUM,Liver function test increased,2017-08-31,not_new,snippet,generic,1e11ad30-1041-4520-10b0-8f9d30d30fcc,1506,2017-03-03,12918,not_new,,lexical,not_new
+P0368,LEVOTHYROXINE SODIUM,Muscle spasms,2017-08-31,not_new,snippet,generic,1e11ad30-1041-4520-10b0-8f9d30d30fcc,1506,2017-03-03,12918,not_new,,lexical,not_new
+P0369,LEVOTHYROXINE SODIUM,Nausea,2017-08-31,not_new,pt,generic,1e11ad30-1041-4520-10b0-8f9d30d30fcc,1506,2017-03-03,12918,not_new,,lexical,not_new
+P0370,LEVOTHYROXINE SODIUM,Nervousness,2017-08-31,not_new,pt,generic,1e11ad30-1041-4520-10b0-8f9d30d30fcc,1506,2017-03-03,12918,not_new,,lexical,not_new
+P0371,LEVOTHYROXINE SODIUM,Pruritus,2017-08-31,not_new,pt,generic,1e11ad30-1041-4520-10b0-8f9d30d30fcc,1506,2017-03-03,12918,not_new,,lexical,not_new
+P0372,LEVOTHYROXINE SODIUM,Psychomotor hyperactivity,2017-08-31,not_new,snippet,generic,1e11ad30-1041-4520-10b0-8f9d30d30fcc,1506,2017-03-03,12918,not_new,,lexical,not_new
+P0373,LEVOTHYROXINE SODIUM,Pyrexia,2017-08-31,unknown,,generic,1e11ad30-1041-4520-10b0-8f9d30d30fcc,1506,2017-03-03,12918,new,,generic_absence_is_unknown,unknown
+P0374,LEVOTHYROXINE SODIUM,Rash,2017-08-31,not_new,pt,generic,1e11ad30-1041-4520-10b0-8f9d30d30fcc,1506,2017-03-03,12918,not_new,,lexical,not_new
+P0375,LEVOTHYROXINE SODIUM,Serum sickness,2017-08-31,not_new,pt,generic,1e11ad30-1041-4520-10b0-8f9d30d30fcc,1506,2017-03-03,12918,not_new,,lexical,not_new
+P0376,LEVOTHYROXINE SODIUM,Toxicity to various agents,2017-08-31,not_new,snippet,generic,1e11ad30-1041-4520-10b0-8f9d30d30fcc,1506,2017-03-03,12918,not_new,,lexical,not_new
+P0377,LEVOTHYROXINE SODIUM,Urticaria,2017-08-31,not_new,pt,generic,1e11ad30-1041-4520-10b0-8f9d30d30fcc,1506,2017-03-03,12918,not_new,,lexical,not_new
+P0378,LEVOTHYROXINE SODIUM,Vomiting,2017-08-31,not_new,pt,generic,1e11ad30-1041-4520-10b0-8f9d30d30fcc,1506,2017-03-03,12918,not_new,,lexical,not_new
+P0379,LEVOTHYROXINE SODIUM,Wheezing,2017-08-31,not_new,pt,generic,1e11ad30-1041-4520-10b0-8f9d30d30fcc,1506,2017-03-03,12918,not_new,,lexical,not_new
+P0380,LEVOTHYROXINE SODIUM,Bone development abnormal,2023-11-16,not_new,,innovator,d79526e0-d327-4545-a50c-99678766d817,104,2023-11-02,8133,new,related_term_labeled,judge_on_prior_label,new
+P0381,LEVOTHYROXINE SODIUM,Cognitive disorder,2023-11-16,not_new,,innovator,d79526e0-d327-4545-a50c-99678766d817,104,2023-11-02,8133,new,labeled,judge_on_prior_label,not_new
+P0382,LEVOTHYROXINE SODIUM,Craniosynostosis,2023-11-16,not_new,pt,innovator,d79526e0-d327-4545-a50c-99678766d817,104,2023-11-02,8133,not_new,,lexical,not_new
+P0383,LEVOTHYROXINE SODIUM,Growth retardation,2023-11-16,not_new,,innovator,d79526e0-d327-4545-a50c-99678766d817,104,2023-11-02,8133,new,related_term_labeled,judge_on_prior_label,new
+P0384,LISINOPRIL,Angioedema,2017-09-19,not_new,pt,generic,babb75f0-bccc-44e8-955a-6873344ccc21,3,2017-06-02,12540,not_new,,lexical,not_new
+P0385,LISINOPRIL,Foetal exposure during pregnancy,2021-11-09,unknown,,generic,babb75f0-bccc-44e8-955a-6873344ccc21,8,2020-03-27,12540,new,,generic_absence_is_unknown,unknown
+P0386,LORAZEPAM,Death,2021-02-05,not_new,pt,innovator,89057c93-8155-4040-acec-64e877bd2b4c,16,2021-01-11,15657,not_new,,lexical,not_new
+P0387,LORAZEPAM,Drug abuse,2021-02-05,not_new,pt,innovator,89057c93-8155-4040-acec-64e877bd2b4c,16,2021-01-11,15657,not_new,,lexical,not_new
+P0388,LORAZEPAM,Drug dependence,2021-02-05,not_new,snippet,innovator,89057c93-8155-4040-acec-64e877bd2b4c,16,2021-01-11,15657,not_new,,lexical,not_new
+P0389,LORAZEPAM,Drug withdrawal syndrome,2021-02-05,not_new,snippet,innovator,89057c93-8155-4040-acec-64e877bd2b4c,16,2021-01-11,15657,not_new,,lexical,not_new
+P0390,LORAZEPAM,Intentional product misuse,2021-02-05,not_new,snippet,innovator,89057c93-8155-4040-acec-64e877bd2b4c,16,2021-01-11,15657,not_new,,lexical,not_new
+P0391,LORAZEPAM,Overdose,2021-02-05,not_new,pt,innovator,89057c93-8155-4040-acec-64e877bd2b4c,16,2021-01-11,15657,not_new,,lexical,not_new
+P0392,LORAZEPAM,Crying,2023-01-13,new,,innovator,89057c93-8155-4040-acec-64e877bd2b4c,18,2021-05-05,17130,new,not_labeled,judge_on_prior_label,new
+P0393,LORAZEPAM,Drug withdrawal syndrome neonatal,2023-01-13,not_new,,innovator,89057c93-8155-4040-acec-64e877bd2b4c,18,2021-05-05,17130,new,labeled,judge_on_prior_label,not_new
+P0394,LORAZEPAM,Feeding disorder neonatal,2023-01-13,not_new,,innovator,89057c93-8155-4040-acec-64e877bd2b4c,18,2021-05-05,17130,new,labeled,judge_on_prior_label,not_new
+P0395,LORAZEPAM,Hyperreflexia,2023-01-13,new,,innovator,89057c93-8155-4040-acec-64e877bd2b4c,18,2021-05-05,17130,new,not_labeled,judge_on_prior_label,new
+P0396,LORAZEPAM,Hypotonia neonatal,2023-01-13,not_new,snippet,innovator,89057c93-8155-4040-acec-64e877bd2b4c,18,2021-05-05,17130,not_new,,lexical,not_new
+P0397,LORAZEPAM,Irritability,2023-01-13,not_new,pt,innovator,89057c93-8155-4040-acec-64e877bd2b4c,18,2021-05-05,17130,not_new,,lexical,not_new
+P0398,LORAZEPAM,Lethargy,2023-01-13,not_new,,innovator,89057c93-8155-4040-acec-64e877bd2b4c,18,2021-05-05,17130,new,related_term_labeled,judge_on_prior_label,new
+P0399,LORAZEPAM,Neonatal respiratory depression,2023-01-13,not_new,snippet,innovator,89057c93-8155-4040-acec-64e877bd2b4c,18,2021-05-05,17130,not_new,,lexical,not_new
+P0400,LORAZEPAM,Restlessness,2023-01-13,not_new,,innovator,89057c93-8155-4040-acec-64e877bd2b4c,18,2021-05-05,17130,new,related_term_labeled,judge_on_prior_label,new
+P0401,LORAZEPAM,Sedation complication,2023-01-13,not_new,,innovator,89057c93-8155-4040-acec-64e877bd2b4c,18,2021-05-05,17130,new,related_term_labeled,judge_on_prior_label,new
+P0402,LORAZEPAM,Tremor neonatal,2023-01-13,not_new,,innovator,89057c93-8155-4040-acec-64e877bd2b4c,18,2021-05-05,17130,new,related_term_labeled,judge_on_prior_label,new
+P0403,METHOTREXATE,Hepatotoxicity,2019-12-26,not_new,pt,innovator,9ab8ce16-f7de-41d4-a4c8-1c742621b6d5,7,2019-12-13,29693,not_new,,lexical,not_new
+P0404,METHOTREXATE,Infertility,2019-12-26,not_new,pt,innovator,9ab8ce16-f7de-41d4-a4c8-1c742621b6d5,7,2019-12-13,29693,not_new,,lexical,not_new
+P0405,METHOTREXATE,Teratogenicity,2019-12-26,not_new,snippet,innovator,9ab8ce16-f7de-41d4-a4c8-1c742621b6d5,7,2019-12-13,29693,not_new,,lexical,not_new
+P0406,METHOTREXATE SODIUM,Myelosuppression,2018-03-15,not_new,pt,generic,8f1260de-b60c-4f0e-8af6-0e957b0a281b,1,2017-11-13,27064,not_new,,lexical,not_new
+P0407,METHOTREXATE SODIUM,Neurotoxicity,2018-03-15,unknown,,generic,8f1260de-b60c-4f0e-8af6-0e957b0a281b,1,2017-11-13,27064,new,,generic_absence_is_unknown,unknown
+P0408,METHOTREXATE SODIUM,Stomatitis,2018-03-15,not_new,pt,generic,8f1260de-b60c-4f0e-8af6-0e957b0a281b,1,2017-11-13,27064,not_new,,lexical,not_new
+P0409,METOPROLOL TARTRATE,Hypoglycaemia unawareness,2023-12-22,not_new,,innovator,0283bc9d-6998-493a-824a-d4c85f704111,9,2023-07-24,8305,new,labeled,judge_on_prior_label,not_new
+P0410,NAPROXEN SODIUM,Drug reaction with eosinophilia and systemic symptoms,2021-04-28,unknown,,generic,9d28422f-6f25-4f14-9272-e0907c971f33,24,2021-04-16,24586,new,,generic_absence_is_unknown,unknown
+P0411,NAPROXEN SODIUM,Ductus arteriosus premature closure,2021-04-28,not_new,snippet,generic,9d28422f-6f25-4f14-9272-e0907c971f33,24,2021-04-16,24586,not_new,,lexical,not_new
+P0412,NAPROXEN SODIUM,Foetal renal impairment,2021-04-28,unknown,,generic,9d28422f-6f25-4f14-9272-e0907c971f33,24,2021-04-16,24586,new,,generic_absence_is_unknown,unknown
+P0413,NAPROXEN SODIUM,Immature respiratory system,2021-04-28,unknown,,generic,9d28422f-6f25-4f14-9272-e0907c971f33,24,2021-04-16,24586,new,,generic_absence_is_unknown,unknown
+P0414,NAPROXEN SODIUM,Joint contracture,2021-04-28,unknown,,generic,9d28422f-6f25-4f14-9272-e0907c971f33,24,2021-04-16,24586,new,,generic_absence_is_unknown,unknown
+P0415,NAPROXEN SODIUM,Oligohydramnios,2021-04-28,unknown,,generic,9d28422f-6f25-4f14-9272-e0907c971f33,24,2021-04-16,24586,new,,generic_absence_is_unknown,unknown
+P0416,NAPROXEN SODIUM,Renal impairment neonatal,2021-04-28,unknown,,generic,9d28422f-6f25-4f14-9272-e0907c971f33,24,2021-04-16,24586,new,,generic_absence_is_unknown,unknown
+P0417,NATALIZUMAB,Apraxia,2017-08-16,new,,innovator,c5fdde91-1989-4dd2-9129-4f3323ea2962,26,2017-06-30,33937,new,not_labeled,judge_on_prior_label,new
+P0418,NATALIZUMAB,Ataxia,2017-08-16,not_new,,innovator,c5fdde91-1989-4dd2-9129-4f3323ea2962,26,2017-06-30,33937,new,related_term_labeled,judge_on_prior_label,new
+P0419,NATALIZUMAB,Blindness,2017-08-16,not_new,,innovator,c5fdde91-1989-4dd2-9129-4f3323ea2962,26,2017-06-30,33937,new,related_term_labeled,judge_on_prior_label,new
+P0420,NATALIZUMAB,Cerebellar atrophy,2017-08-16,new,,innovator,c5fdde91-1989-4dd2-9129-4f3323ea2962,26,2017-06-30,33937,new,not_labeled,judge_on_prior_label,new
+P0421,NATALIZUMAB,Cerebellar syndrome,2017-08-16,new,,innovator,c5fdde91-1989-4dd2-9129-4f3323ea2962,26,2017-06-30,33937,new,not_labeled,judge_on_prior_label,new
+P0422,NATALIZUMAB,Coordination abnormal,2017-08-16,not_new,,innovator,c5fdde91-1989-4dd2-9129-4f3323ea2962,26,2017-06-30,33937,new,related_term_labeled,judge_on_prior_label,new
+P0423,NATALIZUMAB,Haemolytic anaemia,2017-08-16,new,,innovator,c5fdde91-1989-4dd2-9129-4f3323ea2962,26,2017-06-30,33937,new,not_labeled,judge_on_prior_label,new
+P0424,NATALIZUMAB,JC virus granule cell neuronopathy,2017-08-16,not_new,,innovator,c5fdde91-1989-4dd2-9129-4f3323ea2962,26,2017-06-30,33937,new,related_term_labeled,judge_on_prior_label,new
+P0425,NATALIZUMAB,Necrotising herpetic retinopathy,2017-08-16,new,,innovator,c5fdde91-1989-4dd2-9129-4f3323ea2962,26,2017-06-30,33937,new,not_labeled,judge_on_prior_label,new
+P0426,NATALIZUMAB,Visual impairment,2017-08-16,not_new,,innovator,c5fdde91-1989-4dd2-9129-4f3323ea2962,26,2017-06-30,33937,new,related_term_labeled,judge_on_prior_label,new
+P0427,NATALIZUMAB,Aspergilloma,2018-04-18,not_new,,innovator,c5fdde91-1989-4dd2-9129-4f3323ea2962,28,2017-12-21,35901,new,related_term_labeled,judge_on_prior_label,new
+P0428,NATALIZUMAB,Candida pneumonia,2018-04-18,not_new,,innovator,c5fdde91-1989-4dd2-9129-4f3323ea2962,28,2017-12-21,35901,new,related_term_labeled,judge_on_prior_label,new
+P0429,NATALIZUMAB,Cryptococcal fungaemia,2018-04-18,not_new,,innovator,c5fdde91-1989-4dd2-9129-4f3323ea2962,28,2017-12-21,35901,new,related_term_labeled,judge_on_prior_label,new
+P0430,NATALIZUMAB,Meningitis cryptococcal,2018-04-18,not_new,,innovator,c5fdde91-1989-4dd2-9129-4f3323ea2962,28,2017-12-21,35901,new,related_term_labeled,judge_on_prior_label,new
+P0431,NATALIZUMAB,Mycobacterium avium complex infection,2018-04-18,not_new,snippet,innovator,c5fdde91-1989-4dd2-9129-4f3323ea2962,28,2017-12-21,35901,not_new,,lexical,not_new
+P0432,NATALIZUMAB,Opportunistic infection,2018-04-18,not_new,pt,innovator,c5fdde91-1989-4dd2-9129-4f3323ea2962,28,2017-12-21,35901,not_new,,lexical,not_new
+P0433,NATALIZUMAB,Progressive multifocal leukoencephalopathy,2018-04-18,not_new,pt,innovator,c5fdde91-1989-4dd2-9129-4f3323ea2962,28,2017-12-21,35901,not_new,,lexical,not_new
+P0434,NATALIZUMAB,Bronchopulmonary aspergillosis,2020-06-17,not_new,pt,innovator,c5fdde91-1989-4dd2-9129-4f3323ea2962,34,2019-08-16,36956,not_new,,lexical,not_new
+P0435,NATALIZUMAB,Burkholderia cepacia complex infection,2020-06-17,not_new,snippet,innovator,c5fdde91-1989-4dd2-9129-4f3323ea2962,34,2019-08-16,36956,not_new,,lexical,not_new
+P0436,NATALIZUMAB,Immune thrombocytopenia,2020-06-17,new,,innovator,c5fdde91-1989-4dd2-9129-4f3323ea2962,34,2019-08-16,36956,new,not_labeled,judge_on_prior_label,new
+P0437,NATALIZUMAB,Pneumocystis jirovecii pneumonia,2020-06-17,not_new,snippet,innovator,c5fdde91-1989-4dd2-9129-4f3323ea2962,34,2019-08-16,36956,not_new,,lexical,not_new
+P0438,NATALIZUMAB,Thrombocytopenia,2020-06-17,new,,innovator,c5fdde91-1989-4dd2-9129-4f3323ea2962,34,2019-08-16,36956,new,not_labeled,judge_on_prior_label,new
+P0439,NATALIZUMAB,Anaemia neonatal,2021-12-10,not_new,snippet,innovator,c5fdde91-1989-4dd2-9129-4f3323ea2962,35,2020-07-02,37619,not_new,,lexical,not_new
+P0440,NATALIZUMAB,Foetal exposure during pregnancy,2021-12-10,new,,innovator,c5fdde91-1989-4dd2-9129-4f3323ea2962,35,2020-07-02,37619,new,not_labeled,judge_on_prior_label,new
+P0441,NATALIZUMAB,Thrombocytopenia neonatal,2021-12-10,not_new,,innovator,c5fdde91-1989-4dd2-9129-4f3323ea2962,35,2020-07-02,37619,new,related_term_labeled,judge_on_prior_label,new
+P0442,OMEPRAZOLE,Arthralgia,2017-10-30,new,,innovator,fb3b1c3b-d486-4fa6-9ebf-ee1812ed2512,5,2017-02-06,1462,new,not_labeled,judge_on_prior_label,new
+P0443,OMEPRAZOLE,Rash,2017-10-30,new,,innovator,fb3b1c3b-d486-4fa6-9ebf-ee1812ed2512,5,2017-02-06,1462,new,not_labeled,judge_on_prior_label,new
+P0444,OMEPRAZOLE,Blister,2022-09-30,new,,innovator,fb3b1c3b-d486-4fa6-9ebf-ee1812ed2512,8,2022-08-25,1248,new,not_labeled,judge_on_prior_label,new
+P0445,OMEPRAZOLE,Erythema,2022-09-30,not_new,,innovator,fb3b1c3b-d486-4fa6-9ebf-ee1812ed2512,8,2022-08-25,1248,new,related_term_labeled,judge_on_prior_label,new
+P0446,OMEPRAZOLE,Hypersensitivity,2022-09-30,not_new,,innovator,fb3b1c3b-d486-4fa6-9ebf-ee1812ed2512,8,2022-08-25,1248,new,labeled,judge_on_prior_label,not_new
+P0447,OMEPRAZOLE,Severe cutaneous adverse reaction,2022-09-30,not_new,,innovator,fb3b1c3b-d486-4fa6-9ebf-ee1812ed2512,8,2022-08-25,1248,new,related_term_labeled,judge_on_prior_label,new
+P0448,OMEPRAZOLE MAGNESIUM,Arthralgia,2018-04-03,new,,innovator,35a79458-79f6-44d6-b74c-b4f4aaf0dde0,8,2018-02-05,1405,new,not_labeled,judge_on_prior_label,new
+P0449,OMEPRAZOLE MAGNESIUM,Rash,2018-04-03,new,,innovator,35a79458-79f6-44d6-b74c-b4f4aaf0dde0,8,2018-02-05,1405,new,not_labeled,judge_on_prior_label,new
+P0450,OMEPRAZOLE MAGNESIUM,Blister,2022-10-04,new,,innovator,35a79458-79f6-44d6-b74c-b4f4aaf0dde0,10,2021-02-16,1405,new,not_labeled,judge_on_prior_label,new
+P0451,OMEPRAZOLE MAGNESIUM,Erythema,2022-10-04,new,,innovator,35a79458-79f6-44d6-b74c-b4f4aaf0dde0,10,2021-02-16,1405,new,not_labeled,judge_on_prior_label,new
+P0452,OMEPRAZOLE MAGNESIUM,Hypersensitivity,2022-10-04,not_new,,innovator,35a79458-79f6-44d6-b74c-b4f4aaf0dde0,10,2021-02-16,1405,new,labeled,judge_on_prior_label,not_new
+P0453,OMEPRAZOLE MAGNESIUM,Severe cutaneous adverse reaction,2022-10-04,new,,innovator,35a79458-79f6-44d6-b74c-b4f4aaf0dde0,10,2021-02-16,1405,new,not_labeled,judge_on_prior_label,new
+P0454,PAROXETINE HYDROCHLORIDE,Ejaculation delayed,2021-09-20,not_new,snippet,innovator,ef3b5cbe-f9e1-c1ac-79da-cfe14e3a7e7e,3,2021-06-17,33988,not_new,,lexical,not_new
+P0455,PAROXETINE HYDROCHLORIDE,Ejaculation failure,2021-09-20,not_new,snippet,innovator,ef3b5cbe-f9e1-c1ac-79da-cfe14e3a7e7e,3,2021-06-17,33988,not_new,,lexical,not_new
+P0456,PAROXETINE HYDROCHLORIDE,Erectile dysfunction,2021-09-20,not_new,pt,innovator,ef3b5cbe-f9e1-c1ac-79da-cfe14e3a7e7e,3,2021-06-17,33988,not_new,,lexical,not_new
+P0457,PAROXETINE HYDROCHLORIDE,Female orgasmic disorder,2021-09-20,not_new,snippet,innovator,ef3b5cbe-f9e1-c1ac-79da-cfe14e3a7e7e,3,2021-06-17,33988,not_new,,lexical,not_new
+P0458,PAROXETINE HYDROCHLORIDE,Libido decreased,2021-09-20,not_new,pt,innovator,ef3b5cbe-f9e1-c1ac-79da-cfe14e3a7e7e,3,2021-06-17,33988,not_new,,lexical,not_new
+P0459,PAROXETINE HYDROCHLORIDE,Sexual dysfunction,2021-09-20,not_new,pt,innovator,ef3b5cbe-f9e1-c1ac-79da-cfe14e3a7e7e,3,2021-06-17,33988,not_new,,lexical,not_new
+P0460,PAROXETINE HYDROCHLORIDE,Anosmia,2023-08-18,not_new,,innovator,ef3b5cbe-f9e1-c1ac-79da-cfe14e3a7e7e,5,2022-12-08,34047,new,related_term_labeled,judge_on_prior_label,new
+P0461,PAROXETINE HYDROCHLORIDE,Drug reaction with eosinophilia and systemic symptoms,2023-08-18,new,,innovator,ef3b5cbe-f9e1-c1ac-79da-cfe14e3a7e7e,5,2022-12-08,34047,new,not_labeled,judge_on_prior_label,new
+P0462,PAROXETINE HYDROCHLORIDE,Hyposmia,2023-08-18,not_new,,innovator,ef3b5cbe-f9e1-c1ac-79da-cfe14e3a7e7e,5,2022-12-08,34047,new,related_term_labeled,judge_on_prior_label,new
+P0463,PAROXETINE HYDROCHLORIDE,Postpartum haemorrhage,2023-08-18,not_new,,innovator,ef3b5cbe-f9e1-c1ac-79da-cfe14e3a7e7e,5,2022-12-08,34047,new,related_term_labeled,judge_on_prior_label,new
+P0464,PEGINTERFERON ALFA-2A,Abdominal pain,2017-10-13,unknown,,none,,,,,unknown,,lexical,unknown
+P0465,PEGINTERFERON ALFA-2A,Abscess limb,2017-10-13,unknown,,none,,,,,unknown,,lexical,unknown
+P0466,PEGINTERFERON ALFA-2A,Alanine aminotransferase increased,2017-10-13,unknown,,none,,,,,unknown,,lexical,unknown
+P0467,PEGINTERFERON ALFA-2A,Alopecia,2017-10-13,unknown,,none,,,,,unknown,,lexical,unknown
+P0468,PEGINTERFERON ALFA-2A,Aspartate aminotransferase increased,2017-10-13,unknown,,none,,,,,unknown,,lexical,unknown
+P0469,PEGINTERFERON ALFA-2A,Asthenia,2017-10-13,unknown,,none,,,,,unknown,,lexical,unknown
+P0470,PEGINTERFERON ALFA-2A,Cough,2017-10-13,unknown,,none,,,,,unknown,,lexical,unknown
+P0471,PEGINTERFERON ALFA-2A,Decreased appetite,2017-10-13,unknown,,none,,,,,unknown,,lexical,unknown
+P0472,PEGINTERFERON ALFA-2A,Dizziness,2017-10-13,unknown,,none,,,,,unknown,,lexical,unknown
+P0473,PEGINTERFERON ALFA-2A,Epistaxis,2017-10-13,unknown,,none,,,,,unknown,,lexical,unknown
+P0474,PEGINTERFERON ALFA-2A,Fatigue,2017-10-13,unknown,,none,,,,,unknown,,lexical,unknown
+P0475,PEGINTERFERON ALFA-2A,Growth retardation,2017-10-13,unknown,,none,,,,,unknown,,lexical,unknown
+P0476,PEGINTERFERON ALFA-2A,Headache,2017-10-13,unknown,,none,,,,,unknown,,lexical,unknown
+P0477,PEGINTERFERON ALFA-2A,Influenza like illness,2017-10-13,unknown,,none,,,,,unknown,,lexical,unknown
+P0478,PEGINTERFERON ALFA-2A,Nasopharyngitis,2017-10-13,unknown,,none,,,,,unknown,,lexical,unknown
+P0479,PEGINTERFERON ALFA-2A,Nausea,2017-10-13,unknown,,none,,,,,unknown,,lexical,unknown
+P0480,PEGINTERFERON ALFA-2A,Pyrexia,2017-10-13,unknown,,none,,,,,unknown,,lexical,unknown
+P0481,PEGINTERFERON ALFA-2A,Rash,2017-10-13,unknown,,none,,,,,unknown,,lexical,unknown
+P0482,PEGINTERFERON ALFA-2A,Upper respiratory tract infection,2017-10-13,unknown,,none,,,,,unknown,,lexical,unknown
+P0483,PEGINTERFERON ALFA-2A,Vomiting,2017-10-13,unknown,,none,,,,,unknown,,lexical,unknown
+P0484,PEGINTERFERON ALFA-2A,Weight decreased,2017-10-13,unknown,,none,,,,,unknown,,lexical,unknown
+P0485,PREDNISONE,Cleft lip and palate,2019-12-27,unknown,,none,,,,,unknown,,lexical,unknown
+P0486,PREDNISONE,Cleft palate,2019-12-27,unknown,,none,,,,,unknown,,lexical,unknown
+P0487,PREGABALIN,Alanine aminotransferase increased,2018-05-03,new,,innovator,60185c88-ecfd-46f9-adb9-b97c6b00a553,41,2018-02-14,37259,new,not_labeled,judge_on_prior_label,new
+P0488,PREGABALIN,Angioedema,2018-05-03,not_new,pt,innovator,60185c88-ecfd-46f9-adb9-b97c6b00a553,41,2018-02-14,37259,not_new,,lexical,not_new
+P0489,PREGABALIN,Aspartate aminotransferase increased,2018-05-03,new,,innovator,60185c88-ecfd-46f9-adb9-b97c6b00a553,41,2018-02-14,37259,new,not_labeled,judge_on_prior_label,new
+P0490,PREGABALIN,Blood creatine phosphokinase increased,2018-05-03,not_new,pt,innovator,60185c88-ecfd-46f9-adb9-b97c6b00a553,41,2018-02-14,37259,not_new,,lexical,not_new
+P0491,PREGABALIN,Dizziness,2018-05-03,not_new,pt,innovator,60185c88-ecfd-46f9-adb9-b97c6b00a553,41,2018-02-14,37259,not_new,,lexical,not_new
+P0492,PREGABALIN,Epilepsy,2018-05-03,not_new,pt,innovator,60185c88-ecfd-46f9-adb9-b97c6b00a553,41,2018-02-14,37259,not_new,,lexical,not_new
+P0493,PREGABALIN,Eye disorder,2018-05-03,not_new,pt,innovator,60185c88-ecfd-46f9-adb9-b97c6b00a553,41,2018-02-14,37259,not_new,,lexical,not_new
+P0494,PREGABALIN,Hallucination,2018-05-03,not_new,,innovator,60185c88-ecfd-46f9-adb9-b97c6b00a553,41,2018-02-14,37259,new,labeled,judge_on_prior_label,not_new
+P0495,PREGABALIN,Hypersensitivity,2018-05-03,not_new,pt,innovator,60185c88-ecfd-46f9-adb9-b97c6b00a553,41,2018-02-14,37259,not_new,,lexical,not_new
+P0496,PREGABALIN,Neoplasm,2018-05-03,not_new,pt,innovator,60185c88-ecfd-46f9-adb9-b97c6b00a553,41,2018-02-14,37259,not_new,,lexical,not_new
+P0497,PREGABALIN,Oedema peripheral,2018-05-03,not_new,pt,innovator,60185c88-ecfd-46f9-adb9-b97c6b00a553,41,2018-02-14,37259,not_new,,lexical,not_new
+P0498,PREGABALIN,Platelet count decreased,2018-05-03,not_new,snippet,innovator,60185c88-ecfd-46f9-adb9-b97c6b00a553,41,2018-02-14,37259,not_new,,lexical,not_new
+P0499,PREGABALIN,Somnolence,2018-05-03,not_new,pt,innovator,60185c88-ecfd-46f9-adb9-b97c6b00a553,41,2018-02-14,37259,not_new,,lexical,not_new
+P0500,PREGABALIN,Suicidal behaviour,2018-05-03,not_new,snippet,innovator,60185c88-ecfd-46f9-adb9-b97c6b00a553,41,2018-02-14,37259,not_new,,lexical,not_new
+P0501,PREGABALIN,Suicidal ideation,2018-05-03,not_new,snippet,innovator,60185c88-ecfd-46f9-adb9-b97c6b00a553,41,2018-02-14,37259,not_new,,lexical,not_new
+P0502,PREGABALIN,Weight increased,2018-05-03,not_new,pt,innovator,60185c88-ecfd-46f9-adb9-b97c6b00a553,41,2018-02-14,37259,not_new,,lexical,not_new
+P0503,PREGABALIN,Withdrawal syndrome,2018-05-03,not_new,,innovator,60185c88-ecfd-46f9-adb9-b97c6b00a553,41,2018-02-14,37259,new,related_term_labeled,judge_on_prior_label,new
+P0504,PREGABALIN,Hypersomnia,2019-05-23,not_new,,innovator,60185c88-ecfd-46f9-adb9-b97c6b00a553,42,2018-05-15,39278,new,related_term_labeled,judge_on_prior_label,new
+P0505,PREGABALIN,Lethargy,2019-05-23,not_new,pt,innovator,60185c88-ecfd-46f9-adb9-b97c6b00a553,42,2018-05-15,39278,not_new,,lexical,not_new
+P0506,PREGABALIN,Sluggishness,2019-05-23,not_new,,innovator,60185c88-ecfd-46f9-adb9-b97c6b00a553,42,2018-05-15,39278,new,related_term_labeled,judge_on_prior_label,new
+P0507,PREGABALIN,Pemphigoid,2020-04-03,new,,innovator,60185c88-ecfd-46f9-adb9-b97c6b00a553,45,2019-08-29,40966,new,not_labeled,judge_on_prior_label,new
+P0508,PREGABALIN,Respiratory depression,2020-04-03,not_new,,innovator,60185c88-ecfd-46f9-adb9-b97c6b00a553,45,2019-08-29,40966,new,related_term_labeled,judge_on_prior_label,new
+P0509,RIBAVIRIN,Anaemia,2019-05-02,not_new,pt,generic,35f99f76-f2ef-4a81-91ff-285419664be3,14,2018-10-26,40656,not_new,,lexical,not_new
+P0510,RIBAVIRIN,Eye disorder,2019-05-02,unknown,,generic,35f99f76-f2ef-4a81-91ff-285419664be3,14,2018-10-26,40656,new,,generic_absence_is_unknown,unknown
+P0511,RIBAVIRIN,Growth retardation,2019-05-02,unknown,,generic,35f99f76-f2ef-4a81-91ff-285419664be3,14,2018-10-26,40656,new,,generic_absence_is_unknown,unknown
+P0512,RIBAVIRIN,Lung disorder,2019-05-02,not_new,snippet,generic,35f99f76-f2ef-4a81-91ff-285419664be3,14,2018-10-26,40656,not_new,,lexical,not_new
+P0513,RIBAVIRIN,Pancreatitis,2019-05-02,not_new,pt,generic,35f99f76-f2ef-4a81-91ff-285419664be3,14,2018-10-26,40656,not_new,,lexical,not_new
+P0514,RIBAVIRIN,Periodontal disease,2019-05-02,not_new,snippet,generic,35f99f76-f2ef-4a81-91ff-285419664be3,14,2018-10-26,40656,not_new,,lexical,not_new
+P0515,RIBAVIRIN,Teratogenicity,2019-05-02,unknown,,generic,35f99f76-f2ef-4a81-91ff-285419664be3,14,2018-10-26,40656,new,,generic_absence_is_unknown,unknown
+P0516,RIBAVIRIN,Tooth disorder,2019-05-02,not_new,snippet,generic,35f99f76-f2ef-4a81-91ff-285419664be3,14,2018-10-26,40656,not_new,,lexical,not_new
+P0517,RISPERIDONE,Fall,2017-02-23,not_new,pt,innovator,7e117c7e-02fc-4343-92a1-230061dfc5e0,19,2017-01-03,49578,not_new,,lexical,not_new
+P0518,RISPERIDONE,Fracture,2017-02-23,new,,innovator,7e117c7e-02fc-4343-92a1-230061dfc5e0,19,2017-01-03,49578,new,not_labeled,judge_on_prior_label,new
+P0519,RISPERIDONE,Injury,2017-02-23,not_new,pt,innovator,7e117c7e-02fc-4343-92a1-230061dfc5e0,19,2017-01-03,49578,not_new,,lexical,not_new
+P0520,RISPERIDONE,Motor dysfunction,2017-02-23,not_new,,innovator,7e117c7e-02fc-4343-92a1-230061dfc5e0,19,2017-01-03,49578,new,labeled,judge_on_prior_label,not_new
+P0521,RISPERIDONE,Orthostatic hypotension,2017-02-23,not_new,pt,innovator,7e117c7e-02fc-4343-92a1-230061dfc5e0,19,2017-01-03,49578,not_new,,lexical,not_new
+P0522,RISPERIDONE,Sensory disturbance,2017-02-23,not_new,,innovator,7e117c7e-02fc-4343-92a1-230061dfc5e0,19,2017-01-03,49578,new,related_term_labeled,judge_on_prior_label,new
+P0523,RISPERIDONE,Somnolence,2017-02-23,not_new,pt,innovator,7e117c7e-02fc-4343-92a1-230061dfc5e0,19,2017-01-03,49578,not_new,,lexical,not_new
+P0524,RISPERIDONE,Somnambulism,2019-01-25,not_new,pt,innovator,7e117c7e-02fc-4343-92a1-230061dfc5e0,26,2018-11-29,50054,not_new,,lexical,not_new
+P0525,RISPERIDONE,Sleep apnoea syndrome,2020-02-05,not_new,pt,innovator,7e117c7e-02fc-4343-92a1-230061dfc5e0,32,2020-01-30,50090,not_new,,lexical,not_new
+P0526,RISPERIDONE,Stevens-Johnson syndrome,2020-02-05,not_new,pt,innovator,7e117c7e-02fc-4343-92a1-230061dfc5e0,32,2020-01-30,50090,not_new,,lexical,not_new
+P0527,RISPERIDONE,Toxic epidermal necrolysis,2020-02-05,not_new,pt,innovator,7e117c7e-02fc-4343-92a1-230061dfc5e0,32,2020-01-30,50090,not_new,,lexical,not_new
+P0528,RISPERIDONE,Catatonia,2021-02-12,new,,innovator,7e117c7e-02fc-4343-92a1-230061dfc5e0,33,2020-09-29,50090,new,not_labeled,judge_on_prior_label,new
+P0529,RISPERIDONE,Delirium,2021-02-12,not_new,,innovator,7e117c7e-02fc-4343-92a1-230061dfc5e0,33,2020-09-29,50090,new,related_term_labeled,judge_on_prior_label,new
+P0530,RISPERIDONE,Dyskinesia,2021-02-12,not_new,pt,innovator,7e117c7e-02fc-4343-92a1-230061dfc5e0,33,2020-09-29,50090,not_new,,lexical,not_new
+P0531,RISPERIDONE,Dystonia,2021-02-12,not_new,pt,innovator,7e117c7e-02fc-4343-92a1-230061dfc5e0,33,2020-09-29,50090,not_new,,lexical,not_new
+P0532,RISPERIDONE,Neuroleptic malignant syndrome,2021-02-12,not_new,pt,innovator,7e117c7e-02fc-4343-92a1-230061dfc5e0,33,2020-09-29,50090,not_new,,lexical,not_new
+P0533,RISPERIDONE,Tardive dyskinesia,2021-02-12,not_new,pt,innovator,7e117c7e-02fc-4343-92a1-230061dfc5e0,33,2020-09-29,50090,not_new,,lexical,not_new
+P0534,RIVAROXABAN,Haemorrhage,2017-10-27,not_new,pt,innovator,10db92f9-2300-4a80-836b-673e1ae91610,23,2017-07-26,23648,not_new,,lexical,not_new
+P0535,RIVAROXABAN,Drug reaction with eosinophilia and systemic symptoms,2019-01-15,not_new,pt,innovator,10db92f9-2300-4a80-836b-673e1ae91610,34,2018-12-07,27089,not_new,,lexical,not_new
+P0536,RIVAROXABAN,Thrombosis,2019-08-23,not_new,pt,innovator,10db92f9-2300-4a80-836b-673e1ae91610,39,2019-08-16,27112,not_new,,lexical,not_new
+P0537,RIVAROXABAN,Death,2020-03-10,not_new,pt,innovator,10db92f9-2300-4a80-836b-673e1ae91610,43,2019-11-21,31876,not_new,,lexical,not_new
+P0538,RIVAROXABAN,Gastrointestinal haemorrhage,2021-08-23,not_new,,innovator,10db92f9-2300-4a80-836b-673e1ae91610,47,2021-07-15,32014,new,labeled,judge_on_prior_label,not_new
+P0539,RIVAROXABAN,Heavy menstrual bleeding,2022-03-01,not_new,snippet,innovator,10db92f9-2300-4a80-836b-673e1ae91610,50,2022-02-01,38101,not_new,,lexical,not_new
+P0540,RIVAROXABAN,Vomiting,2022-03-01,not_new,pt,innovator,10db92f9-2300-4a80-836b-673e1ae91610,50,2022-02-01,38101,not_new,,lexical,not_new
+P0541,RIVAROXABAN,Anticoagulant-related nephropathy,2023-02-08,new,,innovator,10db92f9-2300-4a80-836b-673e1ae91610,53,2022-11-04,38091,new,not_labeled,judge_on_prior_label,new
+P0542,RIVAROXABAN,Eosinophilic pneumonia,2023-02-08,new,,innovator,10db92f9-2300-4a80-836b-673e1ae91610,53,2022-11-04,38091,new,not_labeled,judge_on_prior_label,new
+P0543,SERTRALINE HYDROCHLORIDE,Trismus,2017-06-15,not_new,,innovator,dfc0d446-cdc0-402b-a094-eae9f1115508,8,2014-02-14,66853,new,related_term_labeled,judge_on_prior_label,new
+P0544,SERTRALINE HYDROCHLORIDE,Electrocardiogram QT prolonged,2017-12-08,not_new,,innovator,dfc0d446-cdc0-402b-a094-eae9f1115508,8,2014-02-14,66853,new,labeled,judge_on_prior_label,not_new
+P0545,SERTRALINE HYDROCHLORIDE,Rhabdomyolysis,2017-12-08,new,,innovator,dfc0d446-cdc0-402b-a094-eae9f1115508,8,2014-02-14,66853,new,not_labeled,judge_on_prior_label,new
+P0546,SERTRALINE HYDROCHLORIDE,Torsade de pointes,2017-12-08,not_new,pt,innovator,dfc0d446-cdc0-402b-a094-eae9f1115508,8,2014-02-14,66853,not_new,,lexical,not_new
+P0547,SERTRALINE HYDROCHLORIDE,Anorgasmia,2021-09-20,not_new,,innovator,dfc0d446-cdc0-402b-a094-eae9f1115508,8,2014-02-14,66853,new,related_term_labeled,judge_on_prior_label,new
+P0548,SERTRALINE HYDROCHLORIDE,Ejaculation delayed,2021-09-20,not_new,,innovator,dfc0d446-cdc0-402b-a094-eae9f1115508,8,2014-02-14,66853,new,labeled,judge_on_prior_label,not_new
+P0549,SERTRALINE HYDROCHLORIDE,Ejaculation failure,2021-09-20,not_new,pt,innovator,dfc0d446-cdc0-402b-a094-eae9f1115508,8,2014-02-14,66853,not_new,,lexical,not_new
+P0550,SERTRALINE HYDROCHLORIDE,Erectile dysfunction,2021-09-20,not_new,,innovator,dfc0d446-cdc0-402b-a094-eae9f1115508,8,2014-02-14,66853,new,related_term_labeled,judge_on_prior_label,new
+P0551,SERTRALINE HYDROCHLORIDE,Female orgasmic disorder,2021-09-20,not_new,,innovator,dfc0d446-cdc0-402b-a094-eae9f1115508,8,2014-02-14,66853,new,related_term_labeled,judge_on_prior_label,new
+P0552,SERTRALINE HYDROCHLORIDE,Libido decreased,2021-09-20,not_new,pt,innovator,dfc0d446-cdc0-402b-a094-eae9f1115508,8,2014-02-14,66853,not_new,,lexical,not_new
+P0553,SERTRALINE HYDROCHLORIDE,Orgasm abnormal,2021-09-20,not_new,,innovator,dfc0d446-cdc0-402b-a094-eae9f1115508,8,2014-02-14,66853,new,related_term_labeled,judge_on_prior_label,new
+P0554,SERTRALINE HYDROCHLORIDE,Sexual dysfunction,2021-09-20,not_new,pt,innovator,dfc0d446-cdc0-402b-a094-eae9f1115508,8,2014-02-14,66853,not_new,,lexical,not_new
+P0555,SERTRALINE HYDROCHLORIDE,Eosinophilic pneumonia,2023-01-25,new,,innovator,dfc0d446-cdc0-402b-a094-eae9f1115508,8,2014-02-14,66853,new,not_labeled,judge_on_prior_label,new
+P0556,SERTRALINE HYDROCHLORIDE,Anosmia,2023-08-18,new,,innovator,dfc0d446-cdc0-402b-a094-eae9f1115508,8,2014-02-14,66853,new,not_labeled,judge_on_prior_label,new
+P0557,SERTRALINE HYDROCHLORIDE,Hyposmia,2023-08-18,new,,innovator,dfc0d446-cdc0-402b-a094-eae9f1115508,8,2014-02-14,66853,new,not_labeled,judge_on_prior_label,new
+P0558,SERTRALINE HYDROCHLORIDE,Postpartum haemorrhage,2023-08-18,not_new,,innovator,dfc0d446-cdc0-402b-a094-eae9f1115508,8,2014-02-14,66853,new,related_term_labeled,judge_on_prior_label,new
+P0559,SILDENAFIL CITRATE,Optic ischaemic neuropathy,2017-08-16,not_new,,innovator,0b0be196-0c62-461c-94f4-9a35339b4501,18,2015-11-13,20369,new,labeled,judge_on_prior_label,not_new
+P0560,SIMVASTATIN,Myopathy,2019-03-01,not_new,pt,generic,356ed6a6-e467-4791-87ff-2ae7779fc1b0,1009,2018-05-29,19492,not_new,,lexical,not_new
+P0561,SIMVASTATIN,Rhabdomyolysis,2019-03-01,not_new,pt,generic,356ed6a6-e467-4791-87ff-2ae7779fc1b0,1009,2018-05-29,19492,not_new,,lexical,not_new
+P0562,SIMVASTATIN,Immune-mediated necrotising myopathy,2020-09-25,not_new,snippet,generic,356ed6a6-e467-4791-87ff-2ae7779fc1b0,1012,2020-09-17,24619,not_new,,lexical,not_new
+P0563,SIMVASTATIN,Lichen planus,2022-05-31,new,,innovator,8f55d5de-5a4f-4a39-8c84-c53976dd6af9,3,2022-03-22,14228,new,not_labeled,judge_on_prior_label,new
+P0564,SIMVASTATIN,Myasthenia gravis,2023-08-09,new,,innovator,8f55d5de-5a4f-4a39-8c84-c53976dd6af9,7,2023-03-28,14369,new,not_labeled,judge_on_prior_label,new
+P0565,SIMVASTATIN,Ocular myasthenia,2023-08-09,new,,innovator,8f55d5de-5a4f-4a39-8c84-c53976dd6af9,7,2023-03-28,14369,new,not_labeled,judge_on_prior_label,new
+P0566,TERIPARATIDE,Calciphylaxis,2023-11-16,new,,innovator,1b007339-dd0d-f019-5e0a-9b1b0f75011c,5,2022-08-22,13529,new,not_labeled,judge_on_prior_label,new
+P0567,TERIPARATIDE,Cutaneous calcification,2023-11-16,new,,innovator,1b007339-dd0d-f019-5e0a-9b1b0f75011c,5,2022-08-22,13529,new,not_labeled,judge_on_prior_label,new
+P0568,TERIPARATIDE,Hypercalcaemia,2023-11-16,not_new,pt,innovator,1b007339-dd0d-f019-5e0a-9b1b0f75011c,5,2022-08-22,13529,not_new,,lexical,not_new
+P0569,TERIPARATIDE,Osteosarcoma,2023-11-16,not_new,pt,innovator,1b007339-dd0d-f019-5e0a-9b1b0f75011c,5,2022-08-22,13529,not_new,,lexical,not_new
+P0570,TERIPARATIDE,Toxicity to various agents,2023-11-16,not_new,snippet,innovator,1b007339-dd0d-f019-5e0a-9b1b0f75011c,5,2022-08-22,13529,not_new,,lexical,not_new
+P0571,VARENICLINE TARTRATE,Cardiovascular disorder,2018-06-01,not_new,,innovator,f0ff4f27-5185-4881-a749-c6b7a0ca5696,32,2017-05-23,34139,new,labeled,judge_on_prior_label,not_new
+P0572,VARENICLINE TARTRATE,Cerebrovascular accident,2018-06-01,not_new,pt,innovator,f0ff4f27-5185-4881-a749-c6b7a0ca5696,32,2017-05-23,34139,not_new,,lexical,not_new
+P0573,VARENICLINE TARTRATE,Myocardial infarction,2018-06-01,not_new,pt,innovator,f0ff4f27-5185-4881-a749-c6b7a0ca5696,32,2017-05-23,34139,not_new,,lexical,not_new
+P0574,VENLAFAXINE HYDROCHLORIDE,Stress cardiomyopathy,2017-12-19,unknown,,generic,9a30e1b5-272b-4109-ad6c-a3c9a895822f,17,2017-09-27,38379,new,,generic_absence_is_unknown,unknown
+P0575,VENLAFAXINE HYDROCHLORIDE,Ejaculation delayed,2021-09-20,unknown,,generic,9a30e1b5-272b-4109-ad6c-a3c9a895822f,25,2021-09-01,38357,new,,generic_absence_is_unknown,unknown
+P0576,VENLAFAXINE HYDROCHLORIDE,Ejaculation failure,2021-09-20,unknown,,generic,9a30e1b5-272b-4109-ad6c-a3c9a895822f,25,2021-09-01,38357,new,,generic_absence_is_unknown,unknown
+P0577,VENLAFAXINE HYDROCHLORIDE,Erectile dysfunction,2021-09-20,not_new,pt,generic,9a30e1b5-272b-4109-ad6c-a3c9a895822f,25,2021-09-01,38357,not_new,,lexical,not_new
+P0578,VENLAFAXINE HYDROCHLORIDE,Female orgasmic disorder,2021-09-20,unknown,,generic,9a30e1b5-272b-4109-ad6c-a3c9a895822f,25,2021-09-01,38357,new,,generic_absence_is_unknown,unknown
+P0579,VENLAFAXINE HYDROCHLORIDE,Libido decreased,2021-09-20,not_new,pt,generic,9a30e1b5-272b-4109-ad6c-a3c9a895822f,25,2021-09-01,38357,not_new,,lexical,not_new
+P0580,VENLAFAXINE HYDROCHLORIDE,Sexual dysfunction,2021-09-20,unknown,,generic,9a30e1b5-272b-4109-ad6c-a3c9a895822f,25,2021-09-01,38357,new,,generic_absence_is_unknown,unknown
+P0581,VENLAFAXINE HYDROCHLORIDE,Accommodation disorder,2021-11-10,unknown,,generic,bff505db-2752-41fc-a4dd-4773f629106e,100,2021-10-25,39620,new,,generic_absence_is_unknown,unknown
+P0582,VENLAFAXINE HYDROCHLORIDE,Aggression,2021-11-10,unknown,,generic,bff505db-2752-41fc-a4dd-4773f629106e,100,2021-10-25,39620,new,,generic_absence_is_unknown,unknown
+P0583,VENLAFAXINE HYDROCHLORIDE,Blood pressure increased,2021-11-10,not_new,snippet,generic,bff505db-2752-41fc-a4dd-4773f629106e,100,2021-10-25,39620,not_new,,lexical,not_new
+P0584,VENLAFAXINE HYDROCHLORIDE,Completed suicide,2021-11-10,unknown,,generic,bff505db-2752-41fc-a4dd-4773f629106e,100,2021-10-25,39620,new,,generic_absence_is_unknown,unknown
+P0585,VENLAFAXINE HYDROCHLORIDE,Drug withdrawal syndrome,2021-11-10,not_new,snippet,generic,bff505db-2752-41fc-a4dd-4773f629106e,100,2021-10-25,39620,not_new,,lexical,not_new
+P0586,VENLAFAXINE HYDROCHLORIDE,Suicidal ideation,2021-11-10,not_new,pt,generic,bff505db-2752-41fc-a4dd-4773f629106e,100,2021-10-25,39620,not_new,,lexical,not_new
+P0587,VENLAFAXINE HYDROCHLORIDE,Violence-related symptom,2021-11-10,unknown,,generic,bff505db-2752-41fc-a4dd-4773f629106e,100,2021-10-25,39620,new,,generic_absence_is_unknown,unknown
+P0588,VENLAFAXINE HYDROCHLORIDE,Vision blurred,2021-11-10,unknown,,generic,bff505db-2752-41fc-a4dd-4773f629106e,100,2021-10-25,39620,new,,generic_absence_is_unknown,unknown
+P0589,VENLAFAXINE HYDROCHLORIDE,Suicidal behaviour,2022-08-15,not_new,snippet,generic,bff505db-2752-41fc-a4dd-4773f629106e,101,2022-03-01,39970,not_new,,lexical,not_new
+P0590,VENLAFAXINE HYDROCHLORIDE,Anosmia,2023-08-18,unknown,,generic,7852be9e-0c1d-47a8-9513-c3a04b365763,30,2023-06-08,35808,new,,generic_absence_is_unknown,unknown
+P0591,VENLAFAXINE HYDROCHLORIDE,Hyposmia,2023-08-18,unknown,,generic,7852be9e-0c1d-47a8-9513-c3a04b365763,30,2023-06-08,35808,new,,generic_absence_is_unknown,unknown
+P0592,VENLAFAXINE HYDROCHLORIDE,Postpartum haemorrhage,2023-08-18,unknown,,generic,7852be9e-0c1d-47a8-9513-c3a04b365763,30,2023-06-08,35808,new,,generic_absence_is_unknown,unknown
+P0593,ZOLPIDEM TARTRATE,Depressed level of consciousness,2019-02-06,not_new,,innovator,02b5e3bb-c976-40a3-9077-64ffe637429f,3,2012-09-20,20802,new,related_term_labeled,judge_on_prior_label,new
+P0594,ZOLPIDEM TARTRATE,Fall,2019-02-06,not_new,,innovator,02b5e3bb-c976-40a3-9077-64ffe637429f,3,2012-09-20,20802,new,labeled,judge_on_prior_label,not_new
+P0595,ZOLPIDEM TARTRATE,Somnolence,2019-02-06,not_new,snippet,innovator,02b5e3bb-c976-40a3-9077-64ffe637429f,3,2012-09-20,20802,not_new,,lexical,not_new
+P0596,ZOLPIDEM TARTRATE,Abnormal sleep-related event,2019-08-18,not_new,,innovator,02b5e3bb-c976-40a3-9077-64ffe637429f,3,2012-09-20,20802,new,labeled,judge_on_prior_label,not_new
+P0597,ZOLPIDEM TARTRATE,Amnesia,2019-08-18,not_new,pt,innovator,02b5e3bb-c976-40a3-9077-64ffe637429f,3,2012-09-20,20802,not_new,,lexical,not_new
+P0598,ZOLPIDEM TARTRATE,Death,2019-08-18,not_new,,innovator,02b5e3bb-c976-40a3-9077-64ffe637429f,3,2012-09-20,20802,new,related_term_labeled,judge_on_prior_label,new
+P0599,ZOLPIDEM TARTRATE,Injury,2019-08-18,not_new,,innovator,02b5e3bb-c976-40a3-9077-64ffe637429f,3,2012-09-20,20802,new,labeled,judge_on_prior_label,not_new
+P0600,ZOLPIDEM TARTRATE,Sleep sex,2019-08-18,not_new,snippet,innovator,02b5e3bb-c976-40a3-9077-64ffe637429f,3,2012-09-20,20802,not_new,,lexical,not_new
+P0601,ZOLPIDEM TARTRATE,Sleep-related eating disorder,2019-08-18,not_new,snippet,innovator,02b5e3bb-c976-40a3-9077-64ffe637429f,3,2012-09-20,20802,not_new,,lexical,not_new
+P0602,ZOLPIDEM TARTRATE,Somnambulism,2019-08-18,not_new,pt,innovator,02b5e3bb-c976-40a3-9077-64ffe637429f,3,2012-09-20,20802,not_new,,lexical,not_new
+P0603,ZOLPIDEM TARTRATE,Delirium,2022-02-23,not_new,,innovator,02b5e3bb-c976-40a3-9077-64ffe637429f,3,2012-09-20,20802,new,related_term_labeled,judge_on_prior_label,new
