@@ -73,7 +73,15 @@ Prompted by the owner's review, where 22 of 40 sampled events were judged not ne
 - Fix, fixed before any backtest statistic (`scripts/check_novelty_judge.py`, owner's Mac): a
   generic label without the event now gives "unknown". Innovator "new" pairs are re-checked by
   the Day 2 label judge on the prior label version; labeled or related term means not new.
-  Output: `pair_novelty_final.csv`. *Pending.*
+  Output: `pair_novelty_final.csv` (run on the owner's Mac; 381 LLM calls, about $5.20).
+  Final novelty: new 96, not new 412, unknown 95 (strict rule, related term counts as new: 181 / 327 / 95).
+  Validation against the owner's 40 reviewed rows: of the 22 the owner marked not new, 18 came out not new,
+  4 unknown, 0 new.
+- Judge-evaluation labels: `judge_eval_labels.csv`, 80 pairs labeled by the owner on the current label (52
+  labeled, 6 related term, 22 not labeled), cross-checked with a second LLM from a different vendor; the owner
+  made the final calls. The expected source of each row (FDA-added event or frequent event) is in
+  `judge_eval_key.csv`, which the owner did not open while labeling.
+- Results: `results/RESULTS.md`.
 
 ## Known biases and limitations
 - **Heavily reported drugs.** The sample favors well-known drugs with long FAERS histories.
