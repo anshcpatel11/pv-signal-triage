@@ -159,6 +159,12 @@ SAFETY_SECTIONS = {
 }
 
 
+def app_key(application: str) -> str:
+    """Canonical application number: type + digits without leading zeros (NDA019766 == NDA19766)."""
+    m = re.match(r"\s*([A-Za-z]+)[\s-]*0*(\d+)", application or "")
+    return f"{m.group(1).upper()}{m.group(2)}" if m else (application or "").strip().upper()
+
+
 def safety_section(section_name: str) -> str | None:
     name = section_name.lower().strip()
     if name in SAFETY_SECTIONS:

@@ -83,7 +83,7 @@ def test_changes_from_page_window_sections_and_sample():
 
     from scripts.parse_srlc_pages import changes_from_page
 
-    sample = {"NDA012345": {"active_ingredient": "EXAMPLINE HYDROCHLORIDE", "drug_name": "EXAMPLEDRUG"}}
+    sample = {"NDA12345": {"active_ingredient": "EXAMPLINE HYDROCHLORIDE", "drug_name": "EXAMPLEDRUG"}}
     counts = Counter()
     rows = changes_from_page(PAGE, sample, counts)
     # 2016 supplement is outside the window; Geriatric Use is not a safety section.
@@ -108,9 +108,15 @@ def test_changes_from_page_merges_same_day_duplicate_supplements():
         PAGE[PAGE.index('<h3 class="background_text accordion-header ui'):PAGE.index('<h3 class="background_text accordion-header">01/10')]
         .replace("SUPPL-12", "SUPPL-13")
         + '<h3 class="background_text accordion-header">01/10/2016 <small>(SUPPL-10)</small></h3>')
-    sample = {"NDA012345": {"active_ingredient": "X", "drug_name": "X"}}
+    sample = {"NDA12345": {"active_ingredient": "X", "drug_name": "X"}}
     counts = Counter()
     rows = changes_from_page(dup, sample, counts)
     assert len(rows) == 2
     assert {r["supplements"] for r in rows} == {"SUPPL-12;SUPPL-13"}
     assert counts["entries_merged_duplicate"] == 2
+
+
+def test_app_key_ignores_leading_zeros_and_dash():
+    from src.srlc import app_key
+    assert app_key("NDA019766") == app_key("NDA19766") == app_key("NDA-019766") == "NDA19766"
+    assert app_key("BLA103795") == "BLA103795"

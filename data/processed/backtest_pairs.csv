@@ -1,0 +1,604 @@
+pair_id,drug,pt,change_date,change_ids,sections,confidence,snippet,faers_event_reports,later_changes
+P0001,ACETAMINOPHEN,Agitation,2017-01-27,C0001,adverse_reactions,high,agitation,63646,0
+P0002,ACETAMINOPHEN,Atelectasis,2017-01-27,C0001,adverse_reactions,high,atelectasis,9007,0
+P0003,ADALIMUMAB,Lichenoid keratosis,2018-12-06,C0004,adverse_reactions,low,lichenoid skin reaction,2166,0
+P0004,ALLOPURINOL,Congenital anomaly,2018-12-03,C0006,warnings_and_cautions,medium,multiple complex birth defects,6901,0
+P0005,ALLOPURINOL,Drug reaction with eosinophilia and systemic symptoms,2018-12-03,C0005;C0007,adverse_reactions;warnings_and_cautions,high,Drug rash with eosinophilia and systemic symptoms (DRESS) syndrome,23697,0
+P0006,ALLOPURINOL,Foetal exposure during pregnancy,2018-12-03,C0006,warnings_and_cautions,low,mothers exposed to allopurinol for varying durations during the first trimester,72143,0
+P0007,ALPRAZOLAM,Death,2021-02-05,C0008,boxed_warning,medium,death,741769,0
+P0008,ALPRAZOLAM,Drug abuse,2021-02-05,C0008,boxed_warning,high,"exposes users to risks of abuse,",73722,0
+P0009,ALPRAZOLAM,Drug dependence,2021-02-05,C0008,boxed_warning,high,significant physical dependence,147974,0
+P0010,ALPRAZOLAM,Drug withdrawal syndrome,2021-02-05,C0008;C0009,boxed_warning;warnings_and_cautions,high,"precipitate acute withdrawal reactions, which can be life-threatening",76485,1
+P0011,ALPRAZOLAM,Intentional product misuse,2021-02-05,C0008,boxed_warning,medium,"misuse, and addiction, which can lead to overdose or death",78476,0
+P0012,ALPRAZOLAM,Overdose,2021-02-05,C0008,boxed_warning,high,overdose,189898,0
+P0013,ALPRAZOLAM,Angioedema,2021-03-01,C0010,adverse_reactions,high,angioedema,38044,0
+P0014,ALPRAZOLAM,Crying,2021-03-01,C0011,warnings_and_cautions,medium,inconsolable crying,31702,1
+P0015,ALPRAZOLAM,Drug withdrawal convulsions,2021-03-01,C0010,adverse_reactions,high,withdrawal seizures upon rapid decrease or abrupt discontinuation of XANAX,1692,0
+P0016,ALPRAZOLAM,Drug withdrawal syndrome neonatal,2021-03-01,C0010;C0011,adverse_reactions;warnings_and_cautions,high,Neonatal Sedation and Withdrawal Syndrome,12729,1
+P0017,ALPRAZOLAM,Feeding disorder neonatal,2021-03-01,C0011,warnings_and_cautions,medium,feeding difficulties,877,1
+P0018,ALPRAZOLAM,Galactorrhoea,2021-03-01,C0010,adverse_reactions,high,galactorrhea,6203,0
+P0019,ALPRAZOLAM,Gynaecomastia,2021-03-01,C0010,adverse_reactions,high,Gynecomastia,30427,0
+P0020,ALPRAZOLAM,Hepatic enzyme increased,2021-03-01,C0010,adverse_reactions,high,Liver enzyme elevations,63564,0
+P0021,ALPRAZOLAM,Hyperprolactinaemia,2021-03-01,C0010,adverse_reactions,high,Hyperprolactinemia,6343,0
+P0022,ALPRAZOLAM,Hyperreflexia,2021-03-01,C0011,warnings_and_cautions,high,hyperreflexia,3229,1
+P0023,ALPRAZOLAM,Hypomania,2021-03-01,C0010,adverse_reactions,high,Hypomania,2985,0
+P0024,ALPRAZOLAM,Hypotonia neonatal,2021-03-01,C0011,warnings_and_cautions,high,hypotonia,1381,1
+P0025,ALPRAZOLAM,Irritability,2021-03-01,C0011,warnings_and_cautions,high,irritability,50319,1
+P0026,ALPRAZOLAM,Lethargy,2021-03-01,C0011,warnings_and_cautions,high,lethargy,51069,1
+P0027,ALPRAZOLAM,Mania,2021-03-01,C0010,adverse_reactions,high,mania,14982,0
+P0028,ALPRAZOLAM,Neonatal respiratory depression,2021-03-01,C0011,warnings_and_cautions,high,respiratory depression,291,1
+P0029,ALPRAZOLAM,Oedema peripheral,2021-03-01,C0010,adverse_reactions,high,Edema peripheral,111680,0
+P0030,ALPRAZOLAM,Photosensitivity reaction,2021-03-01,C0010,adverse_reactions,high,Photosensitivity reaction,15224,0
+P0031,ALPRAZOLAM,Restlessness,2021-03-01,C0011,warnings_and_cautions,high,restlessness,32551,1
+P0032,ALPRAZOLAM,Sedation complication,2021-03-01,C0011,warnings_and_cautions,low,sedation,2488,0
+P0033,ALPRAZOLAM,Stevens-Johnson syndrome,2021-03-01,C0010,adverse_reactions,high,Stevens- Johnson syndrome,18962,0
+P0034,ALPRAZOLAM,Tremor neonatal,2021-03-01,C0011,warnings_and_cautions,medium,tremors,393,1
+P0035,ALPRAZOLAM,Foetal exposure during pregnancy,2023-01-13,C0012,warnings_and_cautions,low,neonates exposed to XANAX during pregnancy,72143,0
+P0036,ALPRAZOLAM,Sedation,2023-01-13,C0012,warnings_and_cautions,high,sedation,24277,0
+P0037,ATENOLOL,Hypoglycaemia,2023-12-22,C0016,warnings_and_cautions,high,increase the risk for severe or prolonged hypoglycemia,43964,0
+P0038,ATENOLOL,Hypoglycaemia unawareness,2023-12-22,C0016,warnings_and_cautions,medium,prevent early warning signs of hypoglycemia,326,0
+P0039,ATORVASTATIN CALCIUM,Interstitial lung disease,2017-06-23,C0018,adverse_reactions,high,interstitial lung disease,44650,0
+P0040,ATORVASTATIN CALCIUM,Immune-mediated necrotising myopathy,2020-09-25,C0020,warnings_and_cautions,high,immune-mediated necrotizing myopathy (IMNM),407,1
+P0041,ATORVASTATIN CALCIUM,Myopathy,2020-11-16,C0021,warnings_and_cautions,high,LIPITOR may cause myopathy,7937,0
+P0042,ATORVASTATIN CALCIUM,Rhabdomyolysis,2020-11-16,C0021,warnings_and_cautions,high,rhabdomyolysis (with or without,38159,0
+P0043,ATORVASTATIN CALCIUM,Blood glucose increased,2022-12-07,C0022,adverse_reactions,medium,Increases in HbA1c and Fasting Serum Glucose Levels,174650,0
+P0044,ATORVASTATIN CALCIUM,Glycosylated haemoglobin increased,2022-12-07,C0022,adverse_reactions,high,Increases in HbA1c,23214,0
+P0045,ATORVASTATIN CALCIUM,Hepatic function abnormal,2022-12-07,C0022,adverse_reactions,high,Hepatic Dysfunction,34224,0
+P0046,ATORVASTATIN CALCIUM,Hyperbilirubinaemia,2022-12-07,C0024,warnings_and_cautions,low,hyperbilirubinemia,9545,0
+P0047,ATORVASTATIN CALCIUM,Immune-mediated myositis,2022-12-07,C0023,warnings_and_cautions,medium,IMNM,2128,0
+P0048,ATORVASTATIN CALCIUM,Jaundice,2022-12-07,C0024,warnings_and_cautions,low,jaundice,23568,0
+P0049,ATORVASTATIN CALCIUM,Liver injury,2022-12-07,C0024,warnings_and_cautions,high,serious hepatic injury,22379,0
+P0050,ATORVASTATIN CALCIUM,Transaminases increased,2022-12-07,C0024,warnings_and_cautions,high,Increases in serum transaminases,20110,0
+P0051,BUPROPION HYDROCHLORIDE,Abnormal behaviour,2017-05-04,C0027,warnings_and_cautions,medium,changes in behavior or thinking that are not typical for the patient,35480,0
+P0052,BUPROPION HYDROCHLORIDE,Aggression,2017-05-04,C0027,warnings_and_cautions,high,aggression,44741,0
+P0053,BUPROPION HYDROCHLORIDE,Agitation,2017-05-04,C0027,warnings_and_cautions,high,agitation,63646,0
+P0054,BUPROPION HYDROCHLORIDE,Completed suicide,2017-05-04,C0027,warnings_and_cautions,high,completed suicide,75919,0
+P0055,BUPROPION HYDROCHLORIDE,Depressed mood,2017-05-04,C0027,warnings_and_cautions,medium,"depressed mood, or changes in behavior or thinking",47836,0
+P0056,BUPROPION HYDROCHLORIDE,Hostility,2017-05-04,C0027,warnings_and_cautions,high,hostility,2327,0
+P0057,BUPROPION HYDROCHLORIDE,Mental disorder,2017-05-04,C0027,warnings_and_cautions,low,worsening of their psychiatric illnesses,39707,0
+P0058,BUPROPION HYDROCHLORIDE,Panic reaction,2017-05-04,C0027,warnings_and_cautions,medium,panic,6388,0
+P0059,BUPROPION HYDROCHLORIDE,Suicidal behaviour,2017-05-04,C0027,warnings_and_cautions,high,suicidal behavior,3790,0
+P0060,BUPROPION HYDROCHLORIDE,Suicidal ideation,2017-05-04,C0027,warnings_and_cautions,high,suicidal ideation,80877,0
+P0061,BUPROPION HYDROCHLORIDE,Suicide attempt,2017-05-04,C0027,warnings_and_cautions,high,suicide attempt,54289,0
+P0062,BUPROPION HYDROCHLORIDE,Thinking abnormal,2017-05-04,C0027,warnings_and_cautions,medium,thinking that are not typical for the patient,16935,0
+P0063,BUPROPION HYDROCHLORIDE,Hyponatraemia,2017-08-11,C0028,adverse_reactions,high,Hyponatremia,52202,0
+P0064,BUPROPION HYDROCHLORIDE,Acute generalised exanthematous pustulosis,2022-12-06,C0029,adverse_reactions,high,acute generalized exanthematous pustulosis,6937,0
+P0065,CARVEDILOL,Hypoglycaemia,2023-07-26,C0031,warnings_and_cautions,high,increase the risk for severe or prolonged,43964,0
+P0066,CARVEDILOL,Hypoglycaemia unawareness,2023-07-26,C0031,warnings_and_cautions,low,prevent early warning signs,326,0
+P0067,CELECOXIB,Drug reaction with eosinophilia and systemic symptoms,2021-04-28,C0034,warnings_and_cautions,high,Drug Reaction with Eosinophilia and Systemic Symptoms (DRESS),23697,0
+P0068,CELECOXIB,Ductus arteriosus premature closure,2021-04-28,C0035,warnings_and_cautions,high,premature closure of the fetal ductus arteriosus,342,0
+P0069,CELECOXIB,Foetal renal impairment,2021-04-28,C0035,warnings_and_cautions,medium,fetal renal dysfunction,75,0
+P0070,CELECOXIB,Immature respiratory system,2021-04-28,C0035,warnings_and_cautions,low,delayed lung maturation,123,0
+P0071,CELECOXIB,Joint contracture,2021-04-28,C0035,warnings_and_cautions,low,limb contractures,1004,0
+P0072,CELECOXIB,Oligohydramnios,2021-04-28,C0035,warnings_and_cautions,high,oligohydramnios,3012,0
+P0073,CELECOXIB,Renal impairment neonatal,2021-04-28,C0035,warnings_and_cautions,high,neonatal renal impairment,96,0
+P0074,CLONAZEPAM,Aggression,2017-10-25,C0036;C0037,adverse_reactions;warnings_and_cautions,high,aggression,44741,0
+P0075,CLONAZEPAM,Agitation,2017-10-25,C0037,warnings_and_cautions,high,agitation,63646,0
+P0076,CLONAZEPAM,Anger,2017-10-25,C0036;C0037,adverse_reactions;warnings_and_cautions,high,anger,30272,0
+P0077,CLONAZEPAM,Anxiety,2017-10-25,C0037,warnings_and_cautions,high,anxiety,253452,0
+P0078,CLONAZEPAM,Disturbance in attention,2017-10-25,C0036,adverse_reactions,high,disturbance in,46861,0
+P0079,CLONAZEPAM,Drug tolerance,2017-10-25,C0037,warnings_and_cautions,low,loss of anticonvulsant activity,4631,0
+P0080,CLONAZEPAM,Hallucination,2017-10-25,C0037,warnings_and_cautions,high,hallucinations,67722,0
+P0081,CLONAZEPAM,Irritability,2017-10-25,C0037,warnings_and_cautions,high,irritability,50319,1
+P0082,CLONAZEPAM,Nightmare,2017-10-25,C0037,warnings_and_cautions,high,nightmares,30364,0
+P0083,CLONAZEPAM,Paradoxical drug reaction,2017-10-25,C0037,warnings_and_cautions,high,Paradoxical reactions,3468,0
+P0084,CLONAZEPAM,Psychotic disorder,2017-10-25,C0037,warnings_and_cautions,high,psychoses,26837,0
+P0085,CLONAZEPAM,Respiratory depression,2017-10-25,C0037,warnings_and_cautions,high,may cause respiratory depression,10672,0
+P0086,CLONAZEPAM,Death,2021-02-05,C0038,boxed_warning,medium,overdose or death,741769,0
+P0087,CLONAZEPAM,Drug abuse,2021-02-05,C0038,boxed_warning,high,risks of abuse,73722,0
+P0088,CLONAZEPAM,Drug dependence,2021-02-05,C0038,boxed_warning,high,physical dependence,147974,0
+P0089,CLONAZEPAM,Drug withdrawal syndrome,2021-02-05,C0038,boxed_warning,high,acute withdrawal reactions,76485,0
+P0090,CLONAZEPAM,Intentional product misuse,2021-02-05,C0038,boxed_warning,medium,Abuse and misuse,78476,0
+P0091,CLONAZEPAM,Overdose,2021-02-05,C0038,boxed_warning,high,overdose or death,189898,0
+P0092,CLONAZEPAM,Crying,2023-01-13,C0041,warnings_and_cautions,medium,inconsolable crying,31702,0
+P0093,CLONAZEPAM,Drug withdrawal syndrome neonatal,2023-01-13,C0041,warnings_and_cautions,high,Neonatal Sedation and Withdrawal Syndrome,12729,0
+P0094,CLONAZEPAM,Feeding disorder neonatal,2023-01-13,C0041,warnings_and_cautions,medium,feeding difficulties,877,0
+P0095,CLONAZEPAM,Hyperreflexia,2023-01-13,C0041,warnings_and_cautions,medium,hyperreflexia,3229,0
+P0096,CLONAZEPAM,Hypotonia neonatal,2023-01-13,C0041,warnings_and_cautions,high,hypotonia,1381,0
+P0097,CLONAZEPAM,Lethargy,2023-01-13,C0041,warnings_and_cautions,medium,lethargy,51069,0
+P0098,CLONAZEPAM,Neonatal respiratory depression,2023-01-13,C0041,warnings_and_cautions,high,respiratory depression,291,0
+P0099,CLONAZEPAM,Restlessness,2023-01-13,C0041,warnings_and_cautions,medium,restlessness,32551,0
+P0100,CLONAZEPAM,Sedation complication,2023-01-13,C0041,warnings_and_cautions,medium,"sedation (respiratory depression, lethargy, hypotonia)",2488,0
+P0101,CLONAZEPAM,Tremor neonatal,2023-01-13,C0041,warnings_and_cautions,medium,tremors,393,0
+P0102,DENOSUMAB,Abdominal infection,2018-05-18,C0053,warnings_and_cautions,high,"infections of the abdomen, urinary tract, and ear",2191,0
+P0103,DENOSUMAB,Anaphylactic reaction,2018-05-18,C0045,adverse_reactions,high,anaphylaxis,47874,0
+P0104,DENOSUMAB,Arthralgia,2018-05-18,C0043;C0055,adverse_reactions;warnings_and_cautions,high,arthralgia,391491,0
+P0105,DENOSUMAB,Atypical femur fracture,2018-05-18,C0051,warnings_and_cautions,medium,low energy or low trauma fractures of the shaft,2365,0
+P0106,DENOSUMAB,Atypical fracture,2018-05-18,C0047,warnings_and_cautions,high,atypical fractures,524,0
+P0107,DENOSUMAB,Back pain,2018-05-18,C0043,adverse_reactions,high,back pain,216013,0
+P0108,DENOSUMAB,Blood parathyroid hormone increased,2018-05-18,C0045;C0049,adverse_reactions;warnings_and_cautions,high,Marked elevation in serum PTH,2669,0
+P0109,DENOSUMAB,Bone density decreased,2018-05-18,C0052,warnings_and_cautions,low,bone mineral density returns to pretreatment values within 18 months after the last injection,30121,0
+P0110,DENOSUMAB,Bone pain,2018-05-18,C0055,warnings_and_cautions,high,"severe and occasionally incapacitating bone, joint, and/or muscle pain",54417,0
+P0111,DENOSUMAB,Bone resorption test abnormal,2018-05-18,C0052,warnings_and_cautions,low,markers of bone resorption increasing above pretreatment values,28,0
+P0112,DENOSUMAB,Bronchitis,2018-05-18,C0043,adverse_reactions,high,bronchitis,69497,0
+P0113,DENOSUMAB,Cellulitis,2018-05-18,C0053,warnings_and_cautions,high,"severe infection, including cellulitis",46792,0
+P0114,DENOSUMAB,Constipation,2018-05-18,C0043,adverse_reactions,high,constipation,199791,0
+P0115,DENOSUMAB,Cystitis,2018-05-18,C0043,adverse_reactions,high,cystitis,29737,0
+P0116,DENOSUMAB,Dermatitis,2018-05-18,C0054,warnings_and_cautions,high,dermatitis,19612,0
+P0117,DENOSUMAB,Ear infection,2018-05-18,C0053,warnings_and_cautions,high,"urinary tract, and ear",25067,0
+P0118,DENOSUMAB,Eczema,2018-05-18,C0054,warnings_and_cautions,high,eczema,50514,0
+P0119,DENOSUMAB,Endocarditis,2018-05-18,C0053,warnings_and_cautions,high,Endocarditis was also reported more frequently,4591,0
+P0120,DENOSUMAB,Erythema,2018-05-18,C0045,adverse_reactions,high,erythema,186953,0
+P0121,DENOSUMAB,Fracture delayed union,2018-05-18,C0047,warnings_and_cautions,medium,delayed fracture healing,794,0
+P0122,DENOSUMAB,Headache,2018-05-18,C0043,adverse_reactions,high,headache,565447,0
+P0123,DENOSUMAB,Hypercholesterolaemia,2018-05-18,C0043,adverse_reactions,high,hypercholesterolemia,9191,0
+P0124,DENOSUMAB,Hypertension,2018-05-18,C0043,adverse_reactions,high,hypertension,192244,0
+P0125,DENOSUMAB,Hypocalcaemia,2018-05-18,C0049,warnings_and_cautions,high,Hypocalcemia following Prolia administration is a significant risk,17538,1
+P0126,DENOSUMAB,Infection,2018-05-18,C0053,warnings_and_cautions,medium,serious infections leading to hospitalization,132622,0
+P0127,DENOSUMAB,Low turnover osteopathy,2018-05-18,C0047,warnings_and_cautions,low,significant suppression of bone remodeling,3931,0
+P0128,DENOSUMAB,Musculoskeletal pain,2018-05-18,C0043,adverse_reactions,high,musculoskeletal pain,48818,0
+P0129,DENOSUMAB,Myalgia,2018-05-18,C0055,warnings_and_cautions,high,muscle pain,154136,0
+P0130,DENOSUMAB,Nasopharyngitis,2018-05-18,C0043,adverse_reactions,high,nasopharyngitis,175331,0
+P0131,DENOSUMAB,Osteonecrosis of jaw,2018-05-18,C0047;C0050,warnings_and_cautions,high,osteonecrosis of the jaw,20204,0
+P0132,DENOSUMAB,Pain in extremity,2018-05-18,C0043,adverse_reactions,high,pain in extremity,274851,0
+P0133,DENOSUMAB,Rash,2018-05-18,C0045;C0054,adverse_reactions;warnings_and_cautions,high,rash,398029,0
+P0134,DENOSUMAB,Skin infection,2018-05-18,C0053,warnings_and_cautions,high,Serious skin infections,10527,0
+P0135,DENOSUMAB,Spinal fracture,2018-05-18,C0045;C0052,adverse_reactions;warnings_and_cautions,high,Multiple vertebral fractures following discontinuation of Prolia,18551,0
+P0136,DENOSUMAB,Swelling face,2018-05-18,C0045,adverse_reactions,high,facial swelling,57911,0
+P0137,DENOSUMAB,Throat tightness,2018-05-18,C0048,warnings_and_cautions,high,throat tightness,23325,0
+P0138,DENOSUMAB,Urinary tract infection,2018-05-18,C0053,warnings_and_cautions,high,"infections of the abdomen, urinary tract",159228,0
+P0139,DENOSUMAB,Urticaria,2018-05-18,C0045,adverse_reactions,high,urticaria,147095,0
+P0140,DENOSUMAB,Lichen planus,2019-05-24,C0057,adverse_reactions,medium,lichen planus-like reactions,2126,0
+P0141,DENOSUMAB,Lichenoid keratosis,2019-05-24,C0057,adverse_reactions,low,Cutaneous and mucosal lichenoid drug eruptions,2166,0
+P0142,DENOSUMAB,Oral lichenoid reaction,2019-05-24,C0057,adverse_reactions,low,mucosal lichenoid drug eruptions,108,0
+P0143,DENOSUMAB,Alopecia,2019-07-26,C0058,adverse_reactions,high,alopecia,176211,0
+P0144,DENOSUMAB,Anti-neutrophil cytoplasmic antibody positive vasculitis,2021-05-12,C0060,adverse_reactions,high,ANCA positive vasculitis,1906,0
+P0145,DENOSUMAB,Cutaneous vasculitis,2021-05-12,C0060,adverse_reactions,low,leukocytoclastic vasculitis,3431,0
+P0146,DENOSUMAB,Drug reaction with eosinophilia and systemic symptoms,2021-05-12,C0060,adverse_reactions,high,Drug reaction with eosinophilia and systemic symptoms (DRESS) syndrome,23697,0
+P0147,DENOSUMAB,Vasculitis,2021-05-12,C0060,adverse_reactions,high,Vasculitis,10636,0
+P0148,DENOSUMAB,Hypercalcaemia,2022-05-19,C0061,warnings_and_cautions,high,Hypercalcemia has been reported in pediatric patients with osteogenesis imperfecta,11589,0
+P0149,DEXAMETHASONE,Vision blurred,2018-04-23,C0062,adverse_reactions,high,vision blurred,123709,0
+P0150,DIAZEPAM,Death,2021-02-05,C0065,boxed_warning,medium,death,741769,0
+P0151,DIAZEPAM,Drug abuse,2021-02-05,C0065,boxed_warning,high,"abuse, misuse, and addiction",73722,0
+P0152,DIAZEPAM,Drug dependence,2021-02-05,C0065,boxed_warning,high,physical dependence,147974,0
+P0153,DIAZEPAM,Drug withdrawal syndrome,2021-02-05,C0065,boxed_warning,high,acute withdrawal reactions,76485,0
+P0154,DIAZEPAM,Intentional product misuse,2021-02-05,C0065,boxed_warning,medium,misuse of benzodiazepines,78476,0
+P0155,DIAZEPAM,Overdose,2021-02-05,C0065,boxed_warning,high,overdose or death,189898,0
+P0156,DIMETHYL FUMARATE,Blood bilirubin increased,2017-01-19,C0069;C0070,adverse_reactions;warnings_and_cautions,high,elevations in total bilirubin greater than 2 times ULN,24574,0
+P0157,DIMETHYL FUMARATE,Liver function test abnormal,2017-01-19,C0069,adverse_reactions,medium,Liver function abnormalities,26584,0
+P0158,DIMETHYL FUMARATE,Liver injury,2017-01-19,C0068;C0070,adverse_reactions;warnings_and_cautions,high,Liver Injury,22379,0
+P0159,DIMETHYL FUMARATE,Transaminases increased,2017-01-19,C0069;C0070,adverse_reactions;warnings_and_cautions,high,elevations in transaminases greater than or equal to 3 times ULN,20110,0
+P0160,DIMETHYL FUMARATE,Aspergillus infection,2019-12-11,C0075,warnings_and_cautions,high,Aspergillus,6360,0
+P0161,DIMETHYL FUMARATE,Candida infection,2019-12-11,C0075,warnings_and_cautions,high,Candida,15913,0
+P0162,DIMETHYL FUMARATE,Cytomegalovirus infection,2019-12-11,C0075,warnings_and_cautions,high,cytomegalovirus,16086,0
+P0163,DIMETHYL FUMARATE,Herpes simplex,2019-12-11,C0075,warnings_and_cautions,medium,herpes simplex virus,6207,0
+P0164,DIMETHYL FUMARATE,Herpes zoster,2019-12-11,C0072;C0073;C0075,adverse_reactions;warnings_and_cautions,high,Herpes Zoster,54196,0
+P0165,DIMETHYL FUMARATE,Herpes zoster disseminated,2019-12-11,C0075,warnings_and_cautions,high,disseminated herpes zoster,773,0
+P0166,DIMETHYL FUMARATE,Herpes zoster meningoencephalitis,2019-12-11,C0075,warnings_and_cautions,high,herpes zoster meningoencephalitis,344,0
+P0167,DIMETHYL FUMARATE,Herpes zoster meningomyelitis,2019-12-11,C0075,warnings_and_cautions,high,herpes zoster meningomyelitis,41,0
+P0168,DIMETHYL FUMARATE,Listeriosis,2019-12-11,C0075,warnings_and_cautions,high,Listeria monocytogenes,1070,0
+P0169,DIMETHYL FUMARATE,Nocardiosis,2019-12-11,C0075,warnings_and_cautions,high,Nocardia,2501,0
+P0170,DIMETHYL FUMARATE,Ophthalmic herpes zoster,2019-12-11,C0075,warnings_and_cautions,high,herpes zoster ophthalmicus,1716,0
+P0171,DIMETHYL FUMARATE,Opportunistic infection,2019-12-11,C0072;C0073;C0075,adverse_reactions;warnings_and_cautions,high,Other Serious Opportunistic Infections,1761,0
+P0172,DIMETHYL FUMARATE,Progressive multifocal leukoencephalopathy,2019-12-11,C0074,warnings_and_cautions,high,PML,7894,0
+P0173,DIMETHYL FUMARATE,Tuberculosis,2019-12-11,C0075,warnings_and_cautions,high,Mycobacterium tuberculosis,11832,0
+P0174,DIMETHYL FUMARATE,West Nile viral infection,2019-12-11,C0075,warnings_and_cautions,high,West Nile virus,700,0
+P0175,DIMETHYL FUMARATE,Rhinorrhoea,2021-01-29,C0076,adverse_reactions,high,Rhinorrhea,61007,1
+P0176,DIMETHYL FUMARATE,Alopecia,2022-02-10,C0077,adverse_reactions,high,Alopecia,176211,0
+P0177,DIMETHYL FUMARATE,Pancreatitis acute,2022-09-29,C0079,adverse_reactions,high,Acute pancreatitis,20441,0
+P0178,DIMETHYL FUMARATE,Lymphopenia,2023-02-10,C0081,warnings_and_cautions,high,"prolonged, severe lymphopenia",13449,0
+P0179,DIMETHYL FUMARATE,Abdominal pain,2023-12-13,C0082;C0083,adverse_reactions;warnings_and_cautions,high,abdominal pain (0.3%),210877,0
+P0180,DIMETHYL FUMARATE,Gastrointestinal haemorrhage,2023-12-13,C0082;C0083,adverse_reactions;warnings_and_cautions,high,"Gastrointestinal perforation, ulceration, obstruction, and hemorrhage",78869,0
+P0181,DIMETHYL FUMARATE,Gastrointestinal obstruction,2023-12-13,C0082;C0083,adverse_reactions;warnings_and_cautions,high,"Gastrointestinal perforation, ulceration, obstruction",2291,0
+P0182,DIMETHYL FUMARATE,Gastrointestinal perforation,2023-12-13,C0082;C0083,adverse_reactions;warnings_and_cautions,high,Gastrointestinal perforation,3842,0
+P0183,DIMETHYL FUMARATE,Gastrointestinal ulcer,2023-12-13,C0082;C0083,adverse_reactions;warnings_and_cautions,high,"Gastrointestinal perforation, ulceration",2073,0
+P0184,DIMETHYL FUMARATE,Vomiting,2023-12-13,C0082;C0083,adverse_reactions;warnings_and_cautions,high,vomiting (0.3%),418361,0
+P0185,ESOMEPRAZOLE MAGNESIUM,Gastric polyps,2018-06-07,C0084;C0085,adverse_reactions;warnings_and_cautions,medium,Fundic Gland Polyps,2105,0
+P0186,ESOMEPRAZOLE MAGNESIUM,Tubulointerstitial nephritis,2020-11-27,C0086;C0087,adverse_reactions;warnings_and_cautions,high,Tubulointerstitial,17876,0
+P0187,ESOMEPRAZOLE MAGNESIUM,Acute generalised exanthematous pustulosis,2022-03-04,C0090;C0091,adverse_reactions;warnings_and_cautions,high,acute generalized exanthematous pustulosis (AGEP),6937,0
+P0188,ESOMEPRAZOLE MAGNESIUM,Drug reaction with eosinophilia and systemic symptoms,2022-03-04,C0090;C0091,adverse_reactions;warnings_and_cautions,high,drug reaction with eosinophilia and systemic symptoms (DRESS),23697,0
+P0189,ESOMEPRAZOLE MAGNESIUM,Hypocalcaemia,2022-03-04,C0092,warnings_and_cautions,high,Hypomagnesemia may lead to hypocalcemia,17538,0
+P0190,ESOMEPRAZOLE MAGNESIUM,Hypokalaemia,2022-03-04,C0092,warnings_and_cautions,high,hypokalemia,43027,0
+P0191,ESOMEPRAZOLE MAGNESIUM,Hypomagnesaemia,2022-03-04,C0092,warnings_and_cautions,high,"Hypomagnesemia, symptomatic and asymptomatic, has been reported rarely in patients treated with PPIs",13361,0
+P0192,ESOMEPRAZOLE MAGNESIUM,Stevens-Johnson syndrome,2022-03-04,C0091,warnings_and_cautions,high,Stevens-Johnson syndrome (SJS),18962,0
+P0193,ESOMEPRAZOLE MAGNESIUM,Toxic epidermal necrolysis,2022-03-04,C0091,warnings_and_cautions,high,toxic epidermal necrolysis (TEN),13997,0
+P0194,ESOMEPRAZOLE MAGNESIUM,Erectile dysfunction,2023-07-18,C0093,adverse_reactions,high,erectile dysfunction,22595,0
+P0195,ETANERCEPT,Headache,2021-02-26,C0095,adverse_reactions,high,headache,565447,0
+P0196,FLUOXETINE HYDROCHLORIDE,Electrocardiogram QT prolonged,2017-03-24,C0104,adverse_reactions,high,QT interval prolongation,33291,0
+P0197,FLUOXETINE HYDROCHLORIDE,Ejaculation delayed,2021-10-06,C0106,warnings_and_cautions,high,ejaculatory delay or failure,512,0
+P0198,FLUOXETINE HYDROCHLORIDE,Ejaculation failure,2021-10-06,C0106,warnings_and_cautions,high,ejaculatory delay or failure,1742,0
+P0199,FLUOXETINE HYDROCHLORIDE,Erectile dysfunction,2021-10-06,C0106,warnings_and_cautions,high,erectile dysfunction,22595,0
+P0200,FLUOXETINE HYDROCHLORIDE,Female orgasmic disorder,2021-10-06,C0106,warnings_and_cautions,medium,delayed or absent orgasm,302,0
+P0201,FLUOXETINE HYDROCHLORIDE,Libido decreased,2021-10-06,C0106,warnings_and_cautions,high,decreased libido,11192,0
+P0202,FLUOXETINE HYDROCHLORIDE,Sexual dysfunction,2021-10-06,C0105;C0106,adverse_reactions;warnings_and_cautions,high,Sexual Dysfunction,10955,0
+P0203,FLUOXETINE HYDROCHLORIDE,Anosmia,2023-08-18,C0107,adverse_reactions,high,anosmia,9813,0
+P0204,FLUOXETINE HYDROCHLORIDE,Drug reaction with eosinophilia and systemic symptoms,2023-08-18,C0107,adverse_reactions,high,drug reaction with eosinophilia and systemic symptoms (DRESS),23697,0
+P0205,FLUOXETINE HYDROCHLORIDE,Hyposmia,2023-08-18,C0107,adverse_reactions,high,hyposmia,1104,0
+P0206,FLUOXETINE HYDROCHLORIDE,Postpartum haemorrhage,2023-08-18,C0109,warnings_and_cautions,high,postpartum hemorrhage,1150,0
+P0207,FLUOXETINE HYDROCHLORIDE,Serotonin syndrome,2023-08-18,C0108,warnings_and_cautions,high,can precipitate serotonin syndrome,18109,0
+P0208,FUROSEMIDE,Electrolyte imbalance,2022-08-31,C0111,warnings_and_cautions,medium,"Electrolyte, and Metabolic Abnormalities",10769,0
+P0209,FUROSEMIDE,Fluid imbalance,2022-08-31,C0111,warnings_and_cautions,low,"Fluid, Electrolyte, and Metabolic Abnormalities",579,0
+P0210,FUROSEMIDE,Metabolic disorder,2022-08-31,C0111,warnings_and_cautions,low,Metabolic Abnormalities,5456,0
+P0211,FUROSEMIDE,Ototoxicity,2022-08-31,C0111,warnings_and_cautions,high,Ototoxicity,1731,0
+P0212,FUROSEMIDE,Renal impairment,2022-08-31,C0111,warnings_and_cautions,medium,Worsening Renal Function,77571,0
+P0213,FUROSEMIDE,Urinary retention,2022-08-31,C0111,warnings_and_cautions,high,Acute Urinary Retention,29690,0
+P0214,GABAPENTIN,Agitation,2017-03-24,C0112,adverse_reactions,high,agitation,63646,0
+P0215,GABAPENTIN,Pemphigoid,2020-04-02,C0113,adverse_reactions,high,bullous pemphigoid,6972,0
+P0216,GABAPENTIN,Respiratory depression,2020-04-02,C0113;C0114,adverse_reactions;warnings_and_cautions,high,Respiratory Depression,10672,0
+P0217,GABAPENTIN,Sedation,2020-04-02,C0114,warnings_and_cautions,low,symptoms of respiratory depression and sedation,24277,0
+P0218,HYDROCHLOROTHIAZIDE,Skin cancer,2020-08-20,C0115;C0116,adverse_reactions;warnings_and_cautions,medium,increased risk of non-melanoma skin cancer,17722,0
+P0219,HYDROCHLOROTHIAZIDE,Squamous cell carcinoma of skin,2020-08-20,C0115,adverse_reactions,high,squamous cell carcinoma (SCC),5765,0
+P0220,IBUPROFEN,Cardiac failure,2017-08-23,C0117,warnings_and_cautions,high,heart failure,70412,0
+P0221,IBUPROFEN,Cerebrovascular accident,2017-08-23,C0117,warnings_and_cautions,high,stroke,134671,0
+P0222,IBUPROFEN,Myocardial infarction,2017-08-23,C0117,warnings_and_cautions,high,heart attack,121553,0
+P0223,INFLIXIMAB,Agranulocytosis,2017-10-25,C0120,adverse_reactions,high,agranulocytosis (including infants exposed in utero to infliximab),16844,0
+P0224,INFLIXIMAB,Anaphylactic reaction,2017-10-25,C0123,warnings_and_cautions,high,anaphylaxis,47874,0
+P0225,INFLIXIMAB,Arrhythmia,2017-10-25,C0120;C0124,adverse_reactions;warnings_and_cautions,high,arrhythmia occurring within 24 hours of initiation of infusion,38857,0
+P0226,INFLIXIMAB,Blindness transient,2017-10-25,C0124,warnings_and_cautions,high,transient visual loss,6618,0
+P0227,INFLIXIMAB,Cerebrovascular accident,2017-10-25,C0120;C0124,adverse_reactions;warnings_and_cautions,high,Cerebrovascular accidents,134671,0
+P0228,INFLIXIMAB,Cervix carcinoma,2017-10-25,C0120;C0121,adverse_reactions;warnings_and_cautions,high,cervical cancer,2995,0
+P0229,INFLIXIMAB,Hypertension,2017-10-25,C0124,warnings_and_cautions,high,hypertension,192244,0
+P0230,INFLIXIMAB,Hypotension,2017-10-25,C0124,warnings_and_cautions,high,hypotension,178946,0
+P0231,INFLIXIMAB,Infusion related reaction,2017-10-25,C0120,adverse_reactions,low,Infusion-related Reactions,59646,1
+P0232,INFLIXIMAB,Myocardial infarction,2017-10-25,C0120;C0124,adverse_reactions;warnings_and_cautions,high,myocardial ischemia/infarction (some fatal),121553,0
+P0233,INFLIXIMAB,Myocardial ischaemia,2017-10-25,C0120;C0124,adverse_reactions;warnings_and_cautions,high,myocardial ischemia,9061,0
+P0234,INFLIXIMAB,Anaphylactic shock,2018-06-19,C0125,adverse_reactions,high,anaphylactic shock,21562,0
+P0235,INFLIXIMAB,Cryptococcosis,2018-06-19,C0126,warnings_and_cautions,high,cryptococcosis,1590,0
+P0236,INFLIXIMAB,Leukaemia,2018-06-19,C0125,adverse_reactions,high,leukemia,7881,0
+P0237,INFLIXIMAB,Salmonellosis,2018-06-19,C0126,warnings_and_cautions,high,salmonellosis,1568,0
+P0238,INSULIN GLARGINE,Cutaneous amyloidosis,2019-11-15,C0128;C0129,adverse_reactions;warnings_and_cautions,high,Localized cutaneous amyloidosis at the injection site,77,0
+P0239,INSULIN GLARGINE,Hyperglycaemia,2019-11-15,C0128;C0129,adverse_reactions;warnings_and_cautions,high,Hyperglycemia has been reported with repeated insulin injections,33668,0
+P0240,INSULIN GLARGINE,Hypoglycaemia,2019-11-15,C0128;C0129,adverse_reactions;warnings_and_cautions,high,hypoglycemia has been reported with a sudden change to an unaffected injection site,43964,0
+P0241,INSULIN GLARGINE,Lipodystrophy acquired,2019-11-15,C0129,warnings_and_cautions,low,lipodystrophy,1780,0
+P0242,INSULIN LISPRO,Cutaneous amyloidosis,2019-11-15,C0131;C0132,adverse_reactions;warnings_and_cautions,medium,Localized cutaneous amyloidosis at the injection site,77,0
+P0243,INSULIN LISPRO,Hyperglycaemia,2019-11-15,C0131;C0132,adverse_reactions;warnings_and_cautions,high,Hyperglycemia has been reported,33668,0
+P0244,INSULIN LISPRO,Hypoglycaemia,2019-11-15,C0131;C0132,adverse_reactions;warnings_and_cautions,high,hypoglycemia has been reported,43964,1
+P0245,INSULIN LISPRO,Lipodystrophy acquired,2019-11-15,C0132,warnings_and_cautions,medium,areas of lipodystrophy,1780,0
+P0246,INSULIN LISPRO,Medication error,2023-08-31,C0133,adverse_reactions,medium,Medication Errors,47207,0
+P0247,INTERFERON BETA-1A,Haemolytic anaemia,2020-03-27,C0135,adverse_reactions,high,Hemolytic anemia,7932,0
+P0248,INTERFERON BETA-1A,Injection site abscess,2021-11-03,C0137,warnings_and_cautions,high,Injection site abscesses,2059,0
+P0249,INTERFERON BETA-1A,Injection site bruising,2021-11-03,C0137,warnings_and_cautions,high,"injection site pain, bruising or erythema",75653,0
+P0250,INTERFERON BETA-1A,Injection site cellulitis,2021-11-03,C0137,warnings_and_cautions,high,Injection site abscesses and cellulitis,1668,0
+P0251,INTERFERON BETA-1A,Injection site erythema,2021-11-03,C0137,warnings_and_cautions,high,bruising or erythema,118742,0
+P0252,INTERFERON BETA-1A,Injection site inflammation,2021-11-03,C0137,warnings_and_cautions,high,injection site inflammation,4539,0
+P0253,INTERFERON BETA-1A,Injection site mass,2021-11-03,C0137,warnings_and_cautions,high,injection site mass,33030,0
+P0254,INTERFERON BETA-1A,Injection site necrosis,2021-11-03,C0136;C0137,adverse_reactions;warnings_and_cautions,high,Injection Site Reactions Including Necrosis,1709,0
+P0255,INTERFERON BETA-1A,Injection site pain,2021-11-03,C0137,warnings_and_cautions,high,injection site pain,292608,0
+P0256,INTERFERON BETA-1A,Injection site reaction,2021-11-03,C0136,adverse_reactions,high,Injection Site Reactions,65672,0
+P0257,INTERFERON BETA-1A,Pulmonary arterial hypertension,2023-07-28,C0138;C0139,adverse_reactions;warnings_and_cautions,high,Pulmonary Arterial Hypertension,13915,0
+P0258,LAMOTRIGINE,Haemophagocytic lymphohistiocytosis,2018-06-27,C0140;C0141,adverse_reactions;warnings_and_cautions,high,Hemophagocytic Lymphohistiocytosis,7249,0
+P0259,LAMOTRIGINE,Hypertriglyceridaemia,2019-08-14,C0142,warnings_and_cautions,medium,hypertriglyceridemia,5481,0
+P0260,LAMOTRIGINE,Hypogammaglobulinaemia,2019-09-25,C0143,adverse_reactions,high,Hypogammaglobulinemia,6159,0
+P0261,LAMOTRIGINE,Tubulointerstitial nephritis,2020-08-31,C0144,adverse_reactions,high,Tubulointerstitial nephritis,17876,0
+P0262,LAMOTRIGINE,Uveitis,2020-08-31,C0144,adverse_reactions,medium,uveitis,12887,0
+P0263,LAMOTRIGINE,Arrhythmia,2020-10-09,C0146;C0147,adverse_reactions;warnings_and_cautions,medium,Cardiac Rhythm and Conduction Abnormalities,38857,1
+P0264,LAMOTRIGINE,Conduction disorder,2020-10-09,C0146,adverse_reactions,medium,Conduction Abnormalities,1664,0
+P0265,LAMOTRIGINE,Electrocardiogram QRS complex prolonged,2020-10-09,C0147,warnings_and_cautions,high,slow ventricular conduction (widen QRS),4553,0
+P0266,LAMOTRIGINE,Sudden death,2020-10-09,C0147,warnings_and_cautions,high,sudden death,9386,0
+P0267,LAMOTRIGINE,Death,2021-03-31,C0148,warnings_and_cautions,medium,death for that patient,741769,0
+P0268,LANSOPRAZOLE,Blood chromogranin A increased,2017-10-18,C0158,warnings_and_cautions,medium,Serum chromogranin A (CgA) levels increase,423,0
+P0269,LANSOPRAZOLE,False positive investigation result,2017-10-18,C0158,warnings_and_cautions,high,false positive results in diagnostic investigations for neuroendocrine tumors,834,0
+P0270,LANSOPRAZOLE,Gastric polyps,2018-06-07,C0160;C0161,adverse_reactions;warnings_and_cautions,medium,Fundic Gland Polyps,2105,0
+P0271,LANSOPRAZOLE,Cardiac valve thickening,2020-09-11,C0162,warnings_and_cautions,high,Heart Valve Thickening,55,0
+P0272,LANSOPRAZOLE,Tubulointerstitial nephritis,2020-11-27,C0163;C0164,adverse_reactions;warnings_and_cautions,high,Tubulointerstitial,17876,0
+P0273,LANSOPRAZOLE,Acute generalised exanthematous pustulosis,2022-03-04,C0166,warnings_and_cautions,high,acute generalized exanthematous pustulosis (AGEP),6937,0
+P0274,LANSOPRAZOLE,Arrhythmia,2022-03-04,C0167,warnings_and_cautions,high,arrhythmias,38857,0
+P0275,LANSOPRAZOLE,Drug reaction with eosinophilia and systemic symptoms,2022-03-04,C0166,warnings_and_cautions,high,drug reaction with eosinophilia and systemic symptoms (DRESS),23697,0
+P0276,LANSOPRAZOLE,Hypocalcaemia,2022-03-04,C0165;C0167,adverse_reactions;warnings_and_cautions,high,hypocalcemia,17538,0
+P0277,LANSOPRAZOLE,Hypokalaemia,2022-03-04,C0165;C0167,adverse_reactions;warnings_and_cautions,high,hypokalemia,43027,0
+P0278,LANSOPRAZOLE,Hypomagnesaemia,2022-03-04,C0167,warnings_and_cautions,high,Hypomagnesemia,13361,0
+P0279,LANSOPRAZOLE,Hyponatraemia,2022-03-04,C0165,adverse_reactions,high,hyponatremia,52202,0
+P0280,LANSOPRAZOLE,Seizure,2022-03-04,C0167,warnings_and_cautions,high,seizures,106855,0
+P0281,LANSOPRAZOLE,Severe cutaneous adverse reaction,2022-03-04,C0165,adverse_reactions,medium,Severe Cutaneous Adverse Reactions,231,0
+P0282,LANSOPRAZOLE,Stevens-Johnson syndrome,2022-03-04,C0166,warnings_and_cautions,high,Stevens-Johnson syndrome (SJS),18962,0
+P0283,LANSOPRAZOLE,Tetany,2022-03-04,C0167,warnings_and_cautions,high,tetany,1545,0
+P0284,LANSOPRAZOLE,Toxic epidermal necrolysis,2022-03-04,C0166,warnings_and_cautions,high,toxic epidermal necrolysis (TEN),13997,0
+P0285,LENALIDOMIDE,Acute graft versus host disease,2017-02-22,C0170,adverse_reactions,high,acute graft-versus-host disease,4448,1
+P0286,LENALIDOMIDE,Anaemia,2017-02-22,C0169,adverse_reactions,high,anemia,178490,0
+P0287,LENALIDOMIDE,Angioedema,2017-02-22,C0170,adverse_reactions,high,Angioedema,38044,1
+P0288,LENALIDOMIDE,Asthenia,2017-02-22,C0169,adverse_reactions,high,asthenia,343889,0
+P0289,LENALIDOMIDE,Basal cell carcinoma,2017-02-22,C0175,warnings_and_cautions,high,"basal cell carcinoma, occurred in 3.9% of patients receiving REVLIMID maintenance",14756,0
+P0290,LENALIDOMIDE,Bronchitis,2017-02-22,C0169,adverse_reactions,high,bronchitis,69497,0
+P0291,LENALIDOMIDE,Cerebrovascular accident,2017-02-22,C0174,warnings_and_cautions,high,stroke,134671,0
+P0292,LENALIDOMIDE,Cough,2017-02-22,C0169,adverse_reactions,high,cough,260645,0
+P0293,LENALIDOMIDE,Deep vein thrombosis,2017-02-22,C0174,warnings_and_cautions,high,VTE [DVT,60118,0
+P0294,LENALIDOMIDE,Diarrhoea,2017-02-22,C0169,adverse_reactions,high,diarrhea,596654,0
+P0295,LENALIDOMIDE,Embolism arterial,2017-02-22,C0169,adverse_reactions,medium,ATE are increased in patients treated with REVLIMID.,1141,0
+P0296,LENALIDOMIDE,Embolism venous,2017-02-22,C0169,adverse_reactions,medium,VTE and ATE are increased in patients treated with REVLIMID.,2818,0
+P0297,LENALIDOMIDE,Fatigue,2017-02-22,C0169,adverse_reactions,high,fatigue,723871,0
+P0298,LENALIDOMIDE,Gastroenteritis,2017-02-22,C0169,adverse_reactions,high,gastroenteritis,13367,0
+P0299,LENALIDOMIDE,Haematotoxicity,2017-02-22,C0168,adverse_reactions,medium,Hematologic Toxicity,9075,0
+P0300,LENALIDOMIDE,Hepatic cytolysis,2017-02-22,C0170,adverse_reactions,medium,cytolytic hepatitis,12178,0
+P0301,LENALIDOMIDE,Hepatic failure,2017-02-22,C0170,adverse_reactions,high,Hepatic failure (including fatality),27042,0
+P0302,LENALIDOMIDE,Hepatitis B reactivation,2017-02-22,C0170,adverse_reactions,medium,Viral reactivation (such as hepatitis B virus,3025,0
+P0303,LENALIDOMIDE,Hepatitis cholestatic,2017-02-22,C0170,adverse_reactions,high,cholestatic hepatitis,5295,0
+P0304,LENALIDOMIDE,Hepatitis toxic,2017-02-22,C0170,adverse_reactions,high,toxic hepatitis,2270,0
+P0305,LENALIDOMIDE,Herpes zoster reactivation,2017-02-22,C0170,adverse_reactions,medium,herpes zoster,248,0
+P0306,LENALIDOMIDE,Hyperthyroidism,2017-02-22,C0170;C0172,adverse_reactions;warnings_and_cautions,high,hyperthyroidism,11946,0
+P0307,LENALIDOMIDE,Hypothyroidism,2017-02-22,C0170;C0172,adverse_reactions;warnings_and_cautions,high,Hypothyroidism,29047,0
+P0308,LENALIDOMIDE,Leukopenia,2017-02-22,C0169,adverse_reactions,high,leukopenia,46911,0
+P0309,LENALIDOMIDE,Liver function test abnormal,2017-02-22,C0170,adverse_reactions,medium,transient abnormal liver laboratory tests,26584,0
+P0310,LENALIDOMIDE,Mixed liver injury,2017-02-22,C0170,adverse_reactions,medium,mixed cytolytic/cholestatic hepatitis,2712,0
+P0311,LENALIDOMIDE,Muscle spasms,2017-02-22,C0169,adverse_reactions,high,muscle spasm,165553,0
+P0312,LENALIDOMIDE,Myocardial infarction,2017-02-22,C0174,warnings_and_cautions,high,myocardial infarction,121553,1
+P0313,LENALIDOMIDE,Nasopharyngitis,2017-02-22,C0169,adverse_reactions,high,nasopharyngitis,175331,0
+P0314,LENALIDOMIDE,Neutropenia,2017-02-22,C0169;C0173,adverse_reactions;warnings_and_cautions,high,neutropenia,129470,1
+P0315,LENALIDOMIDE,Pneumonia,2017-02-22,C0169,adverse_reactions,medium,lung infection,297443,1
+P0316,LENALIDOMIDE,Pneumonitis,2017-02-22,C0170,adverse_reactions,high,Pneumonitis,25515,0
+P0317,LENALIDOMIDE,Pulmonary embolism,2017-02-22,C0174,warnings_and_cautions,high,PE]),86037,2
+P0318,LENALIDOMIDE,Pyrexia,2017-02-22,C0169,adverse_reactions,high,pyrexia,315321,0
+P0319,LENALIDOMIDE,Rash,2017-02-22,C0169,adverse_reactions,high,rash,398029,0
+P0320,LENALIDOMIDE,Second primary malignancy,2017-02-22,C0175,warnings_and_cautions,high,hematologic SPM occurred in 7.5% of patients,7297,0
+P0321,LENALIDOMIDE,Squamous cell carcinoma of skin,2017-02-22,C0175,warnings_and_cautions,medium,"Non-melanoma skin cancer SPM, including squamous cell carcinoma",5765,0
+P0322,LENALIDOMIDE,Stevens-Johnson syndrome,2017-02-22,C0170,adverse_reactions,high,Stevens-Johnson Syndrome,18962,0
+P0323,LENALIDOMIDE,Thrombocytopenia,2017-02-22,C0169;C0173,adverse_reactions;warnings_and_cautions,high,thrombocytopenia,104707,0
+P0324,LENALIDOMIDE,Thyroid disorder,2017-02-22,C0168,adverse_reactions,medium,Thyroid Disorders,14225,0
+P0325,LENALIDOMIDE,Toxic epidermal necrolysis,2017-02-22,C0170,adverse_reactions,high,toxic epidermal necrolysis,13997,0
+P0326,LENALIDOMIDE,Tumour flare,2017-02-22,C0170,adverse_reactions,high,tumor flare reaction,641,3
+P0327,LENALIDOMIDE,Tumour lysis syndrome,2017-02-22,C0170,adverse_reactions,high,Tumor lysis syndrome,8429,2
+P0328,LENALIDOMIDE,Upper respiratory tract infection,2017-02-22,C0169,adverse_reactions,high,upper respiratory tract infection,44002,0
+P0329,LENALIDOMIDE,Acute myocardial infarction,2017-09-15,C0176,adverse_reactions,medium,acute MI,24783,0
+P0330,LENALIDOMIDE,Cardiac failure,2017-09-15,C0176,adverse_reactions,high,Cardiac failure,70412,1
+P0331,LENALIDOMIDE,Chronic obstructive pulmonary disease,2017-09-15,C0176,adverse_reactions,high,Chronic obstructive pulmonary disease,47615,0
+P0332,LENALIDOMIDE,Drug reaction with eosinophilia and systemic symptoms,2017-09-15,C0177;C0178,adverse_reactions;warnings_and_cautions,high,drug reaction with eosinophilia and systemic symptoms (DRESS),23697,0
+P0333,LENALIDOMIDE,Dysgeusia,2017-09-15,C0176,adverse_reactions,high,Dysgeusia,67078,0
+P0334,LENALIDOMIDE,Headache,2017-09-15,C0176,adverse_reactions,high,headache,565447,0
+P0335,LENALIDOMIDE,Insomnia,2017-09-15,C0176,adverse_reactions,high,Insomnia,238745,0
+P0336,LENALIDOMIDE,Lethargy,2017-09-15,C0176,adverse_reactions,high,lethargy,51069,0
+P0337,LENALIDOMIDE,Neuropathy peripheral,2017-09-15,C0176,adverse_reactions,high,neuropathy peripheral,90281,0
+P0338,LENALIDOMIDE,Oral herpes,2017-09-15,C0176,adverse_reactions,high,oral herpes,18547,0
+P0339,LENALIDOMIDE,Supraventricular tachycardia,2017-09-15,C0176,adverse_reactions,high,supraventricular tachycardia,8503,0
+P0340,LENALIDOMIDE,Vertigo,2017-09-15,C0176,adverse_reactions,high,Vertigo,51340,0
+P0341,LENALIDOMIDE,Cardiac arrest,2017-11-30,C0181,warnings_and_cautions,medium,cardiac arrest,70246,0
+P0342,LENALIDOMIDE,Cardio-respiratory arrest,2017-11-30,C0181,warnings_and_cautions,medium,cardio-respiratory arrest,35852,0
+P0343,LENALIDOMIDE,Completed suicide,2017-11-30,C0181,warnings_and_cautions,medium,suicide,75919,0
+P0344,LENALIDOMIDE,Death,2017-11-30,C0179;C0181,adverse_reactions;warnings_and_cautions,high,Increased Mortality,741769,1
+P0345,LENALIDOMIDE,Intestinal ischaemia,2017-11-30,C0181,warnings_and_cautions,medium,intestinal ischemia,5021,0
+P0346,LENALIDOMIDE,Large intestine perforation,2017-11-30,C0181,warnings_and_cautions,medium,large intestine perforation,6464,0
+P0347,LENALIDOMIDE,Myocarditis,2017-11-30,C0181,warnings_and_cautions,medium,myocarditis,10859,0
+P0348,LENALIDOMIDE,Sudden death,2017-11-30,C0181,warnings_and_cautions,medium,sudden death,9386,0
+P0349,LENALIDOMIDE,Transplant rejection,2017-11-30,C0180,adverse_reactions,high,solid organ transplant rejection,7772,1
+P0350,LENALIDOMIDE,Progressive multifocal leukoencephalopathy,2019-01-22,C0185,adverse_reactions,high,progressive multifocal leukoencephalopathy (PML),7894,0
+P0351,LEVOTHYROXINE SODIUM,Abdominal pain,2017-08-31,C0193,adverse_reactions,high,abdominal pain,210877,0
+P0352,LEVOTHYROXINE SODIUM,Adrenocortical insufficiency acute,2017-08-31,C0195,warnings_and_cautions,high,Acute Adrenal Crisis in Patients with Concomitant Adrenal Insufficiency,1817,0
+P0353,LEVOTHYROXINE SODIUM,Affect lability,2017-08-31,C0193,adverse_reactions,medium,emotional lability,6853,0
+P0354,LEVOTHYROXINE SODIUM,Angioedema,2017-08-31,C0193,adverse_reactions,high,angioedema,38044,0
+P0355,LEVOTHYROXINE SODIUM,Anxiety,2017-08-31,C0193,adverse_reactions,high,anxiety,253452,0
+P0356,LEVOTHYROXINE SODIUM,Arthralgia,2017-08-31,C0193,adverse_reactions,high,arthralgia,391491,0
+P0357,LEVOTHYROXINE SODIUM,Bone density decreased,2017-08-31,C0195,warnings_and_cautions,high,Decreased Bone Mineral Density,30121,0
+P0358,LEVOTHYROXINE SODIUM,Cardiac disorder,2017-08-31,C0195,warnings_and_cautions,medium,ardiac Adverse Reactions in the Elderly and in Patients with Underlying Cardiovascular Disease,75006,0
+P0359,LEVOTHYROXINE SODIUM,Diabetes mellitus inadequate control,2017-08-31,C0195,warnings_and_cautions,medium,Worsening of Diabetic Control,15926,0
+P0360,LEVOTHYROXINE SODIUM,Diarrhoea,2017-08-31,C0193,adverse_reactions,high,diarrhea,596654,0
+P0361,LEVOTHYROXINE SODIUM,Flushing,2017-08-31,C0193,adverse_reactions,high,flushing,89483,0
+P0362,LEVOTHYROXINE SODIUM,Headache,2017-08-31,C0193,adverse_reactions,high,headache,565447,0
+P0363,LEVOTHYROXINE SODIUM,Hypersensitivity,2017-08-31,C0193,adverse_reactions,medium,Hypersensitivity Reactions,165088,0
+P0364,LEVOTHYROXINE SODIUM,Hyperthyroidism,2017-08-31,C0195,warnings_and_cautions,low,Hyperthyroidism,11946,0
+P0365,LEVOTHYROXINE SODIUM,Insomnia,2017-08-31,C0193,adverse_reactions,high,insomnia,238745,0
+P0366,LEVOTHYROXINE SODIUM,Irritability,2017-08-31,C0193,adverse_reactions,high,irritability,50319,0
+P0367,LEVOTHYROXINE SODIUM,Liver function test increased,2017-08-31,C0193,adverse_reactions,high,elevations in liver function tests,20489,0
+P0368,LEVOTHYROXINE SODIUM,Muscle spasms,2017-08-31,C0193,adverse_reactions,high,muscle spasm,165553,0
+P0369,LEVOTHYROXINE SODIUM,Nausea,2017-08-31,C0193,adverse_reactions,high,nausea,713750,0
+P0370,LEVOTHYROXINE SODIUM,Nervousness,2017-08-31,C0193,adverse_reactions,high,nervousness,46699,0
+P0371,LEVOTHYROXINE SODIUM,Pruritus,2017-08-31,C0193,adverse_reactions,high,pruritus,349316,0
+P0372,LEVOTHYROXINE SODIUM,Psychomotor hyperactivity,2017-08-31,C0193,adverse_reactions,medium,hyperactivity,14731,0
+P0373,LEVOTHYROXINE SODIUM,Pyrexia,2017-08-31,C0193,adverse_reactions,high,fever,315321,0
+P0374,LEVOTHYROXINE SODIUM,Rash,2017-08-31,C0193,adverse_reactions,high,rash,398029,0
+P0375,LEVOTHYROXINE SODIUM,Serum sickness,2017-08-31,C0193,adverse_reactions,high,serum sickness,2484,0
+P0376,LEVOTHYROXINE SODIUM,Toxicity to various agents,2017-08-31,C0194,boxed_warning,medium,serious or even life threatening manifestations of toxicity,156329,0
+P0377,LEVOTHYROXINE SODIUM,Urticaria,2017-08-31,C0193,adverse_reactions,high,urticaria,147095,0
+P0378,LEVOTHYROXINE SODIUM,Vomiting,2017-08-31,C0193,adverse_reactions,high,vomiting,418361,0
+P0379,LEVOTHYROXINE SODIUM,Wheezing,2017-08-31,C0193,adverse_reactions,high,wheezing,55004,0
+P0380,LEVOTHYROXINE SODIUM,Bone development abnormal,2023-11-16,C0197,warnings_and_cautions,low,acceleration of bone age,250,0
+P0381,LEVOTHYROXINE SODIUM,Cognitive disorder,2023-11-16,C0197,warnings_and_cautions,low,undertreatment may adversely affect cognitive development,43424,0
+P0382,LEVOTHYROXINE SODIUM,Craniosynostosis,2023-11-16,C0197,warnings_and_cautions,high,craniosynostosis,786,0
+P0383,LEVOTHYROXINE SODIUM,Growth retardation,2023-11-16,C0197,warnings_and_cautions,medium,adversely affect cognitive development and linear growth,2515,0
+P0384,LISINOPRIL,Angioedema,2017-09-19,C0198,warnings_and_cautions,high,increased risk for angioedema,38044,0
+P0385,LISINOPRIL,Foetal exposure during pregnancy,2021-11-09,C0200,warnings_and_cautions,low,fetal harm when administered to a pregnant woman,72143,0
+P0386,LORAZEPAM,Death,2021-02-05,C0201,boxed_warning,medium,can lead to overdose or death,741769,0
+P0387,LORAZEPAM,Drug abuse,2021-02-05,C0201,boxed_warning,high,"risks of abuse, misuse, and",73722,0
+P0388,LORAZEPAM,Drug dependence,2021-02-05,C0201,boxed_warning,high,physical dependence,147974,0
+P0389,LORAZEPAM,Drug withdrawal syndrome,2021-02-05,C0201;C0202,boxed_warning;warnings_and_cautions,high,acute withdrawal reactions,76485,0
+P0390,LORAZEPAM,Intentional product misuse,2021-02-05,C0201,boxed_warning,medium,Abuse and misuse of benzodiazepines,78476,0
+P0391,LORAZEPAM,Overdose,2021-02-05,C0201,boxed_warning,high,overdose or death,189898,0
+P0392,LORAZEPAM,Crying,2023-01-13,C0204,warnings_and_cautions,medium,inconsolable crying,31702,0
+P0393,LORAZEPAM,Drug withdrawal syndrome neonatal,2023-01-13,C0204,warnings_and_cautions,high,Neonatal Sedation and Withdrawal Syndrome,12729,0
+P0394,LORAZEPAM,Feeding disorder neonatal,2023-01-13,C0204,warnings_and_cautions,medium,feeding difficulties,877,0
+P0395,LORAZEPAM,Hyperreflexia,2023-01-13,C0204,warnings_and_cautions,medium,hyperreflexia,3229,0
+P0396,LORAZEPAM,Hypotonia neonatal,2023-01-13,C0204,warnings_and_cautions,high,hypotonia,1381,0
+P0397,LORAZEPAM,Irritability,2023-01-13,C0204,warnings_and_cautions,medium,irritability,50319,0
+P0398,LORAZEPAM,Lethargy,2023-01-13,C0204,warnings_and_cautions,high,lethargy,51069,0
+P0399,LORAZEPAM,Neonatal respiratory depression,2023-01-13,C0204,warnings_and_cautions,high,respiratory depression,291,0
+P0400,LORAZEPAM,Restlessness,2023-01-13,C0204,warnings_and_cautions,medium,restlessness,32551,0
+P0401,LORAZEPAM,Sedation complication,2023-01-13,C0204,warnings_and_cautions,medium,"sedation (respiratory depression, lethargy, hypotonia)",2488,0
+P0402,LORAZEPAM,Tremor neonatal,2023-01-13,C0204,warnings_and_cautions,medium,tremors,393,0
+P0403,METHOTREXATE,Hepatotoxicity,2019-12-26,C0205,warnings_and_cautions,medium,Organ System Toxicity Hepatic,20661,0
+P0404,METHOTREXATE,Infertility,2019-12-26,C0205,warnings_and_cautions,low,Effects on Reproduction,1316,0
+P0405,METHOTREXATE,Teratogenicity,2019-12-26,C0205,warnings_and_cautions,low,Embryo-Fetal Toxicity,282,0
+P0406,METHOTREXATE SODIUM,Myelosuppression,2018-03-15,C0206,warnings_and_cautions,high,myelosuppression,34001,0
+P0407,METHOTREXATE SODIUM,Neurotoxicity,2018-03-15,C0206,warnings_and_cautions,high,neurotoxicity,16409,0
+P0408,METHOTREXATE SODIUM,Stomatitis,2018-03-15,C0206,warnings_and_cautions,high,stomatitis,57351,0
+P0409,METOPROLOL TARTRATE,Hypoglycaemia unawareness,2023-12-22,C0207,warnings_and_cautions,medium,mask some of the manifestations of hypoglycemia,326,0
+P0410,NAPROXEN SODIUM,Drug reaction with eosinophilia and systemic symptoms,2021-04-28,C0208,warnings_and_cautions,high,Drug Reaction with Eosinophilia and Systemic Symptoms (DRESS),23697,0
+P0411,NAPROXEN SODIUM,Ductus arteriosus premature closure,2021-04-28,C0209,warnings_and_cautions,high,premature closure of the fetal ductus arteriosus,342,0
+P0412,NAPROXEN SODIUM,Foetal renal impairment,2021-04-28,C0209,warnings_and_cautions,medium,fetal renal dysfunction,75,0
+P0413,NAPROXEN SODIUM,Immature respiratory system,2021-04-28,C0209,warnings_and_cautions,medium,delayed lung maturation,123,0
+P0414,NAPROXEN SODIUM,Joint contracture,2021-04-28,C0209,warnings_and_cautions,low,limb contractures,1004,0
+P0415,NAPROXEN SODIUM,Oligohydramnios,2021-04-28,C0209,warnings_and_cautions,high,oligohydramnios,3012,0
+P0416,NAPROXEN SODIUM,Renal impairment neonatal,2021-04-28,C0209,warnings_and_cautions,high,neonatal renal impairment,96,0
+P0417,NATALIZUMAB,Apraxia,2017-08-16,C0212,warnings_and_cautions,medium,apraxia,1353,0
+P0418,NATALIZUMAB,Ataxia,2017-08-16,C0212,warnings_and_cautions,medium,ataxia,10987,0
+P0419,NATALIZUMAB,Blindness,2017-08-16,C0213,warnings_and_cautions,high,blindness of one or both eyes,36519,0
+P0420,NATALIZUMAB,Cerebellar atrophy,2017-08-16,C0212,warnings_and_cautions,medium,cerebellar atrophy,824,0
+P0421,NATALIZUMAB,Cerebellar syndrome,2017-08-16,C0212,warnings_and_cautions,low,cerebellar dysfunction,2019,0
+P0422,NATALIZUMAB,Coordination abnormal,2017-08-16,C0212,warnings_and_cautions,medium,incoordination,12793,0
+P0423,NATALIZUMAB,Haemolytic anaemia,2017-08-16,C0211,adverse_reactions,high,hemolytic anemia,7932,0
+P0424,NATALIZUMAB,JC virus granule cell neuronopathy,2017-08-16,C0212,warnings_and_cautions,high,JC virus granule cell neuronopathy,51,0
+P0425,NATALIZUMAB,Necrotising herpetic retinopathy,2017-08-16,C0213,warnings_and_cautions,medium,Acute retinal necrosis (ARN) is a fulminant viral infection of the retina caused by the family of herpes viruses,72,0
+P0426,NATALIZUMAB,Visual impairment,2017-08-16,C0212,warnings_and_cautions,low,visual disorders,112857,0
+P0427,NATALIZUMAB,Aspergilloma,2018-04-18,C0215,warnings_and_cautions,high,aspergilloma,310,0
+P0428,NATALIZUMAB,Candida pneumonia,2018-04-18,C0215,warnings_and_cautions,high,Candida pneumonia,308,0
+P0429,NATALIZUMAB,Cryptococcal fungaemia,2018-04-18,C0215,warnings_and_cautions,high,cryptococcal fungemia,138,0
+P0430,NATALIZUMAB,Meningitis cryptococcal,2018-04-18,C0215,warnings_and_cautions,high,cryptococcal fungemia and meningitis,1674,0
+P0431,NATALIZUMAB,Mycobacterium avium complex infection,2018-04-18,C0215,warnings_and_cautions,medium,pulmonary mycobacterium avium intracellulare,2569,1
+P0432,NATALIZUMAB,Opportunistic infection,2018-04-18,C0215,warnings_and_cautions,high,opportunistic infections,1761,0
+P0433,NATALIZUMAB,Progressive multifocal leukoencephalopathy,2018-04-18,C0214,warnings_and_cautions,high,risk of developing PML,7894,1
+P0434,NATALIZUMAB,Bronchopulmonary aspergillosis,2020-06-17,C0218,warnings_and_cautions,high,bronchopulmonary aspergillosis,7496,0
+P0435,NATALIZUMAB,Burkholderia cepacia complex infection,2020-06-17,C0218,warnings_and_cautions,medium,burkholderia cepacia,231,0
+P0436,NATALIZUMAB,Immune thrombocytopenia,2020-06-17,C0216;C0218,adverse_reactions;warnings_and_cautions,high,immune thrombocytopenic purpura,4412,0
+P0437,NATALIZUMAB,Pneumocystis jirovecii pneumonia,2020-06-17,C0218,warnings_and_cautions,high,pneumocystis carinii pneumonia,9696,0
+P0438,NATALIZUMAB,Thrombocytopenia,2020-06-17,C0216;C0218,adverse_reactions;warnings_and_cautions,high,thrombocytopenia,104707,0
+P0439,NATALIZUMAB,Anaemia neonatal,2021-12-10,C0219,warnings_and_cautions,medium,anemia,429,0
+P0440,NATALIZUMAB,Foetal exposure during pregnancy,2021-12-10,C0219,warnings_and_cautions,low,in utero exposure to TYSABRI,72143,0
+P0441,NATALIZUMAB,Thrombocytopenia neonatal,2021-12-10,C0219,warnings_and_cautions,high,neonatal thrombocytopenia,382,0
+P0442,OMEPRAZOLE,Arthralgia,2017-10-30,C0221,warnings_and_cautions,high,joint pain,391491,0
+P0443,OMEPRAZOLE,Rash,2017-10-30,C0221,warnings_and_cautions,high,rash,398029,1
+P0444,OMEPRAZOLE,Blister,2022-09-30,C0223,warnings_and_cautions,high,blisters,51275,0
+P0445,OMEPRAZOLE,Erythema,2022-09-30,C0223,warnings_and_cautions,medium,skin reddening,186953,0
+P0446,OMEPRAZOLE,Hypersensitivity,2022-09-30,C0223,warnings_and_cautions,medium,allergic reaction,165088,0
+P0447,OMEPRAZOLE,Severe cutaneous adverse reaction,2022-09-30,C0223,warnings_and_cautions,medium,severe skin reactions,231,0
+P0448,OMEPRAZOLE MAGNESIUM,Arthralgia,2018-04-03,C0224,warnings_and_cautions,high,joint pain,391491,0
+P0449,OMEPRAZOLE MAGNESIUM,Rash,2018-04-03,C0224,warnings_and_cautions,high,rash,398029,1
+P0450,OMEPRAZOLE MAGNESIUM,Blister,2022-10-04,C0226,warnings_and_cautions,high,blisters,51275,0
+P0451,OMEPRAZOLE MAGNESIUM,Erythema,2022-10-04,C0226,warnings_and_cautions,medium,skin reddening,186953,0
+P0452,OMEPRAZOLE MAGNESIUM,Hypersensitivity,2022-10-04,C0226,warnings_and_cautions,medium,allergic reaction,165088,0
+P0453,OMEPRAZOLE MAGNESIUM,Severe cutaneous adverse reaction,2022-10-04,C0226,warnings_and_cautions,medium,severe skin reactions,231,0
+P0454,PAROXETINE HYDROCHLORIDE,Ejaculation delayed,2021-09-20,C0230,warnings_and_cautions,high,ejaculatory delay or failure,512,0
+P0455,PAROXETINE HYDROCHLORIDE,Ejaculation failure,2021-09-20,C0230,warnings_and_cautions,high,ejaculatory delay or failure,1742,0
+P0456,PAROXETINE HYDROCHLORIDE,Erectile dysfunction,2021-09-20,C0230,warnings_and_cautions,high,erectile dysfunction,22595,0
+P0457,PAROXETINE HYDROCHLORIDE,Female orgasmic disorder,2021-09-20,C0230,warnings_and_cautions,medium,delayed or absent orgasm,302,0
+P0458,PAROXETINE HYDROCHLORIDE,Libido decreased,2021-09-20,C0230,warnings_and_cautions,high,decreased libido,11192,0
+P0459,PAROXETINE HYDROCHLORIDE,Sexual dysfunction,2021-09-20,C0229;C0230,adverse_reactions;warnings_and_cautions,high,Sexual Dysfunction,10955,0
+P0460,PAROXETINE HYDROCHLORIDE,Anosmia,2023-08-18,C0231,adverse_reactions,high,anosmia,9813,0
+P0461,PAROXETINE HYDROCHLORIDE,Drug reaction with eosinophilia and systemic symptoms,2023-08-18,C0231,adverse_reactions,high,drug reaction with eosinophilia and systemic symptoms (DRESS),23697,0
+P0462,PAROXETINE HYDROCHLORIDE,Hyposmia,2023-08-18,C0231,adverse_reactions,high,hyposmia,1104,0
+P0463,PAROXETINE HYDROCHLORIDE,Postpartum haemorrhage,2023-08-18,C0233,warnings_and_cautions,high,postpartum hemorrhage,1150,0
+P0464,PEGINTERFERON ALFA-2A,Abdominal pain,2017-10-13,C0234,adverse_reactions,high,abdominal pain (17%),210877,0
+P0465,PEGINTERFERON ALFA-2A,Abscess limb,2017-10-13,C0236,adverse_reactions,high,limb abscess,3975,0
+P0466,PEGINTERFERON ALFA-2A,Alanine aminotransferase increased,2017-10-13,C0234,adverse_reactions,high,alanine aminotransferase increased (10%),56090,0
+P0467,PEGINTERFERON ALFA-2A,Alopecia,2017-10-13,C0234,adverse_reactions,high,alopecia (6%),176211,0
+P0468,PEGINTERFERON ALFA-2A,Aspartate aminotransferase increased,2017-10-13,C0234,adverse_reactions,high,aspartate aminotransferase increased (10%),48417,0
+P0469,PEGINTERFERON ALFA-2A,Asthenia,2017-10-13,C0234,adverse_reactions,high,asthenia (9.0%),343889,0
+P0470,PEGINTERFERON ALFA-2A,Cough,2017-10-13,C0234,adverse_reactions,high,cough (15%),260645,0
+P0471,PEGINTERFERON ALFA-2A,Decreased appetite,2017-10-13,C0234,adverse_reactions,high,decreased appetite (6%),214678,0
+P0472,PEGINTERFERON ALFA-2A,Dizziness,2017-10-13,C0234,adverse_reactions,high,dizziness (6%),446904,0
+P0473,PEGINTERFERON ALFA-2A,Epistaxis,2017-10-13,C0234,adverse_reactions,high,epistaxis (9.0%),69683,0
+P0474,PEGINTERFERON ALFA-2A,Fatigue,2017-10-13,C0234,adverse_reactions,high,fatigue (8%),723871,0
+P0475,PEGINTERFERON ALFA-2A,Growth retardation,2017-10-13,C0234;C0237,adverse_reactions;warnings_and_cautions,high,Growth inhibition in CHB pediatric subjects,2515,2
+P0476,PEGINTERFERON ALFA-2A,Headache,2017-10-13,C0234,adverse_reactions,high,headache (21%),565447,0
+P0477,PEGINTERFERON ALFA-2A,Influenza like illness,2017-10-13,C0234,adverse_reactions,high,influenza-like illness (14%),76209,0
+P0478,PEGINTERFERON ALFA-2A,Nasopharyngitis,2017-10-13,C0234,adverse_reactions,high,nasopharyngitis (6%),175331,0
+P0479,PEGINTERFERON ALFA-2A,Nausea,2017-10-13,C0234,adverse_reactions,high,nausea (9.0%),713750,0
+P0480,PEGINTERFERON ALFA-2A,Pyrexia,2017-10-13,C0234,adverse_reactions,high,pyrexia (51%),315321,0
+P0481,PEGINTERFERON ALFA-2A,Rash,2017-10-13,C0234,adverse_reactions,high,rash (10%),398029,0
+P0482,PEGINTERFERON ALFA-2A,Upper respiratory tract infection,2017-10-13,C0234,adverse_reactions,high,upper respiratory tract infection (8%),44002,0
+P0483,PEGINTERFERON ALFA-2A,Vomiting,2017-10-13,C0234,adverse_reactions,high,vomiting (15%),418361,0
+P0484,PEGINTERFERON ALFA-2A,Weight decreased,2017-10-13,C0237,warnings_and_cautions,low,more than 15 percentiles below their baseline weight curve,258117,1
+P0485,PREDNISONE,Cleft lip and palate,2019-12-27,C0240,warnings_and_cautions,medium,orofacial clefts,1014,0
+P0486,PREDNISONE,Cleft palate,2019-12-27,C0240,warnings_and_cautions,medium,cleft palate in offspring,1709,0
+P0487,PREGABALIN,Alanine aminotransferase increased,2018-05-03,C0242,adverse_reactions,high,Alanine aminotransferase increased,56090,0
+P0488,PREGABALIN,Angioedema,2018-05-03,C0241,adverse_reactions,high,Angioedema,38044,0
+P0489,PREGABALIN,Aspartate aminotransferase increased,2018-05-03,C0242,adverse_reactions,high,Aspartate aminotransferase increased,48417,0
+P0490,PREGABALIN,Blood creatine phosphokinase increased,2018-05-03,C0241,adverse_reactions,high,Creatine Kinase Elevations,25884,0
+P0491,PREGABALIN,Dizziness,2018-05-03,C0241,adverse_reactions,high,Dizziness,446904,1
+P0492,PREGABALIN,Epilepsy,2018-05-03,C0242,adverse_reactions,medium,worsening of epilepsy (1 patient),27049,0
+P0493,PREGABALIN,Eye disorder,2018-05-03,C0241,adverse_reactions,low,Ophthalmological Effects,30137,0
+P0494,PREGABALIN,Hallucination,2018-05-03,C0242,adverse_reactions,high,hallucination (1 patient),67722,0
+P0495,PREGABALIN,Hypersensitivity,2018-05-03,C0241,adverse_reactions,high,Hypersensitivity,165088,0
+P0496,PREGABALIN,Neoplasm,2018-05-03,C0241,adverse_reactions,low,Tumorigenic Potential,10521,0
+P0497,PREGABALIN,Oedema peripheral,2018-05-03,C0241,adverse_reactions,high,Peripheral Edema,111680,0
+P0498,PREGABALIN,Platelet count decreased,2018-05-03,C0241,adverse_reactions,high,Decreased Platelet Count,99997,0
+P0499,PREGABALIN,Somnolence,2018-05-03,C0241;C0242;C0247,adverse_reactions;warnings_and_cautions,high,Somnolence,181293,2
+P0500,PREGABALIN,Suicidal behaviour,2018-05-03,C0241,adverse_reactions,high,Suicidal Behavior and Ideation,3790,0
+P0501,PREGABALIN,Suicidal ideation,2018-05-03,C0241,adverse_reactions,high,Suicidal Behavior and Ideation,80877,0
+P0502,PREGABALIN,Weight increased,2018-05-03,C0241,adverse_reactions,high,Weight Gain,205388,0
+P0503,PREGABALIN,Withdrawal syndrome,2018-05-03,C0241,adverse_reactions,medium,Adverse Reactions with Abrupt or Rapid Discontinuation,35556,0
+P0504,PREGABALIN,Hypersomnia,2019-05-23,C0251,warnings_and_cautions,medium,hypersomnia,26588,0
+P0505,PREGABALIN,Lethargy,2019-05-23,C0251,warnings_and_cautions,medium,lethargy,51069,0
+P0506,PREGABALIN,Sluggishness,2019-05-23,C0251,warnings_and_cautions,medium,sluggishness,9363,0
+P0507,PREGABALIN,Pemphigoid,2020-04-03,C0252,adverse_reactions,high,Bullous pemphigoid,6972,0
+P0508,PREGABALIN,Respiratory depression,2020-04-03,C0252;C0253,adverse_reactions;warnings_and_cautions,high,life-threatening or fatal respiratory depression,10672,0
+P0509,RIBAVIRIN,Anaemia,2019-05-02,C0254,adverse_reactions,high,Anemia,178490,0
+P0510,RIBAVIRIN,Eye disorder,2019-05-02,C0254,adverse_reactions,medium,Ophthalmic Disorders,30137,0
+P0511,RIBAVIRIN,Growth retardation,2019-05-02,C0254,adverse_reactions,medium,Impact on Growth in Pediatric Patients,2515,0
+P0512,RIBAVIRIN,Lung disorder,2019-05-02,C0254,adverse_reactions,medium,Pulmonary Disorders,44728,0
+P0513,RIBAVIRIN,Pancreatitis,2019-05-02,C0254,adverse_reactions,high,Pancreatitis,47756,0
+P0514,RIBAVIRIN,Periodontal disease,2019-05-02,C0254,adverse_reactions,medium,Periodontal Disorders,1297,0
+P0515,RIBAVIRIN,Teratogenicity,2019-05-02,C0254,adverse_reactions,low,Embryo-Fetal Toxicity,282,0
+P0516,RIBAVIRIN,Tooth disorder,2019-05-02,C0254,adverse_reactions,medium,Dental and Periodontal Disorders,20963,0
+P0517,RISPERIDONE,Fall,2017-02-23,C0257;C0258,adverse_reactions;warnings_and_cautions,high,Falls,306404,0
+P0518,RISPERIDONE,Fracture,2017-02-23,C0258,warnings_and_cautions,high,fractures,16772,0
+P0519,RISPERIDONE,Injury,2017-02-23,C0258,warnings_and_cautions,medium,other fall-related injuries,59511,0
+P0520,RISPERIDONE,Motor dysfunction,2017-02-23,C0258,warnings_and_cautions,low,motor and sensory instability,9299,0
+P0521,RISPERIDONE,Orthostatic hypotension,2017-02-23,C0258,warnings_and_cautions,high,postural hypotension,15915,0
+P0522,RISPERIDONE,Sensory disturbance,2017-02-23,C0258,warnings_and_cautions,low,sensory instability,13541,0
+P0523,RISPERIDONE,Somnolence,2017-02-23,C0258,warnings_and_cautions,high,Somnolence,181293,0
+P0524,RISPERIDONE,Somnambulism,2019-01-25,C0259,adverse_reactions,high,somnambulism,6106,2
+P0525,RISPERIDONE,Sleep apnoea syndrome,2020-02-05,C0260,adverse_reactions,high,sleep apnea syndrome,17959,1
+P0526,RISPERIDONE,Stevens-Johnson syndrome,2020-02-05,C0260,adverse_reactions,high,Stevens-Johnson syndrome,18962,1
+P0527,RISPERIDONE,Toxic epidermal necrolysis,2020-02-05,C0260,adverse_reactions,high,toxic epidermal necrolysis,13997,1
+P0528,RISPERIDONE,Catatonia,2021-02-12,C0261,adverse_reactions,high,catatonia,4958,0
+P0529,RISPERIDONE,Delirium,2021-02-12,C0262,warnings_and_cautions,medium,including delirium,31183,0
+P0530,RISPERIDONE,Dyskinesia,2021-02-12,C0261,adverse_reactions,high,dyskinesia,36308,0
+P0531,RISPERIDONE,Dystonia,2021-02-12,C0261,adverse_reactions,high,dystonia,18269,0
+P0532,RISPERIDONE,Neuroleptic malignant syndrome,2021-02-12,C0262,warnings_and_cautions,high,Neuroleptic Malignant Syndrome (NMS),11296,0
+P0533,RISPERIDONE,Tardive dyskinesia,2021-02-12,C0262,warnings_and_cautions,high,Tardive dyskinesia,27558,0
+P0534,RIVAROXABAN,Haemorrhage,2017-10-27,C0266,adverse_reactions,high,"increased incidence of bleeding, including major and CRNM bleeding",94336,6
+P0535,RIVAROXABAN,Drug reaction with eosinophilia and systemic symptoms,2019-01-15,C0270,adverse_reactions,high,drug reaction with eosinophilia and systemic symptoms (DRESS),23697,0
+P0536,RIVAROXABAN,Thrombosis,2019-08-23,C0272,warnings_and_cautions,high,recurrent thrombotic events,71623,0
+P0537,RIVAROXABAN,Death,2020-03-10,C0276,warnings_and_cautions,high,higher rates of death,741769,0
+P0538,RIVAROXABAN,Gastrointestinal haemorrhage,2021-08-23,C0277,adverse_reactions,high,The most common site of bleeding was gastrointestinal,78869,0
+P0539,RIVAROXABAN,Heavy menstrual bleeding,2022-03-01,C0278,adverse_reactions,high,menorrhagia,8686,0
+P0540,RIVAROXABAN,Vomiting,2022-03-01,C0278,adverse_reactions,high,vomiting,418361,0
+P0541,RIVAROXABAN,Anticoagulant-related nephropathy,2023-02-08,C0281,adverse_reactions,high,Anticoagulant-related nephropathy,158,0
+P0542,RIVAROXABAN,Eosinophilic pneumonia,2023-02-08,C0281,adverse_reactions,high,Eosinophilic pneumonia,2714,0
+P0543,SERTRALINE HYDROCHLORIDE,Trismus,2017-06-15,C0282,adverse_reactions,high,trismus,4615,0
+P0544,SERTRALINE HYDROCHLORIDE,Electrocardiogram QT prolonged,2017-12-08,C0284,warnings_and_cautions,high,QTc prolongation,33291,0
+P0545,SERTRALINE HYDROCHLORIDE,Rhabdomyolysis,2017-12-08,C0283,adverse_reactions,high,rhabdomyolysis,38159,0
+P0546,SERTRALINE HYDROCHLORIDE,Torsade de pointes,2017-12-08,C0284,warnings_and_cautions,high,Torsade de Pointes (TdP),7007,0
+P0547,SERTRALINE HYDROCHLORIDE,Anorgasmia,2021-09-20,C0286,warnings_and_cautions,high,absent orgasm,2490,0
+P0548,SERTRALINE HYDROCHLORIDE,Ejaculation delayed,2021-09-20,C0286,warnings_and_cautions,high,ejaculatory delay or failure,512,0
+P0549,SERTRALINE HYDROCHLORIDE,Ejaculation failure,2021-09-20,C0286,warnings_and_cautions,high,ejaculatory delay or failure,1742,0
+P0550,SERTRALINE HYDROCHLORIDE,Erectile dysfunction,2021-09-20,C0286,warnings_and_cautions,high,erectile dysfunction,22595,0
+P0551,SERTRALINE HYDROCHLORIDE,Female orgasmic disorder,2021-09-20,C0286,warnings_and_cautions,low,delayed or absent orgasm,302,0
+P0552,SERTRALINE HYDROCHLORIDE,Libido decreased,2021-09-20,C0286,warnings_and_cautions,high,decreased libido,11192,0
+P0553,SERTRALINE HYDROCHLORIDE,Orgasm abnormal,2021-09-20,C0286,warnings_and_cautions,medium,delayed or absent orgasm,721,0
+P0554,SERTRALINE HYDROCHLORIDE,Sexual dysfunction,2021-09-20,C0285;C0286,adverse_reactions;warnings_and_cautions,high,Sexual Dysfunction,10955,0
+P0555,SERTRALINE HYDROCHLORIDE,Eosinophilic pneumonia,2023-01-25,C0287,adverse_reactions,high,eosinophilic pneumonia,2714,0
+P0556,SERTRALINE HYDROCHLORIDE,Anosmia,2023-08-18,C0288,adverse_reactions,high,anosmia,9813,0
+P0557,SERTRALINE HYDROCHLORIDE,Hyposmia,2023-08-18,C0288,adverse_reactions,high,hyposmia,1104,0
+P0558,SERTRALINE HYDROCHLORIDE,Postpartum haemorrhage,2023-08-18,C0290,warnings_and_cautions,high,postpartum hemorrhage,1150,0
+P0559,SILDENAFIL CITRATE,Optic ischaemic neuropathy,2017-08-16,C0291,warnings_and_cautions,high,the risk of NAION when,2756,0
+P0560,SIMVASTATIN,Myopathy,2019-03-01,C0293,warnings_and_cautions,high,Chinese patients may be at increased risk for myopathy,7937,0
+P0561,SIMVASTATIN,Rhabdomyolysis,2019-03-01,C0293,warnings_and_cautions,medium,Increased Risk of Myopathy/Rhabdomyolysis,38159,1
+P0562,SIMVASTATIN,Immune-mediated necrotising myopathy,2020-09-25,C0295,warnings_and_cautions,high,immune-mediated necrotizing myopathy (IMNM),407,0
+P0563,SIMVASTATIN,Lichen planus,2022-05-31,C0296,adverse_reactions,high,lichen planus,2126,0
+P0564,SIMVASTATIN,Myasthenia gravis,2023-08-09,C0299,adverse_reactions,high,new-onset or exacerbation of myasthenia gravis,7633,0
+P0565,SIMVASTATIN,Ocular myasthenia,2023-08-09,C0299,adverse_reactions,high,ocular myasthenia,305,0
+P0566,TERIPARATIDE,Calciphylaxis,2023-11-16,C0302,warnings_and_cautions,high,Serious reports of calciphylaxis,1524,0
+P0567,TERIPARATIDE,Cutaneous calcification,2023-11-16,C0302,warnings_and_cautions,medium,worsening of previously stable cutaneous calcification,170,0
+P0568,TERIPARATIDE,Hypercalcaemia,2023-11-16,C0302,warnings_and_cautions,high,may exacerbate hypercalcemia in patients with pre-existing hypercalcemia,11589,0
+P0569,TERIPARATIDE,Osteosarcoma,2023-11-16,C0301,warnings_and_cautions,high,Osteosarcoma has been reported in patients treated with teriparatide,363,0
+P0570,TERIPARATIDE,Toxicity to various agents,2023-11-16,C0305,warnings_and_cautions,medium,digitalis toxicity,156329,0
+P0571,VARENICLINE TARTRATE,Cardiovascular disorder,2018-06-01,C0308,warnings_and_cautions,low,new or worsening CV symptoms,15006,0
+P0572,VARENICLINE TARTRATE,Cerebrovascular accident,2018-06-01,C0308,warnings_and_cautions,high,nonfatal stroke,134671,0
+P0573,VARENICLINE TARTRATE,Myocardial infarction,2018-06-01,C0308,warnings_and_cautions,high,nonfatal myocardial infarction (MI),121553,0
+P0574,VENLAFAXINE HYDROCHLORIDE,Stress cardiomyopathy,2017-12-19,C0310,adverse_reactions,high,takotsubo cardiomyopathy,5291,0
+P0575,VENLAFAXINE HYDROCHLORIDE,Ejaculation delayed,2021-09-20,C0312,warnings_and_cautions,high,ejaculatory delay or failure,512,0
+P0576,VENLAFAXINE HYDROCHLORIDE,Ejaculation failure,2021-09-20,C0312,warnings_and_cautions,high,ejaculatory delay or failure,1742,0
+P0577,VENLAFAXINE HYDROCHLORIDE,Erectile dysfunction,2021-09-20,C0312,warnings_and_cautions,high,erectile dysfunction,22595,0
+P0578,VENLAFAXINE HYDROCHLORIDE,Female orgasmic disorder,2021-09-20,C0312,warnings_and_cautions,medium,delayed or absent orgasm,302,0
+P0579,VENLAFAXINE HYDROCHLORIDE,Libido decreased,2021-09-20,C0312,warnings_and_cautions,high,decreased libido,11192,0
+P0580,VENLAFAXINE HYDROCHLORIDE,Sexual dysfunction,2021-09-20,C0311;C0312,adverse_reactions;warnings_and_cautions,high,Sexual Dysfunction,10955,0
+P0581,VENLAFAXINE HYDROCHLORIDE,Accommodation disorder,2021-11-10,C0313,warnings_and_cautions,low,trouble focusing,595,0
+P0582,VENLAFAXINE HYDROCHLORIDE,Aggression,2021-11-10,C0313,warnings_and_cautions,high,aggression,44741,0
+P0583,VENLAFAXINE HYDROCHLORIDE,Blood pressure increased,2021-11-10,C0313,warnings_and_cautions,high,increased blood pressure,139632,0
+P0584,VENLAFAXINE HYDROCHLORIDE,Completed suicide,2021-11-10,C0313,warnings_and_cautions,high,Completed suicide,75919,0
+P0585,VENLAFAXINE HYDROCHLORIDE,Drug withdrawal syndrome,2021-11-10,C0313,warnings_and_cautions,medium,serious discontinuation symptoms,76485,0
+P0586,VENLAFAXINE HYDROCHLORIDE,Suicidal ideation,2021-11-10,C0313,warnings_and_cautions,high,suicidal thoughts,80877,1
+P0587,VENLAFAXINE HYDROCHLORIDE,Violence-related symptom,2021-11-10,C0313,warnings_and_cautions,medium,violent behavior,1350,0
+P0588,VENLAFAXINE HYDROCHLORIDE,Vision blurred,2021-11-10,C0313,warnings_and_cautions,high,blurred vision,123709,0
+P0589,VENLAFAXINE HYDROCHLORIDE,Suicidal behaviour,2022-08-15,C0315,boxed_warning,high,suicidal thoughts and behaviors,3790,0
+P0590,VENLAFAXINE HYDROCHLORIDE,Anosmia,2023-08-18,C0317,adverse_reactions,high,Anosmia,9813,0
+P0591,VENLAFAXINE HYDROCHLORIDE,Hyposmia,2023-08-18,C0317,adverse_reactions,high,hyposmia,1104,0
+P0592,VENLAFAXINE HYDROCHLORIDE,Postpartum haemorrhage,2023-08-18,C0318,warnings_and_cautions,high,postpartum hemorrhage,1150,0
+P0593,ZOLPIDEM TARTRATE,Depressed level of consciousness,2019-02-06,C0319,warnings_and_cautions,high,decreased level of consciousness,35477,0
+P0594,ZOLPIDEM TARTRATE,Fall,2019-02-06,C0319,warnings_and_cautions,high,falls,306404,0
+P0595,ZOLPIDEM TARTRATE,Somnolence,2019-02-06,C0319,warnings_and_cautions,high,drowsiness,181293,0
+P0596,ZOLPIDEM TARTRATE,Abnormal sleep-related event,2019-08-18,C0320;C0321;C0322,adverse_reactions;boxed_warning;warnings_and_cautions,medium,Complex Sleep Behaviors,1254,0
+P0597,ZOLPIDEM TARTRATE,Amnesia,2019-08-18,C0322,warnings_and_cautions,medium,Patients usually do not remember these events,59044,0
+P0598,ZOLPIDEM TARTRATE,Death,2019-08-18,C0321,boxed_warning,medium,death,741769,0
+P0599,ZOLPIDEM TARTRATE,Injury,2019-08-18,C0321;C0322,boxed_warning;warnings_and_cautions,medium,serious injuries,59511,0
+P0600,ZOLPIDEM TARTRATE,Sleep sex,2019-08-18,C0322,warnings_and_cautions,low,having sex,56,0
+P0601,ZOLPIDEM TARTRATE,Sleep-related eating disorder,2019-08-18,C0322,warnings_and_cautions,medium,preparing and eating food,892,0
+P0602,ZOLPIDEM TARTRATE,Somnambulism,2019-08-18,C0321;C0322,boxed_warning;warnings_and_cautions,high,sleep-walking,6106,0
+P0603,ZOLPIDEM TARTRATE,Delirium,2022-02-23,C0323;C0325,adverse_reactions;warnings_and_cautions,high,delirium,31183,0
