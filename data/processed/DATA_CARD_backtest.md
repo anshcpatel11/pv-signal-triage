@@ -47,7 +47,9 @@ labeling changes approved 2017–2023 (positives), plus frequently reported even
   none: clonazepam, diazepam, fluoxetine, zolpidem). Of 5,200 candidates: 586 administrative,
   163 already in a mapping, 1,380 matched on the label word for word, 153 judged labeled,
   2,799 not needed. LLM cost $5.06.
-- Owner's mapping review (40 rows): *pending*.
+- Owner's mapping review (40 rows; `results/mapping_review_summary.md`): mapping accuracy
+  82.5% strict and 95.0% lenient. **22 of 40 events judged not new to the label**; the other 18
+  are undecided. This motivated the DailyMed prior-label check before the backtest (Day 4).
 
 ## Analysis rules fixed before the backtest (Day 4)
 Written before any backtest statistic was computed:
