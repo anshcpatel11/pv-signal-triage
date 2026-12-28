@@ -6,7 +6,8 @@
 
 Pre-registered (written before any judge output on these 80 pairs was seen):
 - Gold = owner_label in data/processed/judge_eval_labels.csv (labeled / related_term / not_labeled),
-  judged on the same openFDA-selected label the pipeline uses (set id checked per row).
+  judged on the same label the owner read: loaded by the set id in the template link (the latest
+  openFDA version of that label), not re-selected, so a different cached search can't change it.
 - Primary metric: binary accuracy, "on label" (labeled or related_term) vs not_labeled. Also 3-class
   accuracy, and precision/recall for "on label".
 - Baselines, same label and same safety sections (boxed warning, warnings, precautions, adverse
@@ -96,8 +97,9 @@ def main(argv=None) -> int:
         if g["owner_label"].strip() not in ("labeled", "related_term", "not_labeled"):
             skipped["owner_unsure"] += 1
             continue
-        lab = labels.get_label(g["drug"])
-        if lab is None or lab.set_id not in g["dailymed_link"]:
+        set_id = g["dailymed_link"].split("setid=")[-1].strip()
+        lab = labels.get_label_by_set_id(g["drug"], set_id)  # the exact label the owner labeled
+        if lab is None or lab.set_id != set_id:
             skipped["label_mismatch"] += 1
             continue
         chunks = chunk_label(lab)

@@ -136,6 +136,11 @@ class LabelClient:
     def get_label(self, drug: str) -> Label | None:
         return select_label(drug, self.candidates(drug))
 
+    def get_label_by_set_id(self, drug: str, set_id: str) -> Label | None:
+        """The latest openFDA version of one specific label (used when a label was fixed in advance,
+        e.g. the one a human labeled, so a newer cached search can't swap in another product)."""
+        return select_label(drug, self._search(f'set_id:"{set_id}"', limit=5))
+
 
 def _trim(record: dict) -> dict:
     """Keep only the fields we use (label records are large)."""
