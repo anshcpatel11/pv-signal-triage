@@ -92,3 +92,14 @@ def test_no_judge_configured(label):
 def test_caveats_always_present(label):
     res = run(label, JudgeResult("not_labeled", [], "absent"))
     assert any("not causation" in c for c in res.caveats)
+
+
+def test_not_labeled_quotes_are_marked_as_not_counting():
+    from src.judge import JudgeResult, VerifiedQuote
+    from src.triage import render_summary
+    from src.faers import Counts2x2
+    jr = JudgeResult("not_labeled", [VerifiedQuote("Contraindicated in diabetic ketoacidosis.", "contraindications",
+                                                   "c1", "20240101")], "Only a contraindication.")
+    counts = Counts2x2(drug="X", event="Y", as_of=None, a=0, drug_total=0, event_total=0, n=0)
+    text = render_summary("No signal detected", counts, None, "evans", False, None, "not_labeled", jr)
+    assert "do not count as labeling" in text

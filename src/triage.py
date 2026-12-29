@@ -185,6 +185,9 @@ def render_summary(verdict, counts, stats, method, signal, label, label_status, 
     else:
         parts.append(f"Label: {_STATUS_TEXT['no_label']}.")
     if judge_res is not None and judge_res.quotes and not judge_res.unverified:
+        if not judge_res.is_labeled:
+            parts.append("  Passages the judge cited that do not count as labeling (e.g. a contraindication, "
+                         "or a pre-existing condition):")
         for q in judge_res.quotes:
             parts.append(f'  [{SECTION_TITLES.get(q.section, q.section)}] "{q.text}"')
     return "\n".join(parts)
