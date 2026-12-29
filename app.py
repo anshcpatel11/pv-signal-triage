@@ -99,7 +99,7 @@ with st.sidebar:
     if llm is None:
         st.info("No Anthropic key configured: the label check is off, so label status shows as not checked.")
     else:
-        st.caption(f"Label checks left this session: {max(checks_left, 0)}")
+        checks_caption = st.empty()  # filled at the end of the script, after this run's check is counted
 
 names = drug_names()
 c1, c2 = st.columns(2)
@@ -200,3 +200,6 @@ if "last" in st.session_state:
 st.divider()
 st.markdown("**Caveats**\n" + "\n".join(f"- {c}" for c in CAVEATS))
 st.caption("Evaluation, method and limitations: see the project README and results/RESULTS.md.")
+if llm is not None:
+    left_now = MAX_LABEL_CHECKS_PER_SESSION - st.session_state.get("label_checks", 0)
+    checks_caption.caption(f"Label checks left this session: {max(left_now, 0)}")
