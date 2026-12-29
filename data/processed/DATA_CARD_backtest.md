@@ -107,3 +107,11 @@ Prompted by the owner's review, where 22 of 40 sampled events were judged not ne
 
 Research/portfolio tool. FAERS reports reflect associations, not causation. Not medical advice
 and not a validated pharmacovigilance system.
+
+## Salt-form duplicates (checked on Day 6)
+METHOTREXATE / METHOTREXATE SODIUM and OMEPRAZOLE / OMEPRAZOLE MAGNESIUM are separate products in SrLC
+and FAERS. No label change is counted twice (no shared change ids). Omeprazole and Prilosec OTC each
+received their own changes adding the same three events (arthralgia, rash, blister; months apart), so 3 of
+the 92 primary pairs have a near-duplicate under the other salt form. The drug-clustered bootstrap treats
+them as separate drugs, which slightly understates the confidence intervals. Left as is; noted here.
+
