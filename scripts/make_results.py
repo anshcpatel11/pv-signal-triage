@@ -219,7 +219,7 @@ def main() -> int:
           "- Label check: uses one current label per drug, picked by a fixed rule; for naproxen it picks an "
           "over-the-counter label that lacks a prescription-label warning. The judge is generous with \"related term\".",
           "- Comparison: all drugs as background; no active-comparator analysis (see the metformin/canagliflozin example in `docs/DESIGN.md` "
-          "example for why that matters)."]
+          "for why that matters)."]
     (RES / "RESULTS.md").write_text("\n".join(L) + "\n")
     print("\n".join(L))
     return 0
