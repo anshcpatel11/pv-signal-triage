@@ -4,7 +4,7 @@
 
 1. Re-runs the backtest from cached FAERS data and checks results/backtest_metrics.json is unchanged.
 2. Regenerates results/RESULTS.md and checks it is byte-identical to the committed file.
-3. Checks every number in the README's Evaluation section appears in results/RESULTS.md.
+3. Checks every number in the README's results sections (Results at a glance, Evaluation) appears in results/RESULTS.md.
 Exits non-zero on any mismatch.
 """
 from __future__ import annotations
@@ -41,7 +41,7 @@ def main() -> int:
         print("ok: RESULTS.md regenerates identically from committed outputs")
 
     readme = (PROJECT_ROOT / "README.md").read_text()
-    section = readme.split("## Evaluation", 1)[1].split("\n## ", 1)[0]
+    section = "\n".join(readme.split(h, 1)[1].split("\n## ", 1)[0] for h in ("## Results at a glance", "## Evaluation"))
     results = before_results
     nums = sorted(set(re.findall(r"\d+(?:\.\d+)?%?(?:[–-]\d+(?:\.\d+)?%?)?", section)))
     allowed = {"4", "40", "60", "2017", "2023", "10"}  # sample size, years, "about 10 years" (124/117/123 months)
@@ -50,7 +50,7 @@ def main() -> int:
         ok = False
         print("MISMATCH: README numbers not found in RESULTS.md:", missing)
     else:
-        print(f"ok: all {len(nums)} numbers in the README's Evaluation section appear in RESULTS.md "
+        print(f"ok: all {len(nums)} numbers in the README's results sections appear in RESULTS.md "
               f"(or are sample sizes/years: {sorted(allowed & set(nums))})")
     return 0 if ok else 1
 

@@ -1,4 +1,4 @@
-# Pharmacovigilance Primer (for this project)
+# Pharmacovigilance primer
 
 ## Key concepts
 - **FAERS:** FDA Adverse Event Reporting System. Spontaneous reports from patients, clinicians, and manufacturers. It contains **associations, not causation**: under-reporting, duplicates, and missing fields are normal.
@@ -24,7 +24,7 @@ From openFDA counts (same `receivedate` cutoff on all four):
 
 **Background choice (document it):** decide whether N counts all reports, or only reports where at least one drug has openFDA name harmonization. The second is more internally consistent, since drug matching uses harmonized names. Pick one, justify it in the README, and use it everywhere.
 
-## Formulas (implement exactly)
+## Formulas (as implemented in `src/disproportionality.py`)
 
 **PRR (proportional reporting ratio)**
 - PRR = [a / (a+b)] / [c / (c+d)]
@@ -51,9 +51,9 @@ From openFDA counts (same `receivedate` cutoff on all four):
 - **IC signal criterion:** IC025 > 0
 - The +0.5 shrinkage is what makes IC robust for small counts. It's the main reason to compare it against PRR and ROR.
 
-**Zero cells:** PRR and ROR are undefined or infinite when a cell is 0. Return `None` (not a number) for the point estimate and CI when a = 0, and apply a Haldane correction (+0.5 to every cell) only if you document it and apply it consistently. IC needs no correction.
+**Zero cells:** PRR and ROR are undefined or infinite when a cell is 0. The code returns `None` for the estimate and CI when they are undefined (PRR needs a > 0 and c > 0; ROR needs all four cells > 0) and applies no Haldane correction. IC needs no correction.
 
-## Reference test values (use these in unit tests)
+## Reference test values (checked in `tests/test_disproportionality.py`)
 
 These were computed independently. Tests must match them to 4 decimal places.
 

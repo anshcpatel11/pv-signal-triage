@@ -1,5 +1,6 @@
 """Backtest engine: point-in-time counts from daily series, date grid, metrics."""
 from datetime import date
+from itertools import pairwise
 
 import pytest
 
@@ -26,7 +27,7 @@ def test_quarterly_grid_oldest_first_ends_at_change():
     g = quarterly_grid(date(2005, 1, 10))
     assert g[-1] == date(2005, 1, 10)
     assert g[0] >= date(2004, 1, 1)
-    assert all(add_months(a, 3) == b for a, b in zip(g, g[1:]))
+    assert all(add_months(a, 3) == b for a, b in pairwise(g))
 
 
 def test_months_between():

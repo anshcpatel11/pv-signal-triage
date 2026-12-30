@@ -26,12 +26,12 @@ from __future__ import annotations
 import json
 import logging
 import re
-from dataclasses import dataclass, field, asdict
-from datetime import datetime, timezone
+from dataclasses import asdict, dataclass, field
+from datetime import UTC, datetime
 from pathlib import Path
 
 from .config import CACHE_DIR
-from .labels import Chunk, SECTION_TITLES
+from .labels import SECTION_TITLES, Chunk
 from .llm import LLMClient
 
 log = logging.getLogger(__name__)
@@ -258,4 +258,4 @@ class LabelJudge:
             return
         self.rejection_log.parent.mkdir(parents=True, exist_ok=True)
         with self.rejection_log.open("a") as f:
-            f.write(json.dumps({"ts": datetime.now(timezone.utc).isoformat(), **rejection}) + "\n")
+            f.write(json.dumps({"ts": datetime.now(UTC).isoformat(), **rejection}) + "\n")

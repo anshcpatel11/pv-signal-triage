@@ -18,6 +18,16 @@ safety label changes, using only the reports that existed before each change.
 > **Disclaimer:** Research/portfolio tool. FAERS reports reflect associations, not causation. Not medical advice
 > and not a validated pharmacovigilance system.
 
+## Results at a glance
+
+- **Answer key from FDA's own records:** 325 safety label changes (2017–2023) mapped to 603 drug–event pairs.
+  Checking each against the label in force just before the change showed only **96 were genuinely new risks**.
+- **Label check:** hybrid retrieval + Claude judge reached **89% accuracy and 96% recall**, against 64% and 55%
+  for exact-term search, on 76 hand-labeled pairs. **0 quotes failed verification.**
+- **Backtest (no lookahead):** disproportionality flagged **26%–40%** of new risks before FDA acted, but also
+  49% (Evans) to 97% (ROR, IC) of never-labeled controls. Statistics alone can't triage signals for heavily
+  reported drugs, which is why the label check exists.
+
 ## Why it matters
 
 Drug safety teams screen thousands of drug–event pairs from spontaneous reports. Most statistical "signals" are
@@ -56,6 +66,19 @@ drug, event │  FAERS client       │  openFDA count queries (a, a+b, a+c, N),
 The summary is built from a template using only computed numbers and verified quotes; no LLM free text reaches
 the user. Code: `src/faers.py`, `src/disproportionality.py`, `src/labels.py`, `src/retrieval.py`,
 `src/judge.py`, `src/triage.py`, `app.py`.
+
+## Engineering highlights
+
+- **No lookahead, enforced in code:** point-in-time counts come from daily `receivedate` series and are tested
+  against direct openFDA queries; all four 2×2 counts share one cutoff.
+- **Hallucination-proof citations:** the judge's quotes are checked verbatim against the label; any miss rejects
+  the output. No LLM free text reaches the user.
+- **Pre-registered analysis rules:** test sets, thresholds and the drug-clustered bootstrap were fixed before
+  results were computed; every later change is recorded with its reason in [`docs/DESIGN.md`](docs/DESIGN.md).
+- **Reproducible:** every API and LLM response is cached; `scripts/check_consistency.py` re-runs the backtest,
+  regenerates the write-up and checks that every number in this README matches it.
+- **Tested:** statistics against independent reference values, adversarial cases for the citation verifier, an
+  app smoke test; CI runs the offline suite and a linter on every push.
 
 ## Run it locally
 
@@ -96,6 +119,8 @@ a verbatim quote from the text FDA added). A 40-row review by the author put map
 **Most label changes were not new risks.** Checking each pair against the label version in force just before
 the change (DailyMed archive) found 96 genuinely new risks, 412 already on the label and 95 undetermined. The
 primary analysis uses only the new ones; keeping the others would inflate sensitivity.
+
+![Backtest: sensitivity on new risks vs control flag rate](results/plots/backtest_sensitivity_vs_controls.png)
 
 **Backtest** (no lookahead: only FAERS reports received before the cutoff, same cutoff for all four counts;
 CIs from a bootstrap clustered by drug):

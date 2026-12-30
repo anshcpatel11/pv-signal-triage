@@ -28,7 +28,7 @@ from dataclasses import dataclass, field
 from .disproportionality import DisproportionalityResult, compute_all
 from .faers import Counts2x2, FAERSClient
 from .judge import JudgeResult, LabelJudge
-from .labels import Label, LabelClient, chunk_label, SECTION_TITLES
+from .labels import SECTION_TITLES, Label, LabelClient, chunk_label
 from .llm import LLMClient, LLMError, LLMUnavailable
 from .retrieval import HybridRetriever, RetrievalResult
 

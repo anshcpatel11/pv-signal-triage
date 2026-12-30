@@ -1,6 +1,6 @@
 # openFDA + SrLC Notes
 
-Field notes for the openFDA and SrLC sources. Items marked *(verify)* were checked against the live API; results are in the findings log below.
+Field notes for the openFDA and SrLC sources. Behavior was checked against the live APIs; the findings log below records what was found.
 
 ## Auth and limits
 - Base: `https://api.fda.gov` (HTTPS only)
@@ -11,8 +11,8 @@ Field notes for the openFDA and SrLC sources. Items marked *(verify)* were check
 
 ## Adverse events: `/drug/event.json`
 - Getting a count: search with `limit=1` and read `meta.results.total`. No match returns HTTP 404 with a `NOT_FOUND` error; treat that as count 0, not as a failure.
-- Drug field (harmonized): `patient.drug.openfda.generic_name.exact:"METFORMIN HYDROCHLORIDE"` (harmonized names are uppercase; verify)
-- Event field: `patient.reaction.reactionmeddrapt.exact:"..."` (verify case and whether `.exact` is case-sensitive)
+- Drug field (harmonized): `patient.drug.openfda.generic_name.exact:"METFORMIN HYDROCHLORIDE"` (harmonized names are uppercase)
+- Event field: `patient.reaction.reactionmeddrapt.exact:"..."` (case-insensitive; see the findings log)
 - Always use `.exact` on these fields. Without it, multi-word values match or count word by word.
 - Date window: `receivedate:[20040101+TO+20181231]` (YYYYMMDD, inclusive)
 - Combine with `+AND+`. URL-encode quotes and spaces consistently.
@@ -21,10 +21,10 @@ Field notes for the openFDA and SrLC sources. Items marked *(verify)* were check
 - A report lists multiple drugs and reactions, so a "drug AND event" match doesn't mean that drug caused that event. This is inherent to FAERS.
 
 ## Labels: `/drug/label.json`
-- Search by `openfda.generic_name.exact:"..."` (verify)
-- Sections we care about (field names may vary by label format; verify): `boxed_warning`, `warnings_and_cautions` (newer format), `warnings`, `precautions` (older format), `adverse_reactions`, `contraindications`
+- Search by `openfda.generic_name.exact:"..."` (case-sensitive)
+- Sections read (field names vary by label format): `boxed_warning`, `warnings_and_cautions` (newer format), `warnings`, `precautions` (older format), `adverse_reactions`, `contraindications`
 - Fields come as lists of text blocks. Keep `set_id`, `version`, and `effective_time` for provenance.
-- One generic name can have many labels (different manufacturers or products). Decide on a rule (e.g. most recent `effective_time`, or the reference product if identifiable), document it, and apply it consistently.
+- One generic name can have many labels (different manufacturers or products). The selection rule is documented under Labels in the findings log and implemented in `src/labels.py`.
 
 ## SrLC (ground truth for the backtest)
 - FDA's Drug Safety-related Labeling Changes database: safety label changes for NDA/BLA drugs from **January 2016** onward, searchable and downloadable from fda.gov.

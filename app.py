@@ -199,7 +199,8 @@ if "last" in st.session_state:
 
 st.divider()
 st.markdown("**Caveats**\n" + "\n".join(f"- {c}" for c in CAVEATS))
-st.caption("Evaluation, method and limitations: see the project README and results/RESULTS.md.")
+st.caption("Source code, evaluation and limitations: [GitHub repository](https://github.com/anshcpatel11/pv-signal-triage) · "
+           "[results](https://github.com/anshcpatel11/pv-signal-triage/blob/main/results/RESULTS.md) · [design](https://github.com/anshcpatel11/pv-signal-triage/blob/main/docs/DESIGN.md)")
 if llm is not None:
     left_now = MAX_LABEL_CHECKS_PER_SESSION - st.session_state.get("label_checks", 0)
     checks_caption.caption(f"Label checks left this session: {max(left_now, 0)}")

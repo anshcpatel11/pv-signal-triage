@@ -23,7 +23,7 @@ those count as new in full. Each entry records which rule produced its added tex
 from __future__ import annotations
 
 import re
-from dataclasses import dataclass, field, asdict
+from dataclasses import asdict, dataclass, field
 from datetime import date, datetime
 
 from bs4 import BeautifulSoup, NavigableString, Tag

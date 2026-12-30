@@ -31,7 +31,6 @@ import csv
 import json
 import time
 from collections import Counter
-from pathlib import Path
 
 from src.config import PROJECT_ROOT
 from src.controls import LEXICAL_SECTIONS, lexically_labeled, normalize_spelling

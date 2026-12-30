@@ -12,7 +12,7 @@ import argparse
 import logging
 import sys
 import time
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 
 from src.config import PROJECT_ROOT
@@ -82,7 +82,7 @@ def main(argv=None) -> int:
         sections.append(fmt_result(i, expected, res))
 
     header = ["# Triage demo", "",
-              f"Generated {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC by `python -m scripts.demo"
+              f"Generated {datetime.now(UTC):%Y-%m-%d %H:%M} UTC by `python -m scripts.demo"
               f"{' --no-llm' if args.no_llm else ''}` in {time.time() - t0:.0f}s.  ",
               f"LLM: {llm.model if llm else 'none'}; signal criterion: Evans (PRR>=2, chi2>=4, a>=3); "
               f"statistics use all FAERS reports to date; labels are current openFDA labels.", ""]

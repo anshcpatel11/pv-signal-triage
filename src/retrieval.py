@@ -155,7 +155,7 @@ class LabelIndex:
         order = sorted(range(len(ids)), key=lambda i: (-float(sims[i]), i))
         return [ids[i] for i in order[:n]]
 
-    def _label_matrix(self, label: Label) -> tuple[list[str], "np.ndarray"]:
+    def _label_matrix(self, label: Label) -> tuple[list[str], np.ndarray]:
         if label.key not in self._mats:
             got = self._col.get(where={"label_key": label.key}, include=["embeddings"])
             ids = list(got["ids"])

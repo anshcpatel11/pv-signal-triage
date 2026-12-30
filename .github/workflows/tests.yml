@@ -14,6 +14,7 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: python -m pip install -r requirements.txt
+      - run: python -m pip install ruff==0.17.8 && ruff check .
       # Offline suite: statistics, citation verifier, parsers, triage logic, backtest engine.
       # Live openFDA and Claude tests are excluded (they need network access and keys).
       - run: python -m pytest -m "not integration and not llm"

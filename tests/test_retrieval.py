@@ -3,7 +3,7 @@ import hashlib
 import numpy as np
 import pytest
 
-from src.labels import select_label, chunk_label
+from src.labels import chunk_label, select_label
 from src.retrieval import HybridRetriever, LabelIndex, expand_query, rrf, tokenize
 
 

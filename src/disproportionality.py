@@ -11,7 +11,7 @@ IC needs no correction (the +0.5 shrinkage handles zero counts).
 from __future__ import annotations
 
 import math
-from dataclasses import dataclass, asdict
+from dataclasses import asdict, dataclass
 
 from scipy.stats import gamma
 

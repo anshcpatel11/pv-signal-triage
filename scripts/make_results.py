@@ -59,7 +59,7 @@ def plot_backtest(m):
     p = m["primary_new"]
     fig, ax = plt.subplots(figsize=(7.2, 3.2), dpi=150)
     ys = [2, 1, 0]
-    for y, (key, name) in zip(ys, METHODS):
+    for y, (key, _name) in zip(ys, METHODS, strict=True):
         for dy, metric, color, lab in ((0.14, "sens", BLUE, "Newly labeled risks flagged before the change"),
                                        (-0.14, "ctrl", ORANGE, "Control events flagged (never labeled)")):
             k = f"{metric}_{key}_change"
@@ -86,7 +86,7 @@ def plot_judge(j):
     rows = [("exact_pt", "Exact MedDRA term search"), ("judge", "Hybrid retrieval + Claude judge"),
             ("search_terms", "Plain-English term search*")]
     fig, ax = plt.subplots(figsize=(7.2, 2.8), dpi=150)
-    for y, (key, name) in zip([2, 1, 0], rows):
+    for y, (key, _name) in zip([2, 1, 0], rows, strict=True):
         b = j[key]
         for dy, metric, color, lab in ((0.14, "accuracy", BLUE, "Accuracy"), (-0.14, "recall", ORANGE,
                                        "Recall: on-label events found")):
