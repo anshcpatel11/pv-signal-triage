@@ -1,6 +1,6 @@
 """Map SrLC label changes to MedDRA PTs and build the backtest's positive pairs.
 
-Runs on the owner's machine (needs the Anthropic key in .env). Every LLM and FAERS response is
+Runs locally (needs the Anthropic key in .env). Every LLM and FAERS response is
 cached, so reruns are free and give the same output.
 
 Steps:
@@ -10,8 +10,8 @@ Steps:
      (a PT with zero FAERS reports is rejected); failures get one retry with feedback.
   2. Positive pairs = (drug, PT) mappings with status ok, deduplicated to the EARLIEST change
      date: that is the date the label first described the event in our window.
-  3. A seeded random sample of 40 accepted mappings goes to mapping_review.csv for the owner to
-     check by hand before Day 4. The seed is fixed so the sample can't be re-drawn.
+  3. A seeded random sample of 40 accepted mappings goes to mapping_review.csv for the author to
+     check by hand before the backtest. The seed is fixed so the sample can't be re-drawn.
 
 Outputs (data/processed/): srlc_pt_mappings.csv (every mapping with its status),
 srlc_no_event_changes.csv (changes the LLM said add no new event, with its reason),

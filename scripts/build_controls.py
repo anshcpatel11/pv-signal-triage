@@ -1,6 +1,6 @@
 """Build the backtest's control (negative) pairs.
 
-Runs on the owner's machine (the label judge needs the Anthropic key). All responses are cached.
+Runs locally (the label judge needs the Anthropic key). All responses are cached.
 
 For each drug in the backtest (drugs with at least one positive pair in backtest_pairs.csv):
   1. Candidates = the drug's most frequently reported FAERS reactions (top 100 PTs), counting
@@ -9,7 +9,7 @@ For each drug in the backtest (drugs with at least one positive pair in backtest
      mapping step produced for this drug, whatever its status (srlc_pt_mappings.csv).
   3. Drop PTs whose words appear in a safety section of the drug's CURRENT label (lexical match
      with British/American spelling normalized; contraindications excluded).
-  4. Go down the remaining list in frequency order and run the Day 2 retrieval + label judge.
+  4. Go down the remaining list in frequency order and run the retrieval + label judge.
      A PT becomes a control only if the judge says "not_labeled" with verified citations.
      Stop at K=3 controls per drug, or after 6 judged candidates (caps LLM cost).
 

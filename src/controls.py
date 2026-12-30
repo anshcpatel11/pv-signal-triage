@@ -1,7 +1,7 @@
 """Control (negative) pairs for the backtest: frequently reported drug-event pairs whose event is
 not on the drug's current label, and so was not added to it during the backtest window.
 
-Candidate filtering here is deterministic; the final "not labeled" decision uses the Day 2 label
+Candidate filtering here is deterministic; the final "not labeled" decision uses the label
 judge (src/judge.py), whose citations are verified.
 """
 from __future__ import annotations

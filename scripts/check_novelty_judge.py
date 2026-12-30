@@ -1,9 +1,9 @@
-"""Second novelty pass: run the Day 2 label judge on the PRIOR label version.
+"""Second novelty pass: run the label judge on the PRIOR label version.
 
-Runs on the owner's machine (needs the Anthropic key). All responses are cached.
+Runs locally (needs the Anthropic key). All responses are cached.
 
 Why: the lexical check in scripts/check_novelty.py only finds exact wording. Validated against
-the owner's 40-row review, it missed 8 of 20 events the owner judged not new, all rewordings
+the author's 40-row review, it missed 8 of 20 events the author judged not new, all rewordings
 (e.g. "acute interstitial nephritis" vs "tubulointerstitial nephritis").
 
 Rules (fixed before any backtest statistic was computed):
@@ -12,7 +12,7 @@ Rules (fixed before any backtest statistic was computed):
      event says little (generics lag the innovator, and may be a different product), so
      lexical "new" from a generic source becomes "unknown".
   3. Lexical "new" from the innovator's prior label goes to the label judge, using that prior
-     version's safety sections (retrieval + citation-verified judge, as in Day 2):
+     version's safety sections (retrieval + citation-verified judge, as in triage):
        labeled or related_term_labeled  -> "not_new"
        not_labeled                      -> "new"
        unverified / error               -> "unknown"

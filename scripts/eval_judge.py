@@ -1,4 +1,4 @@
-"""Evaluate Day 2's retrieval + label judge against the owner's hand labels (80 pairs).
+"""Evaluate the retrieval + label judge against the author's hand labels (80 pairs).
 
     python -m scripts.eval_judge --limit 5   # trial
     python -m scripts.eval_judge             # full run (needs ANTHROPIC_API_KEY in .env)
@@ -6,21 +6,21 @@
 
 Pre-registered (written before any judge output on these 80 pairs was seen):
 - Gold = owner_label in data/processed/judge_eval_labels.csv (labeled / related_term / not_labeled),
-  judged on the same label the owner read: loaded by the set id in the template link (the latest
+  judged on the same label the author read: loaded by the set id in the template link (the latest
   openFDA version of that label), not re-selected, so a different cached search can't change it.
 - Primary metric: binary accuracy, "on label" (labeled or related_term) vs not_labeled. Also 3-class
   accuracy, and precision/recall for "on label".
 - Baselines, same label and same safety sections (boxed warning, warnings, precautions, adverse
-  reactions; contraindications excluded, as in Day 3):
+  reactions; contraindications excluded, as in the controls):
     exact_pt: the MedDRA PT appears as a phrase (spelling-normalized).
-    search_terms: any of the row's plain-English search terms appears. CAVEAT: the owner labeled by
+    search_terms: any of the row's plain-English search terms appears. CAVEAT: the author labeled by
       searching these same terms, so this baseline shares the gold's method and is an optimistic
       ceiling for keyword search, not an independent competitor.
 - Retrieval: recall@k for k in 1,3,5,8 = share of gold-labeled rows where a top-k chunk comes from
-  the owner's section (owner sections mapped to label sections: Warnings and Precautions ->
+  the author's section (author sections mapped to label sections: Warnings and Precautions ->
   warnings_and_cautions or warnings or precautions).
 - Citation stats: judge attempts, rejected outputs, rows left unverified.
-- Rows marked "?" by the owner are excluded and counted.
+- Rows marked "?" by the author are excluded and counted.
 
 Writes results/judge_eval_rows.csv and results/judge_eval_metrics.json; prints a summary.
 """
@@ -98,7 +98,7 @@ def main(argv=None) -> int:
             skipped["owner_unsure"] += 1
             continue
         set_id = g["dailymed_link"].split("setid=")[-1].strip()
-        lab = labels.get_label_by_set_id(g["drug"], set_id)  # the exact label the owner labeled
+        lab = labels.get_label_by_set_id(g["drug"], set_id)  # the exact label the author labeled
         if lab is None or lab.set_id != set_id:
             skipped["label_mismatch"] += 1
             continue

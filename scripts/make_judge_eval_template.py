@@ -7,7 +7,7 @@
     ALL candidates regardless of which filter or judge step they reached, so the sample is not
     shaped by the judge being evaluated. Excludes PTs mapped for that drug.
 
-The owner labels each pair against the drug's CURRENT label (the same label the judge reads,
+The author labels each pair against the drug's CURRENT label (the same label the judge reads,
 linked on DailyMed by its set id): labeled / related_term / not_labeled, and the section where
 the evidence is. Output: data/processed/judge_eval_template.csv (to label) and
 judge_eval_key.csv (each row's source, kept separate).

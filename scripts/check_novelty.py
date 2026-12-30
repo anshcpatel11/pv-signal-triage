@@ -16,7 +16,7 @@ Rules, fixed before this script was first run on the pairs:
        - the mapping snippet appears as a phrase (numbers dropped; at least 6 characters).
      Otherwise "new".
   3. A lexical check misses rewordings (e.g. a synonym), so "new" can be wrong in that
-     direction; it is validated against the owner's 40-row review.
+     direction; it is validated against the author's 40-row review.
 
 Output: data/processed/pair_novelty.csv (one row per backtest pair).
 Usage: python -m scripts.check_novelty

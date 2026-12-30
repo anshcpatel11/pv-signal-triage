@@ -1,6 +1,6 @@
-# Day 2 triage demo
+# Triage demo
 
-Generated 2026-12-27 21:46 UTC by `python -m scripts.day2_demo` in 39s.  
+Generated 2026-12-27 21:46 UTC by `python -m scripts.demo` in 39s.  
 LLM: claude-opus-5-6; signal criterion: Evans (PRR>=2, chi2>=4, a>=3); statistics use all FAERS reports to date; labels are current openFDA labels.
 
 LLM calls this run: 9 (cache hits 3); tokens in/out 19,415/2,627; by purpose {'query_expansion': 4, 'label_judge': 5}.
