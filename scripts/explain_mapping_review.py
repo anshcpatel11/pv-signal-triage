@@ -4,8 +4,8 @@ Two separate questions per row (after an outside review pointed out they were mi
   mapping_correct  Y / P / N   Does the PT match what the added text describes?
   new_to_label     Y / N / ?   Was the event absent from the label before this change?
 The suggestions come from the same model family that made the mappings, so they are not an
-independent review; the owner makes the final call. "?" for novelty is resolved by the DailyMed
-prior-label check (Day 4) where possible.
+independent review; the author makes the final call. "?" for novelty is resolved by the DailyMed
+prior-label check where possible.
 
 Usage: python scripts/explain_mapping_review.py data/processed/mapping_review.csv data/processed/mapping_review_explained.csv
 """

@@ -1,4 +1,4 @@
-"""Triage: combine FAERS disproportionality (Day 1) with the label judge into one verdict.
+"""Triage: combine FAERS disproportionality with the label judge into one verdict.
 
 Verdicts
 --------
@@ -9,14 +9,14 @@ Verdicts
 * No signal detected: not labeled, and the criterion does not fire.
 * Signal, label status unknown: the criterion fires but the label could not be checked (no
   label found, judge skipped or errored). Never reported as "new" without a label check.
-(The plan lists three verdicts; the last two cover cases that otherwise have nowhere to go.)
-A judge whose citations failed verification twice counts as not labeled (per the Day 2 spec),
+(The last two cover cases that would otherwise have nowhere to go.)
+A judge whose citations failed verification twice counts as not labeled,
 with an explicit "manual review" note.
 
 Signal criterion: Evans (PRR >= 2, chi2 >= 4, a >= 3) by default. It includes an effect-size
 floor, which matters for heavily reported drugs, where ROR and IC flag even small,
 practically unimportant elevations (e.g. metformin + headache, PRR 1.32). This default was
-chosen before any backtest results existed; Day 4 compares all three criteria.
+chosen before any backtest results existed; the backtest compares all three criteria.
 
 The summary is built from a template using only computed numbers and verified quotes. No
 LLM writes free text that reaches the user.

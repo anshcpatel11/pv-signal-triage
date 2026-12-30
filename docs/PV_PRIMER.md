@@ -4,7 +4,7 @@
 - **FAERS:** FDA Adverse Event Reporting System. Spontaneous reports from patients, clinicians, and manufacturers. It contains **associations, not causation**: under-reporting, duplicates, and missing fields are normal.
 - **Disproportionality analysis:** asks whether an event is reported *more often with this drug* than with all other drugs. It's the standard first-pass signal detection method used by FDA, EMA, and industry safety teams.
 - **MedDRA Preferred Term (PT):** the standardized adverse event vocabulary FAERS uses (e.g. "Lactic acidosis", "Drug-induced liver injury"). Labels are written in prose, so the same concept can appear with different wording on a label.
-- **Stimulated (notoriety) reporting:** reports surge after a safety issue is publicized. For a backtest, reports received after (or shortly before) a label change can leak the answer. That's why the plan tests a cutoff 6 months before the change as well as the change date itself.
+- **Stimulated (notoriety) reporting:** reports surge after a safety issue is publicized. For a backtest, reports received after (or shortly before) a label change can leak the answer. That's why the backtest tests a cutoff 6 months before the change as well as the change date itself.
 - **Confounding by indication:** an event may be linked to the disease the drug treats, not the drug itself.
 - **Masking:** a heavily reported drug–event pair inflates the background rate and hides other signals.
 

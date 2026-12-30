@@ -58,7 +58,7 @@ def main() -> int:
         f"{pct(max(pt[f'sens_{m}_change'] for m in NAMES))} of them before labeling but also "
         f"{pct(min(pt[f'ctrl_{m}_change'] for m in NAMES))}–{pct(max(pt[f'ctrl_{m}_change'] for m in NAMES))} of "
         "never-labeled controls, quantifying why statistics alone can't triage signals.", "",
-        "Avoid the plan's original template (\"flagged X% … a median of Y months before the label change\") on its own: "
+        "Avoid quoting sensitivity and lead time (\"flagged X% … a median of Y months before the label change\") on their own: "
         "without the control flag rate it overstates what the backtest shows.",
     ]
     (RES / "RESUME_NUMBERS.md").write_text("\n".join(lines) + "\n")

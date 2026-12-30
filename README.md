@@ -1,5 +1,8 @@
 # PV Signal Triage
 
+[![tests](https://github.com/anshcpatel11/pv-signal-triage/actions/workflows/tests.yml/badge.svg)](https://github.com/anshcpatel11/pv-signal-triage/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 **Live demo:** [pv-signal-triage.streamlit.app](https://pv-signal-triage.streamlit.app/) (the label check is capped per
 visitor session; the app sleeps after a few days without visitors and wakes on the first click).
 
@@ -61,7 +64,7 @@ Python 3.12.
 ```bash
 python -m pip install -r requirements.txt
 cp .env.example .env    # then add your keys to .env (never commit it)
-streamlit run app.py
+python -m streamlit run app.py
 ```
 
 - `OPENFDA_API_KEY` is optional (without it openFDA allows 1,000 requests a day).
@@ -137,10 +140,47 @@ e.g. COVID-19 → "infection").
   it picks an over-the-counter label).
 - **Not medical advice and not a validated pharmacovigilance system.** This is a portfolio research tool.
 
-## Built with
+## Reproducing the results
 
-Python, requests, pandas, NumPy, SciPy, Chroma, rank-bm25, the Anthropic API (Claude), Streamlit, pytest.
+Each step reads the previous step's committed output, so any step can be rerun on its own. LLM steps need
+`ANTHROPIC_API_KEY`; every response is cached, so reruns are free.
+
+| Step | Command | LLM cost (first run) |
+|---|---|---|
+| Choose the drug sample | `python -m scripts.select_srlc_drugs` | none |
+| Parse saved SrLC pages | `python -m scripts.parse_srlc_pages` | none |
+| Map added text to MedDRA terms | `python -m scripts.map_changes_to_pt` | about $3 |
+| Build controls | `python -m scripts.build_controls` | about $5 |
+| Novelty check on prior labels | `python -m scripts.check_novelty`, then `python -m scripts.check_novelty_judge` | about $5 |
+| Backtest | `python -m scripts.run_backtest` | none |
+| Label-check evaluation | `python -m scripts.eval_judge` | about $1.50 |
+| Write-up, plots, consistency check | `python -m scripts.make_results`, `python -m scripts.check_consistency` | none |
+
+The SrLC pages themselves can't be downloaded automatically (the site blocks bots); the drug list and links are
+in [`data/processed/srlc_drug_sample_checklist.md`](data/processed/srlc_drug_sample_checklist.md). Every dataset
+has a data card: [`data/processed/DATA_CARD_backtest.md`](data/processed/DATA_CARD_backtest.md).
+
+## Repository layout
+
+```
+src/        FAERS client, statistics, labels, retrieval, judge, triage, backtest engine
+scripts/    answer-key pipeline, evaluations, results write-up
+tests/      unit tests (reference values, citation verifier, no-lookahead) + live API tests
+data/       processed datasets with data cards (raw downloads and caches are gitignored)
+results/    metrics, per-pair results, plots, RESULTS.md
+docs/       DESIGN.md (architecture, evaluation design, decisions), PV_PRIMER.md, OPENFDA_NOTES.md
+app.py      Streamlit app
+```
+
+## How it was built
+
+Python, requests, pandas, NumPy, SciPy, Chroma, rank-bm25, the Anthropic API (Claude), Streamlit, pytest,
+GitHub Actions.
+
 Built with Claude Code as a pair programmer, which wrote most of the code. The author set the project's rules,
-made or approved every design and evaluation decision, did the manual reviews and checked the results.
+made or approved every design and evaluation decision, did the manual reviews and checked the results. The
+engineering standards the work followed (no lookahead, no unverified numbers, pre-registered analysis rules)
+are in [`CLAUDE.md`](CLAUDE.md); the design and the decisions made along the way are in
+[`docs/DESIGN.md`](docs/DESIGN.md).
 
-Design: [`PROJECT_PLAN.md`](PROJECT_PLAN.md). Formulas and reference values: [`docs/PV_PRIMER.md`](docs/PV_PRIMER.md).
+MIT License.

@@ -1,6 +1,6 @@
 # openFDA + SrLC Notes
 
-Verify anything marked **(verify)** empirically on Day 1 and record what you find at the bottom of this file.
+Field notes for the openFDA and SrLC sources. Items marked *(verify)* were checked against the live API; results are in the findings log below.
 
 ## Auth and limits
 - Base: `https://api.fda.gov` (HTTPS only)
@@ -28,11 +28,11 @@ Verify anything marked **(verify)** empirically on Day 1 and record what you fin
 
 ## SrLC (ground truth for the backtest)
 - FDA's Drug Safety-related Labeling Changes database: safety label changes for NDA/BLA drugs from **January 2016** onward, searchable and downloadable from fda.gov.
-- The owner downloads the export to `data/raw/`. Inspect its format and columns first and report them before building on it.
-- It records which label section changed and the approval date. The added safety text must be mapped to MedDRA PTs (Day 3).
+- The xlsx export has one row per product and no change text; the dated, section-level changes are on each drug's detail page (saved by hand, since the site blocks automated access).
+- It records which label section changed and the approval date. The added safety text must be mapped to MedDRA PTs (`scripts/map_changes_to_pt.py`).
 
-## Findings log (fill in as you verify)
-Verified empirically on Day 1 (data `last_updated` 2026-10-28):
+## Findings log
+FAERS (data `last_updated` 2026-10-28):
 
 - **Drug name case:** `patient.drug.openfda.generic_name.exact` is **case-sensitive** and harmonized names are UPPERCASE. `"METFORMIN HYDROCHLORIDE"` → 60,614 reports; `"metformin hydrochloride"` → 404 NOT_FOUND. The client upper-cases drug names.
 - **Event case:** `patient.reaction.reactionmeddrapt.exact` is **case-insensitive**: `"Lactic acidosis"`, `"LACTIC ACIDOSIS"`, and `"lactic acidosis"` all → 32,424.
@@ -46,11 +46,11 @@ Verified empirically on Day 1 (data `last_updated` 2026-10-28):
 - **Lookahead caveat to carry into the README:** openFDA documents `receivedate` as the date the *first* version of a report was received, but the record content (reactions, drugs) reflects the *latest* version. A follow-up after the cutoff could add a reaction to a report whose `receivedate` is before the cutoff. This is a small residual leak that count queries can't remove. The 6-month-earlier cutoff in the backtest reduces it.
 - **Surprise:** metformin + lactic acidosis has 4,696 reports in total but only 774 received before 2016, so most reports are recent (likely litigation- or stimulated-reporting-driven). This is a good illustration of why point-in-time cutoffs matter.
 
-Verified on Day 2:
+Label retrieval:
 
 - **Apostrophes in MedDRA terms:** FAERS stores them as `^` (`FOURNIER^S GANGRENE`), and openFDA rejects any search containing `^` (HTTP 400, even escaped or URL-encoded). An exact `.exact` match is therefore impossible for these terms. Before the fix, `"Fournier's gangrene"` silently returned 0 reports. The client now uses a phrase match on the analyzed field for them, `patient.reaction.reactionmeddrapt:"fournier s gangrene"`, which returns exactly the 2,491 reports of the exact term. (Caveat: an analyzed phrase can also match a longer PT containing the phrase.)
-- **Count endpoint with `limit` > 100 requires an API key** (`API_KEY_MISSING`). Relevant for Day 3 control-set building.
-- **British vs American spelling:** FAERS PTs use MedDRA's British spelling (`DIARRHOEA`, `DYSPNOEA`), while US labels say "diarrhea" and "dyspnea". A naive exact-string "is it on the label?" baseline misses these, which is useful context for the Day 4 baseline comparison.
+- **Count endpoint with `limit` > 100 requires an API key** (`API_KEY_MISSING`). Relevant for control-set building.
+- **British vs American spelling:** FAERS PTs use MedDRA's British spelling (`DIARRHOEA`, `DYSPNOEA`), while US labels say "diarrhea" and "dyspnea". A naive exact-string "is it on the label?" baseline misses these, which is useful context for the judge's baseline comparison.
 
 ### Labels (`/drug/label.json`)
 - `openfda.generic_name.exact` is case-sensitive, like the event endpoint: `"CANAGLIFLOZIN"` matches, `"canagliflozin"` → 404.

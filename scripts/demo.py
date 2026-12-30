@@ -1,9 +1,9 @@
-"""Day 2 end-to-end demo: triage a fixed set of well-known drug-event pairs.
+"""End-to-end demo: triage a fixed set of well-known drug-event pairs.
 
-    python -m scripts.day2_demo             # full run (needs ANTHROPIC_API_KEY in .env)
-    python -m scripts.day2_demo --no-llm    # stats + retrieval only, no LLM calls
+    python -m scripts.demo             # full run (needs ANTHROPIC_API_KEY in .env)
+    python -m scripts.demo --no-llm    # stats + retrieval only, no LLM calls
 
-Writes results/day2_triage_demo.md and prints it. All LLM responses are cached in
+Writes results/triage_demo.md and prints it. All LLM responses are cached in
 data/cache/llm.sqlite, so a rerun costs nothing.
 """
 from __future__ import annotations
@@ -58,7 +58,7 @@ def fmt_result(i: int, expected: str, res) -> str:
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--no-llm", action="store_true", help="skip query expansion and the judge")
-    ap.add_argument("--out", default=str(PROJECT_ROOT / "results" / "day2_triage_demo.md"))
+    ap.add_argument("--out", default=str(PROJECT_ROOT / "results" / "triage_demo.md"))
     args = ap.parse_args(argv)
     logging.basicConfig(level=logging.WARNING, format="%(levelname)s %(name)s: %(message)s")
     logging.getLogger("chromadb").setLevel(logging.ERROR)
@@ -81,8 +81,8 @@ def main(argv=None) -> int:
         res = triage.run(drug, event)
         sections.append(fmt_result(i, expected, res))
 
-    header = ["# Day 2 triage demo", "",
-              f"Generated {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC by `python -m scripts.day2_demo"
+    header = ["# Triage demo", "",
+              f"Generated {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC by `python -m scripts.demo"
               f"{' --no-llm' if args.no_llm else ''}` in {time.time() - t0:.0f}s.  ",
               f"LLM: {llm.model if llm else 'none'}; signal criterion: Evans (PRR>=2, chi2>=4, a>=3); "
               f"statistics use all FAERS reports to date; labels are current openFDA labels.", ""]

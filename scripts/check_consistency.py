@@ -1,4 +1,4 @@
-"""Final consistency check (Day 6).
+"""Consistency check: results are reproducible and the README matches them.
 
     python -m scripts.check_consistency
 
